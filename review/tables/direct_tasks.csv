@@ -1,0 +1,75 @@
+id,source_id,inputs,family,task,output,evaluation,locator
+T001,S001,AIP documents | Aeronautical charts,Exchange and verification,Check taxiway data across products,Discrepant pavement codes for taxiway G and the source of the discrepancy,Worked example,"1, 4–6"
+T002,S002,AIP documents | Aeronautical charts,Exchange and verification,Compare data before publication,"Differences in frequencies, altitudes, names and coordinates",Quantitative evaluation,3–5
+T003,S003,AIP documents,Exchange and verification,Check AIP entries against external records,"Findings for GEN 1.3, GEN 1.7 and related entries",Worked example,"1, 5–7"
+T004,S004,AIP documents,Fields and structure,Identify AIP sections and extract tables,"Runway and declared-distance records from AD 2.2, 2.12 and 2.13",Quantitative evaluation,5–9
+T005,S004,AIP documents,Fields and structure,Load values into relational tables,"Keyed runway, intersection and declared-distance tuples",Worked example,7–10
+T006,S007,Structured aeronautical data | Survey and sensor observations,Exchange and verification,Merge airport records and verify locations,Candidate locations and runway-presence scores,Quantitative evaluation,1
+T007,S008,AIP documents,Recognition and classification,Identify aeronautical named entities,Terms and text spans labelled by entity type,Quantitative evaluation,"3–4, Table 4"
+T008,S009,AIP documents,Features and relationships,Analyse keyword co-occurrence,"Keyword frequencies, a co-occurrence matrix and clusters",Quantitative evaluation,2–5
+T009,S010,AIP documents,Fields and structure,Extract entities from aviation tables,"Typed entities describing airspace, boundaries or restrictions",Quantitative evaluation,4–6
+T010,S011,Other source documents,Exchange and verification,Enter cross-border airspace in EAD and publish it,"Ohrid airspace record, index chart and AIS products",Worked example,4–5
+T011,S015,Other source documents,Exchange and verification,Encode and publish airspace properties,"Airspace XML, a two-dimensional view and AIP content",Worked example,7–11
+T012,S016,NOTAMs | Structured aeronautical data,Spatial and temporal state,Link temporary closures to specific features,Closure status for an identified runway or taxiway,Worked example,7–8
+T013,S016,Structured aeronautical data,Application and display,Display active airspace in the cockpit,Airspace activation layer for pilots,Worked example,5–7
+T014,S022,AIP documents,Features and relationships,Map source fields to classes and properties,Paths from objects to attributes through valid associations,Quantitative evaluation,"1, 27, 31–32"
+T015,S023,AIP documents | NOTAMs,Exchange and verification,Combine airport data and a closure notice,Aerodrome XML with static attributes and operational status,Worked example,7–11
+T016,S026,Survey and sensor observations | Other source documents,Fields and structure,Harmonise geographic feature descriptions,"A data model for geometry, properties and time",Worked example,4–7
+T017,S028,NOTAMs,Recognition and classification,Route notices by operational type,One of seven routing labels per notice,Quantitative evaluation,"10, 13–14"
+T018,S028,NOTAMs,Fields and structure,"Extract, check and repair typed records",Type-specific fields and processing status,Quantitative evaluation,"1, 15–17"
+T019,S029,NOTAMs,Recognition and classification,Assign multiple topic labels,Set of topics for each notice,Quantitative evaluation,"1, 5–6"
+T020,S030,NOTAMs,Features and relationships,Link events to times and places,"Ontology instances linking events, times and aerodrome locations",Worked example,8–12
+T021,S031,NOTAMs,Exchange and verification,Check NOTAM Item Q,Predicted Q-line components and proposed corrections,Quantitative evaluation,2–5
+T022,S032,NOTAMs,Recognition and classification,Select an operational type and ontology,Type label and activated subontology,Quantitative evaluation,"13, 16–17"
+T023,S032,NOTAMs,Fields and structure,Extract fields for ontology properties,Intermediate field records,Quantitative evaluation,"13, 17–18"
+T024,S032,NOTAMs,Features and relationships,Map fields and relationships to RDF,"Triples linking events, objects and attributes",Quantitative evaluation,"13–15, 18–19"
+T025,S034,NOTAMs,Fields and structure,"Identify facilities, conditions and causes",Token-level entity boundaries and types,Quantitative evaluation,"6, Tables 7–8"
+T026,S034,NOTAMs,Recognition and classification,Classify aerodrome operations,Operational category associated with the entities,Quantitative evaluation,5–7
+T027,S034,NOTAMs,Features and relationships,Retrieve responses to reported events,"Links between facilities, states and responses",Worked example,"7, Tables 12–14"
+T028,S035,NOTAMs,Fields and structure,"Extract coordinates, altitudes and activities",Typed entities and parameters for spatial display,Quantitative evaluation,"3–4, Fig. 3 and Table 1"
+T029,S035,NOTAMs,Application and display,Render the affected area,Three-dimensional airspace or obstacle geometry,Worked example,3–6
+T030,S036,NOTAMs,Spatial and temporal state,Maintain object histories,"Object events, historical versions and current states",Quantitative evaluation,"1, 16–18"
+T031,S036,NOTAMs,Spatial and temporal state,Reconstruct states at a given time,Object states and aerodrome overviews,Quantitative evaluation,"1, 18–21"
+T032,S037,NOTAMs,Recognition and classification,Classify entire notices,Notice category and confidence,Quantitative evaluation,6–9
+T033,S038,NOTAMs,Fields and structure,Identify fields for annotation,Knots dataset and fields for five operational categories,Quantitative evaluation,"1, 8–12"
+T034,S038,NOTAMs,Fields and structure,Normalise and infer field values,Structured records for individual scenarios,Quantitative evaluation,10–13
+T035,S039,NOTAMs,Recognition and classification,Estimate notice importance,Importance score per notice,Quantitative evaluation,"1, 3–4"
+T036,S039,NOTAMs,Fields and structure,"Identify runways, taxiways and restrictions",Typed text spans,Quantitative evaluation,4–6
+T037,S039,NOTAMs,Fields and structure,Translate free text into Airlang,Machine-readable Airlang expressions,Quantitative evaluation,5–6
+T038,S040,NOTAMs,Recognition and classification,Classify notices for briefing selection,Binary and fine-grained operational labels,Quantitative evaluation,"10–11, 14–18"
+T039,S041,NOTAMs,Recognition and classification,Identify topics and group notices,"Topic keywords, clusters and sample notices",Worked example,7–11
+T040,S041,NOTAMs,Fields and structure,Extract searchable event parameters,"Typed spans and records for objects, conditions, causes and times",Quantitative evaluation,15–18
+T041,S041,NOTAMs,Fields and structure,Extract answers to questions,Answer spans describing affected areas and other details,Quantitative evaluation,19–23
+T042,S042,NOTAMs,Spatial and temporal state,Infer operational states,Scenario records enriched with domain knowledge,Quantitative evaluation,"1, 5–7"
+T043,S043,NOTAMs,Exchange and verification,Correct spelling errors,Corrected Chinese NOTAM text,Quantitative evaluation,"1, 6–8"
+T044,S044,NOTAMs,Fields and structure,Extract nested entities and events,Three levels of entity labels and two levels of event labels,Quantitative evaluation,2–4
+T045,S047,NOTAMs,Fields and structure,Extract entities for NOTAM scenarios,"Scenario, feature identifiers or clues, location and event parameters",Quantitative evaluation,2–4
+T046,S047,NOTAMs,Exchange and verification,Resolve features and generate Digital NOTAMs,Candidate Digital NOTAMs with feature references and spatial and temporal properties,Quantitative evaluation,2–5
+T047,S050,NOTAMs,Fields and structure,Identify entities in closure notices,"Spans for runways, time intervals and restrictions",Quantitative evaluation,"2, 4–6"
+T048,S051,NOTAMs,Recognition and classification,Select a domain ontology,Seven semantic classes and corresponding ontology routes,Quantitative evaluation,"1, 6–7"
+T049,S051,NOTAMs,Features and relationships,Map fields and semantic relations,"Instances of events, objects, properties and relationships",Quantitative evaluation,4–7
+T050,S052,NOTAMs,Exchange and verification,Assess event-template coverage,Counts and proportions of notices eligible for encoding,Quantitative evaluation,3–5
+T051,S052,NOTAMs,Exchange and verification,Encode a temporary airspace event,XML for a new airspace and its associated event,Worked example,4–6
+T052,S054,Survey and sensor observations,Fields and structure,Compile an aerodrome marking dataset,Image tiles and annotations for surface markings,Worked example,4–6
+T053,S054,Survey and sensor observations,Recognition and classification,Detect and segment surface markings,Class-specific bounding boxes and masks,Quantitative evaluation,6
+T054,S055,Survey and sensor observations,Fields and structure,Update taxiway and apron geometry,Polygons for new or extended pavement,Quantitative evaluation,6–7
+T055,S056,Survey and sensor observations,Recognition and classification,Detect atypical obstacles,Bounding boxes and labels for four obstacle types,Quantitative evaluation,"1, 14–16"
+T056,S056,Survey and sensor observations,Fields and structure,Estimate obstacle position and height,Obstacle measurement records,Quantitative evaluation,17–18
+T057,S057,Survey and sensor observations,Recognition and classification,Classify pavement conditions,One surface condition per image,Quantitative evaluation,10–11
+T058,S057,Survey and sensor observations,Recognition and classification,Segment surface contaminants,Contaminant masks by class,Quantitative evaluation,11–14
+T059,S057,Survey and sensor observations,Spatial and temporal state,Reconstruct snow and ice thickness,Continuous thickness estimates and point measurements,Quantitative evaluation,14–19
+T060,S057,Survey and sensor observations,Spatial and temporal state,Compute a surface score and warning level,RSCS scores and warnings by condition,Worked example,18–20
+T061,S058,Survey and sensor observations | Structured aeronautical data,Exchange and verification,Verify survey data and produce mapping products,"Terrain and obstacle data, aerodrome mapping data, electronic charts and master records",Worked example,"1, 4–5"
+T062,S059,Survey and sensor observations,Fields and structure,Compile an eTOD obstacle inventory,Terrain and obstacle features and database updates,Worked example,"1, 3–4"
+T063,S060,Survey and sensor observations,Recognition and classification,Identify runway contaminants,Longitudinal friction response model and contaminant classes,Quantitative evaluation,"1, 6–9"
+T064,S061,Survey and sensor observations,Spatial and temporal state,Derive runway conditions from water depth,Runway condition codes and reports,Quantitative evaluation,6–9
+T065,S064,Survey and sensor observations,Recognition and classification,Assess obstacle detection at different spacings,Detection rate by sampling resolution,Quantitative evaluation,4–5
+T066,S070,Aeronautical charts,Exchange and verification,Check duplicate waypoint names and coordinates,Conflicting waypoint coordinates and source chart identifiers,Worked example,"1, 3–4"
+T067,S071,Structured aeronautical data,Application and display,Produce and distribute terminal charts,Electronic procedure charts and mobile versions,Worked example,2–4
+T068,S072,Aeronautical charts,Recognition and classification,Detect chart symbols,Symbol classes and bounding boxes,Quantitative evaluation,"54, 57, 88"
+T069,S072,Aeronautical charts,Fields and structure,Read chart text,Aerodrome and runway text strings,Quantitative evaluation,60–70
+T070,S072,Aeronautical charts,Features and relationships,Match symbols to labels,Links between facility symbols and text,Worked example,"70–72, 84–85"
+T071,S072,Aeronautical charts,Features and relationships,Model chart elements and procedures,Chart ontology with attributes and relationships,Quantitative evaluation,33–45
+T072,S073,Aeronautical charts,Features and relationships,Relate procedure concepts and attributes,PANS-Onto and instances of procedure concepts,Quantitative evaluation,3–8
+T073,S083,AIP documents,Fields and structure,Prepare a corpus and annotate entities,Bilingual sentence pairs and reference entities,Quantitative evaluation,4–8
+T074,S083,AIP documents,Recognition and classification,Identify named entities,Text spans with entity types,Quantitative evaluation,8–10

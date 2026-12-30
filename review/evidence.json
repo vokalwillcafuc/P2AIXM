@@ -1,0 +1,4032 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "id": "S001",
+      "ref_key": "ref096",
+      "authors": "A. Assaliky et al.",
+      "title": "Analisis Perbedaan Kolerasi Data AIP Text dengan Data Chart pada Bandar Udara Sultan Mahmud Badaruddin II",
+      "citation": "A. Assaliky et al. Analisis Perbedaan Kolerasi Data AIP Text dengan Data Chart pada Bandar Udara Sultan Mahmud Badaruddin II. Aviation Business and Operations Journal 2 (2) (2025) 112–119 (in Indonesian). https://doi.org/10.54147/jobp.v2i02.1298",
+      "doi": "10.54147/jobp.v2i02.1298",
+      "url": "https://doi.org/10.54147/jobp.v2i02.1298",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Checking or correction"
+    },
+    {
+      "id": "S002",
+      "ref_key": "ref019",
+      "authors": "J.A. Pérez-Castán et al.",
+      "title": "Artificial intelligence applications in aeronautical information management: Error detection through artificial intelligence during product preparation",
+      "citation": "J.A. Pérez-Castán et al., Artificial intelligence applications in aeronautical information management: Error detection through artificial intelligence during product preparation, Transportation Research Procedia 91 (2025) 61–66. https://doi.org/10.1016/j.trpro.2025.10.009",
+      "doi": "10.1016/j.trpro.2025.10.009",
+      "url": "https://doi.org/10.1016/j.trpro.2025.10.009",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Checking or correction"
+    },
+    {
+      "id": "S003",
+      "ref_key": "ref095",
+      "authors": "I.U.W.N. Wening, R.F. Saputra, M. Rifai, Fachrurrazy",
+      "title": "Enhancing data verification and validation systems to improve the accuracy of Indonesian Aeronautical Information Publication",
+      "citation": "I.U.W.N. Wening, R.F. Saputra, M. Rifai, Fachrurrazy. Enhancing data verification and validation systems to improve the accuracy of Indonesian Aeronautical Information Publication. Airman: Jurnal Teknik dan Keselamatan Transportasi 8 (2) (2025) 52–62. https://doi.org/10.46509/ajtk.v8i2.835",
+      "doi": "10.46509/ajtk.v8i2.835",
+      "url": "https://doi.org/10.46509/ajtk.v8i2.835",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Checking or correction"
+    },
+    {
+      "id": "S004",
+      "ref_key": "ref082",
+      "authors": "M.M.S.N.B. de Magalhães",
+      "title": "Improvement of Airport Related Operational Information Management",
+      "citation": "M.M.S.N.B. de Magalhães. Improvement of Airport Related Operational Information Management. Instituto Superior Técnico, Universidade de Lisboa, 2022.",
+      "doi": null,
+      "url": null,
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S005",
+      "ref_key": "ref093",
+      "authors": "H. Rahmasari, D. Wagini, M.F. Muzaki",
+      "title": "Review of Aeronautical Information Publication Data Validation Methods at the Aeronautical Information Center",
+      "citation": "H. Rahmasari, D. Wagini, M.F. Muzaki. Review of Aeronautical Information Publication Data Validation Methods at the Aeronautical Information Center. Jurnal Teknologi Kedirgantaraan 11 (2) (2026) 168–176. https://doi.org/10.35894/jtk.v11i2.337",
+      "doi": "10.35894/jtk.v11i2.337",
+      "url": "https://doi.org/10.35894/jtk.v11i2.337",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S006",
+      "ref_key": "ref094",
+      "authors": "I.W.D.M. Putra, D. Wagini, N.A. Permatasari",
+      "title": "Study of work procedures in the AIRAC system at the Aeronautical Information Center",
+      "citation": "I.W.D.M. Putra, D. Wagini, N.A. Permatasari. Study of work procedures in the AIRAC system at the Aeronautical Information Center. Jurnal Teknologi Kedirgantaraan 11 (2) (2026) 157–162. https://doi.org/10.35894/jtk.v11i2.321",
+      "doi": "10.35894/jtk.v11i2.321",
+      "url": "https://doi.org/10.35894/jtk.v11i2.321",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S007",
+      "ref_key": "ref122",
+      "authors": "C. Ji, L. Cheng, N. Li, F. Zeng, M. Li",
+      "title": "Validation of global airport spatial locations from open databases using deep learning for runway detection",
+      "citation": "C. Ji, L. Cheng, N. Li, F. Zeng, M. Li. Validation of global airport spatial locations from open databases using deep learning for runway detection. IEEE Journal of Selected Topics in Applied Earth Observations and Remote Sensing 14 (2021) 1120–1131. https://doi.org/10.1109/JSTARS.2020.3034609",
+      "doi": "10.1109/JSTARS.2020.3034609",
+      "url": "https://doi.org/10.1109/JSTARS.2020.3034609",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Checking or correction"
+    },
+    {
+      "id": "S008",
+      "ref_key": "ref086",
+      "authors": "K. Tang, X. Lai, Y. Li",
+      "title": "Research on aviation information text extraction methods based on ERNIE",
+      "citation": "K. Tang, X. Lai, Y. Li. Research on aviation information text extraction methods based on ERNIE. Modern Information Technology 10 (7) (2026) 58–61, 67 (in Chinese). https://doi.org/10.19850/j.cnki.2096-4706.2026.07.012",
+      "doi": "10.19850/j.cnki.2096-4706.2026.07.012",
+      "url": "https://doi.org/10.19850/j.cnki.2096-4706.2026.07.012",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S009",
+      "ref_key": "ref083",
+      "authors": "X. Lai, H. Zhang, J. Feng, K. Tang",
+      "title": "Word frequency analysis for aeronautical information corpus based on text feature extraction",
+      "citation": "X. Lai, H. Zhang, J. Feng, K. Tang. Word frequency analysis for aeronautical information corpus based on text feature extraction. Journal of Civil Aviation Flight University of China 36 (3) (2025) 21–26 (in Chinese).",
+      "doi": null,
+      "url": null,
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S010",
+      "ref_key": "ref084",
+      "authors": "X. Lai, S. Li, C. Liang, H. Zhang",
+      "title": "Ontology-driven study on information structuring of aeronautical information tables",
+      "citation": "X. Lai, S. Li, C. Liang, H. Zhang. Ontology-driven study on information structuring of aeronautical information tables. Computer Science 51 (6A) (2024), 230800150 (in Chinese). https://doi.org/10.11896/jsjkx.230800150",
+      "doi": "10.11896/jsjkx.230800150",
+      "url": "https://doi.org/10.11896/jsjkx.230800150",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S011",
+      "ref_key": "ref009",
+      "authors": "A. Shehu, A. Gjika, B. Kamo",
+      "title": "A review of the information exchange system in the aeronautical network, the case of Albania",
+      "citation": "A. Shehu, A. Gjika, B. Kamo. A review of the information exchange system in the aeronautical network, the case of Albania. In: 2025 20th Annual System of Systems Engineering Conference (SoSE), IEEE, 2025. https://doi.org/10.1109/SOSE66311.2025.11083844",
+      "doi": "10.1109/SOSE66311.2025.11083844",
+      "url": "https://doi.org/10.1109/SOSE66311.2025.11083844",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Airspace data entry and publication"
+    },
+    {
+      "id": "S012",
+      "ref_key": "ref169",
+      "authors": "C. Srinath, S.A. Zope",
+      "title": "AI-driven transformation of AIXM XML to flattened data using ChatGPT-4.0 and Databricks",
+      "citation": "C. Srinath, S.A. Zope. AI-driven transformation of AIXM XML to flattened data using ChatGPT-4.0 and Databricks. International Journal of Engineering Research & Technology 13 (10) (2024) IJERTV13IS100003. https://doi.org/10.5281/zenodo.18137002",
+      "doi": "10.5281/zenodo.18137002",
+      "url": "https://doi.org/10.5281/zenodo.18137002",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S013",
+      "ref_key": "ref159",
+      "authors": "C. Grothe",
+      "title": "An Aeronautical Publish/Subscribe System Employing Imperfect Spatiotemporal Filters",
+      "citation": "C. Grothe. An Aeronautical Publish/Subscribe System Employing Imperfect Spatiotemporal Filters. Doctoral dissertation, Technische Universität Darmstadt, Darmstadt, 2010. https://doi.org/10.26083/tuprints-00002270",
+      "doi": "10.26083/tuprints-00002270",
+      "url": "https://doi.org/10.26083/tuprints-00002270",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S014",
+      "ref_key": "ref171",
+      "authors": "S. Egami, X. Lu, T. Koga, Y. Sumiya",
+      "title": "An ontology-based approach for semantic interoperability in air traffic information management",
+      "citation": "S. Egami, X. Lu, T. Koga, Y. Sumiya. An ontology-based approach for semantic interoperability in air traffic information management. Transactions of the Japanese Society for Artificial Intelligence 36 (1) (2021) WI2-F_1–WI2-F_12 (in Japanese). https://doi.org/10.1527/tjsai.36-1_WI2-F",
+      "doi": "10.1527/tjsai.36-1_WI2-F",
+      "url": "https://doi.org/10.1527/tjsai.36-1_WI2-F",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S015",
+      "ref_key": "ref010",
+      "authors": "A. Shehu, A. Gjika, B. Kamo",
+      "title": "Application of the Aeronautical Information Exchange Model: The Ohrid area case",
+      "citation": "A. Shehu, A. Gjika, B. Kamo. Application of the Aeronautical Information Exchange Model: The Ohrid area case. Journal of Computer and Communications 13 (11) (2025) 180–192. https://doi.org/10.4236/jcc.2025.1311011",
+      "doi": "10.4236/jcc.2025.1311011",
+      "url": "https://doi.org/10.4236/jcc.2025.1311011",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Airspace data entry and publication"
+    },
+    {
+      "id": "S016",
+      "ref_key": "ref177",
+      "authors": "R. Li",
+      "title": "Digital Aeronautical Information Management (D-AIM) trials",
+      "citation": "R. Li. Digital Aeronautical Information Management (D-AIM) trials. In: 2009 Integrated Communications, Navigation and Surveillance Conference (ICNS), IEEE, 2009. https://doi.org/10.1109/ICNSURV.2009.5172857",
+      "doi": "10.1109/ICNSURV.2009.5172857",
+      "url": "https://doi.org/10.1109/ICNSURV.2009.5172857",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S017",
+      "ref_key": "ref170",
+      "authors": "V.I. Kaar",
+      "title": "Mapping AIXM Schema and Instance Data to RDF(S)",
+      "citation": "V.I. Kaar. Mapping AIXM Schema and Instance Data to RDF(S). Master’s thesis, Johannes Kepler University Linz, Linz, 2021.",
+      "doi": null,
+      "url": null,
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S018",
+      "ref_key": "ref026",
+      "authors": "R.M. Keller",
+      "title": "Ontologies for aviation data management",
+      "citation": "R.M. Keller. Ontologies for aviation data management. In: 2016 IEEE/AIAA 35th Digital Avionics Systems Conference (DASC), 2016, pp. 1–9. https://doi.org/10.1109/DASC.2016.7777971",
+      "doi": "10.1109/DASC.2016.7777971",
+      "url": "https://doi.org/10.1109/DASC.2016.7777971",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S019",
+      "ref_key": "ref158",
+      "authors": "B. Neumayr, C.G. Schuetz, E. Gringinger, C. Fabianek, A. Vennesland, M. Schrefl, S. Wilson",
+      "title": "Providing packages of relevant ATM information: An ontology-based approach",
+      "citation": "B. Neumayr, C.G. Schuetz, E. Gringinger, C. Fabianek, A. Vennesland, M. Schrefl, S. Wilson. Providing packages of relevant ATM information: An ontology-based approach. Journal of Air Transport Management 90 (2021) 101937. https://doi.org/10.1016/j.jairtraman.2020.101937",
+      "doi": "10.1016/j.jairtraman.2020.101937",
+      "url": "https://doi.org/10.1016/j.jairtraman.2020.101937",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S020",
+      "ref_key": "ref037",
+      "authors": "X. Wang, Y. Tian, S. Fu, C.M. Musila",
+      "title": "Research on semantic verification method of AIXM data based on SBVR",
+      "citation": "X. Wang, Y. Tian, S. Fu, C.M. Musila. Research on semantic verification method of AIXM data based on SBVR. In: Q. Liang et al. (Eds.), Proceedings of the 4th International Conference on Artificial Intelligence in China, Lecture Notes in Electrical Engineering 871, Springer, Singapore, 2023, pp. 260–271. https://doi.org/10.1007/978-981-99-1256-8_31",
+      "doi": "10.1007/978-981-99-1256-8_31",
+      "url": "https://doi.org/10.1007/978-981-99-1256-8_31",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S021",
+      "ref_key": "ref107",
+      "authors": "W. Siabato, J. Moya-Honduvilla, M.Á. Bernabé-Poveda",
+      "title": "Supporting aeronautical information management (AIM) through geographic information technologies and spatial data infrastructures (SDI)",
+      "citation": "W. Siabato, J. Moya-Honduvilla, M.Á. Bernabé-Poveda. Supporting aeronautical information management (AIM) through geographic information technologies and spatial data infrastructures (SDI). International Journal of Applied Geospatial Research 7 (3) (2016) 1–37. https://doi.org/10.4018/IJAGR.2016070101",
+      "doi": "10.4018/IJAGR.2016070101",
+      "url": "https://doi.org/10.4018/IJAGR.2016070101",
+      "role": "Related operational studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S022",
+      "ref_key": "ref018",
+      "authors": "Y. Liang, X. Lai, T. Wei, Y. Dai",
+      "title": "T²-OPA: Task-aware two-stage object-path alignment for structured aeronautical information mapping",
+      "citation": "Y. Liang, X. Lai, T. Wei, Y. Dai, T²-OPA: Task-aware two-stage object-path alignment for structured aeronautical information mapping, Information 17 (2026) 1194. https://doi.org/10.3390/info17121194",
+      "doi": "10.3390/info17121194",
+      "url": "https://doi.org/10.3390/info17121194",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S023",
+      "ref_key": "ref178",
+      "authors": "B. Ren, Y. Jiang",
+      "title": "The implementation of Aeronautical Information Exchange Model in SWIM",
+      "citation": "B. Ren, Y. Jiang. The implementation of Aeronautical Information Exchange Model in SWIM. In: X. Sun et al. (Eds.), Advances in Artificial Intelligence and Security, ICAIS 2021, Communications in Computer and Information Science 1423, Springer, 2021, pp. 188–199. https://doi.org/10.1007/978-3-030-78618-2_15",
+      "doi": "10.1007/978-3-030-78618-2_15",
+      "url": "https://doi.org/10.1007/978-3-030-78618-2_15",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "NOTAM to digital instance"
+    },
+    {
+      "id": "S024",
+      "ref_key": "ref160",
+      "authors": "L. Bigagli, M. Rieke",
+      "title": "The new OGC Publish/Subscribe Standard – applications in the Sensor Web and the aviation domain",
+      "citation": "L. Bigagli, M. Rieke. The new OGC Publish/Subscribe Standard – applications in the Sensor Web and the aviation domain. Open Geospatial Data, Software and Standards 2 (2017) 18. https://doi.org/10.1186/s40965-017-0030-7",
+      "doi": "10.1186/s40965-017-0030-7",
+      "url": "https://doi.org/10.1186/s40965-017-0030-7",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S025",
+      "ref_key": "ref112",
+      "authors": "X. Lai, J. Zeng",
+      "title": "Study on mapping transformation from geometric aviation data to relational database",
+      "citation": "X. Lai, J. Zeng. Study on mapping transformation from geometric aviation data to relational database. Computer Science 47 (11A) (2020) 570–572 (in Chinese). https://doi.org/10.11896/jsjkx.200400040",
+      "doi": "10.11896/jsjkx.200400040",
+      "url": "https://doi.org/10.11896/jsjkx.200400040",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S026",
+      "ref_key": "ref111",
+      "authors": "Y. Liu, C. Gu",
+      "title": "Aeronautical geographic data modeling based on GML",
+      "citation": "Y. Liu, C. Gu. Aeronautical geographic data modeling based on GML. Geographical Research 31 (1) (2012) 187–194 (in Chinese). https://doi.org/10.11821/yj2012010018",
+      "doi": "10.11821/yj2012010018",
+      "url": "https://doi.org/10.11821/yj2012010018",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S027",
+      "ref_key": "ref025",
+      "authors": "X. Lai, M. Zhu, C. Liang",
+      "title": "Development milestones and technical overview of aeronautical information exchange model",
+      "citation": "X. Lai, M. Zhu, C. Liang. Development milestones and technical overview of aeronautical information exchange model. Journal of Civil Aviation 8 (3) (2024) 88–93 (in Chinese).",
+      "doi": null,
+      "url": null,
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S028",
+      "ref_key": "ref142",
+      "authors": "X. Lai, T. Wei, L. Lu, Y. Liang, J. Lei, J. Zheng",
+      "title": "A hybrid expert-guided framework for type-aware and reliable structured extraction from safety-critical short messages",
+      "citation": "X. Lai, T. Wei, L. Lu, Y. Liang, J. Lei, J. Zheng. A hybrid expert-guided framework for type-aware and reliable structured extraction from safety-critical short messages. Expert Systems with Applications 334 (2027) 134840. https://doi.org/10.1016/j.eswa.2026.134840",
+      "doi": "10.1016/j.eswa.2026.134840",
+      "url": "https://doi.org/10.1016/j.eswa.2026.134840",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S029",
+      "ref_key": "ref128",
+      "authors": "O. Rey Orozco, L.M. Viso Dominguez, A. Montoya Santamaría, D. Mocholí González, O. García Cantú-Ros",
+      "title": "A semi-supervised approach to multi-label classification of NOTAMs using BERT",
+      "citation": "O. Rey Orozco, L.M. Viso Dominguez, A. Montoya Santamaría, D. Mocholí González, O. García Cantú-Ros. A semi-supervised approach to multi-label classification of NOTAMs using BERT. In: SESAR Innovation Days 2025. Paper 84, 2025.",
+      "doi": null,
+      "url": null,
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S030",
+      "ref_key": "ref144",
+      "authors": "X. Lai, J. Zeng, Y. Dai, S. Han",
+      "title": "A spatio-temporal Resource Description Framework schema model for aeronautical dynamic information based on semantic analysis",
+      "citation": "X. Lai, J. Zeng, Y. Dai, S. Han. A spatio-temporal Resource Description Framework schema model for aeronautical dynamic information based on semantic analysis. Journal of Information Technology Research 15 (1) (2022) 1–14. https://doi.org/10.4018/JITR.299386",
+      "doi": "10.4018/JITR.299386",
+      "url": "https://doi.org/10.4018/JITR.299386",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S031",
+      "ref_key": "ref131",
+      "authors": "M.M. Morărașu, C.H. Roman",
+      "title": "AI-driven optimization of operational NOTAM management",
+      "citation": "M.M. Morărașu, C.H. Roman. AI-driven optimization of operational NOTAM management. In: 2024 Integrated Communications, Navigation and Surveillance Conference (ICNS). 2024, pp. 1–6. https://doi.org/10.1109/ICNS60906.2024.10550725",
+      "doi": "10.1109/ICNS60906.2024.10550725",
+      "url": "https://doi.org/10.1109/ICNS60906.2024.10550725",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Checking or correction"
+    },
+    {
+      "id": "S032",
+      "ref_key": "ref147",
+      "authors": "T. Wei, X. Lai, C. Zhang, Y. Liang",
+      "title": "AI-driven semantic processing of Notices to Air Missions for aeronautical information management: Ontology-grounded type-aware extraction",
+      "citation": "T. Wei, X. Lai, C. Zhang, Y. Liang. AI-driven semantic processing of Notices to Air Missions for aeronautical information management: Ontology-grounded type-aware extraction. Aerospace 13 (8) (2026) 736. https://doi.org/10.3390/aerospace13080736",
+      "doi": "10.3390/aerospace13080736",
+      "url": "https://doi.org/10.3390/aerospace13080736",
+      "role": "Direct aeronautical information studies",
+      "record_count": 3,
+      "exchange_group": null
+    },
+    {
+      "id": "S033",
+      "ref_key": "ref154",
+      "authors": "F. Burgstaller, D. Steiner, M. Schrefl, E. Gringinger, S. Wilson, S. van der Stricht",
+      "title": "AIRM-based, fine-grained semantic filtering of notices to airmen",
+      "citation": "F. Burgstaller, D. Steiner, M. Schrefl, E. Gringinger, S. Wilson, S. van der Stricht. AIRM-based, fine-grained semantic filtering of notices to airmen. In: 2015 Integrated Communications, Navigation and Surveillance Conference (ICNS). 2015, pp. D3-1–D3-13. https://doi.org/10.1109/ICNSURV.2015.7121222",
+      "doi": "10.1109/ICNSURV.2015.7121222",
+      "url": "https://doi.org/10.1109/ICNSURV.2015.7121222",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S034",
+      "ref_key": "ref135",
+      "authors": "B. Dong, C. Luo, K. Hao, A. Liu, X. Li",
+      "title": "Automated processing method for Chinese NOTAMs based on knowledge graph",
+      "citation": "B. Dong, C. Luo, K. Hao, A. Liu, X. Li. Automated processing method for Chinese NOTAMs based on knowledge graph. Journal of Aerospace Information Systems 21 (11) (2024) 906–913. https://doi.org/10.2514/1.I011416",
+      "doi": "10.2514/1.I011416",
+      "url": "https://doi.org/10.2514/1.I011416",
+      "role": "Direct aeronautical information studies",
+      "record_count": 3,
+      "exchange_group": null
+    },
+    {
+      "id": "S035",
+      "ref_key": "ref148",
+      "authors": "O.G. Salyer, B. Phelps, C. Mourning",
+      "title": "Automated visualization of NOTAMs with natural language processing",
+      "citation": "O.G. Salyer, B. Phelps, C. Mourning. Automated visualization of NOTAMs with natural language processing. In: AIAA SciTech 2025 Forum. 2025, Paper 2025-2274. https://doi.org/10.2514/6.2025-2274",
+      "doi": "10.2514/6.2025-2274",
+      "url": "https://doi.org/10.2514/6.2025-2274",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S036",
+      "ref_key": "ref149",
+      "authors": "T. Wei, X. Lai, Y. Liang, C. Zhang, R. Kang",
+      "title": "BiTE: A bitemporal event-centered database framework for dynamic aeronautical information state management",
+      "citation": "T. Wei, X. Lai, Y. Liang, C. Zhang, R. Kang. BiTE: A bitemporal event-centered database framework for dynamic aeronautical information state management. Information 17 (7) (2026) 710. https://doi.org/10.3390/info17070710",
+      "doi": "10.3390/info17070710",
+      "url": "https://doi.org/10.3390/info17070710",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S037",
+      "ref_key": "ref127",
+      "authors": "A.C. Szeto, A. Das",
+      "title": "Classification of Notices to Airmen using natural language processing",
+      "citation": "A.C. Szeto, A. Das. Classification of Notices to Airmen using natural language processing. AIAA SciTech 2024 Forum, AIAA 2024-2585 (2024). https://doi.org/10.2514/6.2024-2585",
+      "doi": "10.2514/6.2024-2585",
+      "url": "https://doi.org/10.2514/6.2024-2585",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S038",
+      "ref_key": "ref141",
+      "authors": "M. Liu, Q. Fang, Y. Yang, C. Zhao, K. Cai",
+      "title": "Knots: A large-scale multi-agent enhanced expert-annotated dataset and LLM prompt optimization for NOTAM semantic parsing",
+      "citation": "M. Liu, Q. Fang, Y. Yang, C. Zhao, K. Cai. Knots: A large-scale multi-agent enhanced expert-annotated dataset and LLM prompt optimization for NOTAM semantic parsing. Advanced Engineering Informatics 69 (2026) 104086. https://doi.org/10.1016/j.aei.2025.104086",
+      "doi": "10.1016/j.aei.2025.104086",
+      "url": "https://doi.org/10.1016/j.aei.2025.104086",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S039",
+      "ref_key": "ref140",
+      "authors": "A. Arnold, F. Ernez, C. Kobus, M.-C. Martin",
+      "title": "Knowledge extraction from aeronautical messages (NOTAMs) with self-supervised language models for aircraft pilots",
+      "citation": "A. Arnold, F. Ernez, C. Kobus, M.-C. Martin. Knowledge extraction from aeronautical messages (NOTAMs) with self-supervised language models for aircraft pilots. In: Proceedings of the 2022 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies—Industry Track. 2022, pp. 188–196. https://doi.org/10.18653/v1/2022.naacl-industry.22",
+      "doi": "10.18653/v1/2022.naacl-industry.22",
+      "url": "https://doi.org/10.18653/v1/2022.naacl-industry.22",
+      "role": "Direct aeronautical information studies",
+      "record_count": 3,
+      "exchange_group": null
+    },
+    {
+      "id": "S040",
+      "ref_key": "ref129",
+      "authors": "R. Gu, Y. Qu, D. Chen, Y. Tang, A. Zhou",
+      "title": "Mitigating information overload in aviation safety: AI-driven hierarchical tagging and summarization of NOTAM for pre-flight information bulletin",
+      "citation": "R. Gu, Y. Qu, D. Chen, Y. Tang, A. Zhou. Mitigating information overload in aviation safety: AI-driven hierarchical tagging and summarization of NOTAM for pre-flight information bulletin. International Journal of Aviation, Aeronautics, and Aerospace 12 (2) (2025), article 5. https://doi.org/10.58940/2374-6793.1978",
+      "doi": "10.58940/2374-6793.1978",
+      "url": "https://doi.org/10.58940/2374-6793.1978",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S041",
+      "ref_key": "ref130",
+      "authors": "S.S.B. Clarke, P. Maynard, J.A. Almache, S.G. Kumar, S. Rajkumar, A.C. Kemp, R. Pai",
+      "title": "Natural language processing analysis of Notices to Airmen for air traffic management optimization",
+      "citation": "S.S.B. Clarke, P. Maynard, J.A. Almache, S.G. Kumar, S. Rajkumar, A.C. Kemp, R. Pai. Natural language processing analysis of Notices to Airmen for air traffic management optimization. AIAA AVIATION 2021 Forum (2021). https://ntrs.nasa.gov/citations/20210017786",
+      "doi": null,
+      "url": "https://ntrs.nasa.gov/citations/20210017786",
+      "role": "Direct aeronautical information studies",
+      "record_count": 3,
+      "exchange_group": null
+    },
+    {
+      "id": "S042",
+      "ref_key": "ref143",
+      "authors": "M. Liu, Q. Fang, Y. Wu, C. Zhao, Y. Yang, K. Cai",
+      "title": "NOTAM-Evolve: A knowledge-guided self-evolving optimization framework with LLMs for NOTAM interpretation",
+      "citation": "M. Liu, Q. Fang, Y. Wu, C. Zhao, Y. Yang, K. Cai. NOTAM-Evolve: A knowledge-guided self-evolving optimization framework with LLMs for NOTAM interpretation. In: Proceedings of the Fortieth AAAI Conference on Artificial Intelligence (AAAI-26). 2026, pp. 764–772. https://doi.org/10.1609/aaai.v40i1.37043",
+      "doi": "10.1609/aaai.v40i1.37043",
+      "url": "https://doi.org/10.1609/aaai.v40i1.37043",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S043",
+      "ref_key": "ref132",
+      "authors": "B. Dong, C. Luo, A. Liu, X. Li",
+      "title": "Notice-to-Airmen text-error-correction method based on CCF-MacBERT and knowledge graph",
+      "citation": "B. Dong, C. Luo, A. Liu, X. Li. Notice-to-Airmen text-error-correction method based on CCF-MacBERT and knowledge graph. Journal of Aerospace Information Systems 22 (2) (2025) 145–153. https://doi.org/10.2514/1.I011481",
+      "doi": "10.2514/1.I011481",
+      "url": "https://doi.org/10.2514/1.I011481",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Checking or correction"
+    },
+    {
+      "id": "S044",
+      "ref_key": "ref133",
+      "authors": "Q. Hu, Z. Wu, W. Yin, M. Chen, G. Chen, Y. Yang",
+      "title": "Research on NOTAM information extraction of civil aviation with NLP",
+      "citation": "Q. Hu, Z. Wu, W. Yin, M. Chen, G. Chen, Y. Yang. Research on NOTAM information extraction of civil aviation with NLP. In: 2023 IEEE 5th International Conference on Civil Aviation Safety and Information Technology (ICCASIT). 2023, pp. 520–523. https://doi.org/10.1109/ICCASIT58768.2023.10351768",
+      "doi": "10.1109/ICCASIT58768.2023.10351768",
+      "url": "https://doi.org/10.1109/ICCASIT58768.2023.10351768",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S045",
+      "ref_key": "ref156",
+      "authors": "D. Steiner, I. Kovacic, F. Burgstaller, M. Schrefl, T. Friesacher, E. Gringinger",
+      "title": "Semantic enrichment of DNOTAMs to reduce information overload in pilot briefings",
+      "citation": "D. Steiner, I. Kovacic, F. Burgstaller, M. Schrefl, T. Friesacher, E. Gringinger. Semantic enrichment of DNOTAMs to reduce information overload in pilot briefings. In: 2016 Integrated Communications Navigation and Surveillance (ICNS). 2016, pp. 6B2-1–6B2-13. https://doi.org/10.1109/ICNSURV.2016.7486359",
+      "doi": "10.1109/ICNSURV.2016.7486359",
+      "url": "https://doi.org/10.1109/ICNSURV.2016.7486359",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S046",
+      "ref_key": "ref157",
+      "authors": "C.G. Schuetz, B. Neumayr, M. Schrefl, E. Gringinger, S. Wilson",
+      "title": "Semantics-based summarisation of ATM information: Managing information overload in pilot briefings using semantic data containers",
+      "citation": "C.G. Schuetz, B. Neumayr, M. Schrefl, E. Gringinger, S. Wilson. Semantics-based summarisation of ATM information: Managing information overload in pilot briefings using semantic data containers. The Aeronautical Journal 123 (1268) (2019) 1639–1665. https://doi.org/10.1017/aer.2019.74",
+      "doi": "10.1017/aer.2019.74",
+      "url": "https://doi.org/10.1017/aer.2019.74",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S047",
+      "ref_key": "ref020",
+      "authors": "M.M. Morărașu, C.H. Roman",
+      "title": "Transforming NOTAMs to Digital NOTAMs: An AI-powered approach to enhance aeronautical information management",
+      "citation": "M.M. Morărașu, C.H. Roman, Transforming NOTAMs to Digital NOTAMs: An AI-powered approach to enhance aeronautical information management, Integrated Communications, Navigation and Surveillance Conference (ICNS), 2025. https://doi.org/10.1109/ICNS65417.2025.10976803",
+      "doi": "10.1109/ICNS65417.2025.10976803",
+      "url": "https://doi.org/10.1109/ICNS65417.2025.10976803",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": "NOTAM to digital instance"
+    },
+    {
+      "id": "S048",
+      "ref_key": "ref155",
+      "authors": "F. Burgstaller, D. Steiner, B. Neumayr, M. Schrefl, E. Gringinger",
+      "title": "Using a model-driven, knowledge-based approach to cope with complexity in filtering of notices to airmen",
+      "citation": "F. Burgstaller, D. Steiner, B. Neumayr, M. Schrefl, E. Gringinger. Using a model-driven, knowledge-based approach to cope with complexity in filtering of notices to airmen. In: Proceedings of the Australasian Computer Science Week Multiconference. ACM, 2016. https://doi.org/10.1145/2843043.2843044",
+      "doi": "10.1145/2843043.2843044",
+      "url": "https://doi.org/10.1145/2843043.2843044",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S049",
+      "ref_key": "ref161",
+      "authors": "M. Dieter, E. Sprenger, O. Pasnicu, J. Staudt, N. Ellenrieder",
+      "title": "Virtual flight deck crew assistance utilizing artificial intelligence methods to interpret NOTAMs: A user acceptance study",
+      "citation": "M. Dieter, E. Sprenger, O. Pasnicu, J. Staudt, N. Ellenrieder. Virtual flight deck crew assistance utilizing artificial intelligence methods to interpret NOTAMs: A user acceptance study. CEAS Aeronautical Journal 15 (2024) 1137–1144. https://doi.org/10.1007/s13272-024-00767-1",
+      "doi": "10.1007/s13272-024-00767-1",
+      "url": "https://doi.org/10.1007/s13272-024-00767-1",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S050",
+      "ref_key": "ref134",
+      "authors": "H. Xiang, M. Yang, M. Li",
+      "title": "Study on named entity recognition of NOTAM based on BiLSTM-CRF",
+      "citation": "H. Xiang, M. Yang, M. Li. Study on named entity recognition of NOTAM based on BiLSTM-CRF. Computer Science 51 (11A) (2024) 240300148-6 (in Chinese). https://doi.org/10.11896/jsjkx.240300148",
+      "doi": "10.11896/jsjkx.240300148",
+      "url": "https://doi.org/10.11896/jsjkx.240300148",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S051",
+      "ref_key": "ref146",
+      "authors": "T. Wei, X. Lai, S. Cui, S. Zhou, S. Tang",
+      "title": "Dynamic semantic ontology construction method for NOTAMs driven by text classification",
+      "citation": "T. Wei, X. Lai, S. Cui, S. Zhou, S. Tang. Dynamic semantic ontology construction method for NOTAMs driven by text classification. Application Research of Computers 43 (11) (2026) 3273–3279 (in Chinese). https://doi.org/10.19734/j.issn.1001-3695.2026.04.0082",
+      "doi": "10.19734/j.issn.1001-3695.2026.04.0082",
+      "url": "https://doi.org/10.19734/j.issn.1001-3695.2026.04.0082",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S052",
+      "ref_key": "ref151",
+      "authors": "X. Lai, M. Zhu, C. Liang",
+      "title": "Research on modeling and coding mapping methods of airspace class Digital NOTAM",
+      "citation": "X. Lai, M. Zhu, C. Liang. Research on modeling and coding mapping methods of airspace class Digital NOTAM. Journal of Civil Aviation 7 (4) (2023) 64–69 (in Chinese).",
+      "doi": null,
+      "url": null,
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": "NOTAM to digital instance"
+    },
+    {
+      "id": "S053",
+      "ref_key": "ref125",
+      "authors": "X. Lai, C. Liang, J. Feng, H. Zhang",
+      "title": "A helicopter path planning method based on AIXM dataset",
+      "citation": "X. Lai, C. Liang, J. Feng, H. Zhang. A helicopter path planning method based on AIXM dataset. Journal of Cases on Information Technology 26 (1) (2024) 1–17. https://doi.org/10.4018/JCIT.333469",
+      "doi": "10.4018/JCIT.333469",
+      "url": "https://doi.org/10.4018/JCIT.333469",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S054",
+      "ref_key": "ref123",
+      "authors": "D.P. Dhulipudi, K.S. Rajan",
+      "title": "AGNODD: Airport ground navigation object detection dataset",
+      "citation": "D.P. Dhulipudi, K.S. Rajan. AGNODD: Airport ground navigation object detection dataset. Integrated Communications, Navigation and Surveillance Conference (2026). https://doi.org/10.1109/ICNS69853.2026.11570359",
+      "doi": "10.1109/ICNS69853.2026.11570359",
+      "url": "https://doi.org/10.1109/ICNS69853.2026.11570359",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S055",
+      "ref_key": "ref124",
+      "authors": "T. Gradzki, S. Hotle",
+      "title": "Airport layout updater using flight surveillance information",
+      "citation": "T. Gradzki, S. Hotle. Airport layout updater using flight surveillance information. Journal of Air Transportation 34 (1) (2026) 57–67. https://doi.org/10.2514/1.D0498",
+      "doi": "10.2514/1.D0498",
+      "url": "https://doi.org/10.2514/1.D0498",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S056",
+      "ref_key": "ref115",
+      "authors": "M. Lalak, D. Wierzbicki",
+      "title": "Automated detection of atypical aviation obstacles from UAV images using a YOLO algorithm",
+      "citation": "M. Lalak, D. Wierzbicki. Automated detection of atypical aviation obstacles from UAV images using a YOLO algorithm. Sensors 22 (2022) 6611. https://doi.org/10.3390/s22176611",
+      "doi": "10.3390/s22176611",
+      "url": "https://doi.org/10.3390/s22176611",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S057",
+      "ref_key": "ref162",
+      "authors": "H. Cheng, T. Peng, Y. Zhang, J. Lin, W. Zhang, J. Fan, X. Shen, H. Li, S. Wang",
+      "title": "Automated evaluation of snow and ice conditions on airport pavement: A study based on image recognition and point cloud reconstruction",
+      "citation": "H. Cheng, T. Peng, Y. Zhang, J. Lin, W. Zhang, J. Fan, X. Shen, H. Li, S. Wang. Automated evaluation of snow and ice conditions on airport pavement: A study based on image recognition and point cloud reconstruction. Measurement (2025) 116200. https://doi.org/10.1016/j.measurement.2024.116200",
+      "doi": "10.1016/j.measurement.2024.116200",
+      "url": "https://doi.org/10.1016/j.measurement.2024.116200",
+      "role": "Direct aeronautical information studies",
+      "record_count": 4,
+      "exchange_group": null
+    },
+    {
+      "id": "S058",
+      "ref_key": "ref120",
+      "authors": "A.V. Lal, S.V. Satish, Y. Rohilla, S. Mittal, S. Bhuvanamitra",
+      "title": "Automating aeronautical information management: A geospatial big data approach in India",
+      "citation": "A.V. Lal, S.V. Satish, Y. Rohilla, S. Mittal, S. Bhuvanamitra. Automating aeronautical information management: A geospatial big data approach in India. Integrated Communications, Navigation and Surveillance Conference (2025). https://doi.org/10.1109/ICNS65417.2025.10976941",
+      "doi": "10.1109/ICNS65417.2025.10976941",
+      "url": "https://doi.org/10.1109/ICNS65417.2025.10976941",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Survey verification and product generation"
+    },
+    {
+      "id": "S059",
+      "ref_key": "ref118",
+      "authors": "Z. Bagdi, G. Bakó, Z. Molnár",
+      "title": "Combined use of aerial remote sensing and terrestrial survey in ICAO eTOD’s electronic terrain- and obstacle data collection",
+      "citation": "Z. Bagdi, G. Bakó, Z. Molnár. Combined use of aerial remote sensing and terrestrial survey in ICAO eTOD’s electronic terrain- and obstacle data collection. Periodica Polytechnica Transportation Engineering 51 (2023) 252–256. https://doi.org/10.3311/PPtr.20851",
+      "doi": "10.3311/PPtr.20851",
+      "url": "https://doi.org/10.3311/PPtr.20851",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S060",
+      "ref_key": "ref163",
+      "authors": "C. Goossaert, M. Kane, J.-D. Brassard, M. Broutin, L. Capobianco, A. El Basraoui",
+      "title": "Explainable friction-based modeling of winter runway contaminants for GRF-compliant decision support",
+      "citation": "C. Goossaert, M. Kane, J.-D. Brassard, M. Broutin, L. Capobianco, A. El Basraoui. Explainable friction-based modeling of winter runway contaminants for GRF-compliant decision support. Transportation Engineering 24 (2026) 100439. https://doi.org/10.1016/j.treng.2026.100439",
+      "doi": "10.1016/j.treng.2026.100439",
+      "url": "https://doi.org/10.1016/j.treng.2026.100439",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S061",
+      "ref_key": "ref164",
+      "authors": "D. Sama, D.A. Gnabahou, F. Ouattara, M. Zidouemba, O. Diassibo, S.A. Sandwidi",
+      "title": "Global Reporting Format (GRF) application automation for runway surface conditions in West Africa",
+      "citation": "D. Sama, D.A. Gnabahou, F. Ouattara, M. Zidouemba, O. Diassibo, S.A. Sandwidi. Global Reporting Format (GRF) application automation for runway surface conditions in West Africa. Advances in Aerospace Science and Technology 7 (2022) 135–145. https://doi.org/10.4236/aast.2022.73009",
+      "doi": "10.4236/aast.2022.73009",
+      "url": "https://doi.org/10.4236/aast.2022.73009",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S062",
+      "ref_key": "ref114",
+      "authors": "L. Cheng, R. Hao, Z. Cheng, T. Li, T. Wang, W. Lu, Y. Ding, H. Hu",
+      "title": "Modeling the global relationship via the point cloud transformer for the terrain filtering of airborne LiDAR data",
+      "citation": "L. Cheng, R. Hao, Z. Cheng, T. Li, T. Wang, W. Lu, Y. Ding, H. Hu. Modeling the global relationship via the point cloud transformer for the terrain filtering of airborne LiDAR data. Remote Sensing 15 (2023) 5434. https://doi.org/10.3390/rs15235434",
+      "doi": "10.3390/rs15235434",
+      "url": "https://doi.org/10.3390/rs15235434",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S063",
+      "ref_key": "ref166",
+      "authors": "D. Nam, J. Lee, S. Lee",
+      "title": "The framework of aeronautical information system for volcanic ash hazard management",
+      "citation": "D. Nam, J. Lee, S. Lee. The framework of aeronautical information system for volcanic ash hazard management. The Journal of the Korea Institute of Intelligent Transport Systems 16 (1) (2017) 166–175. https://doi.org/10.12815/kits.2017.16.1.166",
+      "doi": "10.12815/kits.2017.16.1.166",
+      "url": "https://doi.org/10.12815/kits.2017.16.1.166",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S064",
+      "ref_key": "ref117",
+      "authors": "G. Bakó, Z. Szilágyi, Z. Bagdi, Z. Molnár, E. Góber, A. Molnár",
+      "title": "The GSD dependency of the eTOD photogrammetric survey",
+      "citation": "G. Bakó, Z. Szilágyi, Z. Bagdi, Z. Molnár, E. Góber, A. Molnár. The GSD dependency of the eTOD photogrammetric survey. CEAS Aeronautical Journal 11 (2020) 137–143. https://doi.org/10.1007/s13272-019-00407-z",
+      "doi": "10.1007/s13272-019-00407-z",
+      "url": "https://doi.org/10.1007/s13272-019-00407-z",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S065",
+      "ref_key": "ref119",
+      "authors": "S. Glinka, J. Bajer, D. Wierzbicki, K. Karwowska, M. Kędzierski",
+      "title": "The use of deep learning methods for object height estimation in high resolution satellite images",
+      "citation": "S. Glinka, J. Bajer, D. Wierzbicki, K. Karwowska, M. Kędzierski. The use of deep learning methods for object height estimation in high resolution satellite images. Sensors 23 (2023) 8162. https://doi.org/10.3390/s23198162",
+      "doi": "10.3390/s23198162",
+      "url": "https://doi.org/10.3390/s23198162",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S066",
+      "ref_key": "ref126",
+      "authors": "X. Lai, C. Liang, H. Zhang, J. Feng",
+      "title": "Helicopter path planning based on AIXM dataset and improved A* algorithm",
+      "citation": "X. Lai, C. Liang, H. Zhang, J. Feng. Helicopter path planning based on AIXM dataset and improved A* algorithm. Science Technology and Engineering 24 (14) (2024) 6099–6107 (in Chinese). https://doi.org/10.12404/j.issn.1671-1815.2305332",
+      "doi": "10.12404/j.issn.1671-1815.2305332",
+      "url": "https://doi.org/10.12404/j.issn.1671-1815.2305332",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S067",
+      "ref_key": "ref121",
+      "authors": "X. Lai, C. Liang, M. Zhu",
+      "title": "Research on data query and application of obstacle dataset based on spatio-temporal data model",
+      "citation": "X. Lai, C. Liang, M. Zhu. Research on data query and application of obstacle dataset based on spatio-temporal data model. Advances in Aeronautical Science and Engineering 14 (1) (2023) 165–174 (in Chinese). https://doi.org/10.16615/j.cnki.1674-8190.2023.01.20",
+      "doi": "10.16615/j.cnki.1674-8190.2023.01.20",
+      "url": "https://doi.org/10.16615/j.cnki.1674-8190.2023.01.20",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S068",
+      "ref_key": "ref109",
+      "authors": "J. Ma, Y. Liu, H.-Y. Zhang, R.-S. Yang, D. Delahaye",
+      "title": "Automatic detection of specific arrival procedures using clustering and knowledge-based filtering",
+      "citation": "J. Ma, Y. Liu, H.-Y. Zhang, R.-S. Yang, D. Delahaye. Automatic detection of specific arrival procedures using clustering and knowledge-based filtering. Aerospace 13 (2026) 351. https://doi.org/10.3390/aerospace13040351",
+      "doi": "10.3390/aerospace13040351",
+      "url": "https://doi.org/10.3390/aerospace13040351",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S069",
+      "ref_key": "ref097",
+      "authors": "A. Sarbach, T. Weber, K. Henggeler, L. Lutnyk, M. Raubal",
+      "title": "Evaluating and comparing airspace structure visualisation and perception on digital aeronautical charts",
+      "citation": "A. Sarbach, T. Weber, K. Henggeler, L. Lutnyk, M. Raubal. Evaluating and comparing airspace structure visualisation and perception on digital aeronautical charts. AGILE: GIScience Series 4 (2023), article 12. https://doi.org/10.5194/agile-giss-4-12-2023",
+      "doi": "10.5194/agile-giss-4-12-2023",
+      "url": "https://doi.org/10.5194/agile-giss-4-12-2023",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S070",
+      "ref_key": "ref104",
+      "authors": "N.A.S. Rashifaldo, T.A.M. Sinaga, G.T. Putra",
+      "title": "Review of waypoint database management in the Cartography Unit of the Aeronautical Information Services",
+      "citation": "N.A.S. Rashifaldo, T.A.M. Sinaga, G.T. Putra. Review of waypoint database management in the Cartography Unit of the Aeronautical Information Services. Jurnal Teknologi Kedirgantaraan 10 (2) (2025) 162–166. https://doi.org/10.35894/jtk.v10i2.291",
+      "doi": "10.35894/jtk.v10i2.291",
+      "url": "https://doi.org/10.35894/jtk.v10i2.291",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": "Checking or correction"
+    },
+    {
+      "id": "S071",
+      "ref_key": "ref106",
+      "authors": "M.E. Pakdil, R.N. Celik, Ö. Kaya, Y.C. Konak, C. Guney",
+      "title": "Smart aeronautical chart management system design",
+      "citation": "M.E. Pakdil, R.N. Celik, Ö. Kaya, Y.C. Konak, C. Guney. Smart aeronautical chart management system design. ISPRS Annals of the Photogrammetry, Remote Sensing and Spatial Information Sciences II-2/W2 (2015) 83–87. https://doi.org/10.5194/isprsannals-II-2-W2-83-2015",
+      "doi": "10.5194/isprsannals-II-2-W2-83-2015",
+      "url": "https://doi.org/10.5194/isprsannals-II-2-W2-83-2015",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S072",
+      "ref_key": "ref035",
+      "authors": "J. Feng",
+      "title": "Research on key technology of identifying and structuring feature elements of traditional terminal area aeronautical charts",
+      "citation": "J. Feng. Research on key technology of identifying and structuring feature elements of traditional terminal area aeronautical charts. Master’s thesis, Civil Aviation Flight University of China, 2025 (in Chinese).",
+      "doi": null,
+      "url": null,
+      "role": "Direct aeronautical information studies",
+      "record_count": 4,
+      "exchange_group": null
+    },
+    {
+      "id": "S073",
+      "ref_key": "ref105",
+      "authors": "X. Lai, J. Feng, H. Zhang, Y. Li",
+      "title": "Research on the construction of domain ontology PANS-Onto for flight procedure",
+      "citation": "X. Lai, J. Feng, H. Zhang, Y. Li. Research on the construction of domain ontology PANS-Onto for flight procedure. Information Research (1) (2025) 1–9 (in Chinese). https://doi.org/10.3969/j.issn.1005-8095.2025.01.001",
+      "doi": "10.3969/j.issn.1005-8095.2025.01.001",
+      "url": "https://doi.org/10.3969/j.issn.1005-8095.2025.01.001",
+      "role": "Direct aeronautical information studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S074",
+      "ref_key": "ref200",
+      "authors": "Z. Rezo, T. Mihetec, S. Steiner, A. Tikvica",
+      "title": "A paradox in aeronautical data processing: A case study review",
+      "citation": "Z. Rezo, T. Mihetec, S. Steiner, A. Tikvica. A paradox in aeronautical data processing: A case study review. Case Studies on Transport Policy 10 (2) (2022) 1366–1374. https://doi.org/10.1016/j.cstp.2022.04.020",
+      "doi": "10.1016/j.cstp.2022.04.020",
+      "url": "https://doi.org/10.1016/j.cstp.2022.04.020",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S075",
+      "ref_key": "ref023",
+      "authors": "B. Mi, Y. Fan",
+      "title": "A review: Development of named entity recognition (NER) technology for aeronautical information intelligence",
+      "citation": "B. Mi, Y. Fan, A review: Development of named entity recognition (NER) technology for aeronautical information intelligence, Artificial Intelligence Review 56 (2023) 1515–1542. https://doi.org/10.1007/s10462-022-10197-2",
+      "doi": "10.1007/s10462-022-10197-2",
+      "url": "https://doi.org/10.1007/s10462-022-10197-2",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S076",
+      "ref_key": "ref203",
+      "authors": "Z. Zhang, B. Han",
+      "title": "An improvement for spatial-temporal queries of ATMGRAPH",
+      "citation": "Z. Zhang, B. Han. An improvement for spatial-temporal queries of ATMGRAPH. International Journal of Advanced Computer Science and Applications 14 (9) (2023) 162–168. https://doi.org/10.14569/IJACSA.2023.0140917",
+      "doi": "10.14569/IJACSA.2023.0140917",
+      "url": "https://doi.org/10.14569/IJACSA.2023.0140917",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S077",
+      "ref_key": "ref204",
+      "authors": "M. Schrefl, B. Neumayr, S. Gruber, M. Hartmann, I. Tukarić, T. Radišić",
+      "title": "Creating an ATC knowledge graph in support of the artificial situational awareness system",
+      "citation": "M. Schrefl, B. Neumayr, S. Gruber, M. Hartmann, I. Tukarić, T. Radišić. Creating an ATC knowledge graph in support of the artificial situational awareness system. Transportation Research Procedia 64 (2022) 328–336. https://doi.org/10.1016/j.trpro.2022.09.037",
+      "doi": "10.1016/j.trpro.2022.09.037",
+      "url": "https://doi.org/10.1016/j.trpro.2022.09.037",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S078",
+      "ref_key": "ref167",
+      "authors": "A. Batra, S. Rajkumar, D. Nielsen, S.S.B. Clarke, K.M. Kalyanam, K. Tejasen, M. Ohsfeldt, M. Copp",
+      "title": "Document classification techniques for aviation letters of agreement",
+      "citation": "A. Batra, S. Rajkumar, D. Nielsen, S.S.B. Clarke, K.M. Kalyanam, K. Tejasen, M. Ohsfeldt, M. Copp. Document classification techniques for aviation letters of agreement. In: AIAA AVIATION Forum and Exposition, 2024, AIAA 2024-4358. https://doi.org/10.2514/6.2024-4358",
+      "doi": "10.2514/6.2024-4358",
+      "url": "https://doi.org/10.2514/6.2024-4358",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S079",
+      "ref_key": "ref024",
+      "authors": "Y. Lyu",
+      "title": "Exploration on the application of large artificial intelligence models in the field of aeronautical information services",
+      "citation": "Y. Lyu, Exploration on the application of large artificial intelligence models in the field of aeronautical information services, Aerospace Traffic and Safety 2 (2025) 184–189. https://doi.org/10.1016/j.aets.2025.12.003",
+      "doi": "10.1016/j.aets.2025.12.003",
+      "url": "https://doi.org/10.1016/j.aets.2025.12.003",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S080",
+      "ref_key": "ref168",
+      "authors": "S.S.B. Clarke, Z. Zhu, O. He, J.A. Almache, K. Kalyanam, R. Pai",
+      "title": "Natural language understanding and extraction of flight constraints recorded in letters of agreement",
+      "citation": "S.S.B. Clarke, Z. Zhu, O. He, J.A. Almache, K. Kalyanam, R. Pai. Natural language understanding and extraction of flight constraints recorded in letters of agreement. In: AIAA AVIATION 2022 Forum, 2022. NASA NTRS 20220007192. https://ntrs.nasa.gov/citations/20220007192",
+      "doi": null,
+      "url": "https://ntrs.nasa.gov/citations/20220007192",
+      "role": "Related operational studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S081",
+      "ref_key": "ref202",
+      "authors": "R.M. Keller, S. Ranjan, M.Y. Wei, M.M. Eshow",
+      "title": "Semantic representation and scale-up of integrated air traffic management data",
+      "citation": "R.M. Keller, S. Ranjan, M.Y. Wei, M.M. Eshow. Semantic representation and scale-up of integrated air traffic management data. In: Proceedings of the International Workshop on Semantic Big Data (SBD ’16), ACM, 2016, pp. 1–6. https://doi.org/10.1145/2928294.2928296",
+      "doi": "10.1145/2928294.2928296",
+      "url": "https://doi.org/10.1145/2928294.2928296",
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S082",
+      "ref_key": "ref108",
+      "authors": "A. Sarbach, P. Kiefer, M. Raubal",
+      "title": "Spatial information visualization on the flight deck: A systematic literature review",
+      "citation": "A. Sarbach, P. Kiefer, M. Raubal. Spatial information visualization on the flight deck: A systematic literature review. International Journal of Cartography (2026). https://doi.org/10.1080/23729333.2025.2603069",
+      "doi": "10.1080/23729333.2025.2603069",
+      "url": "https://doi.org/10.1080/23729333.2025.2603069",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S083",
+      "ref_key": "ref085",
+      "authors": "X. Lai, H. Zhang, K. Tang, Y. Liang",
+      "title": "A corpus construction method for entity recognition in the field of aeronautical information",
+      "citation": "X. Lai, H. Zhang, K. Tang, Y. Liang. A corpus construction method for entity recognition in the field of aeronautical information. Technology Intelligence Engineering 11 (4) (2025) 15–25 (in Chinese). https://doi.org/10.3772/j.issn.2095-915x.2025.04.002",
+      "doi": "10.3772/j.issn.2095-915x.2025.04.002",
+      "url": "https://doi.org/10.3772/j.issn.2095-915x.2025.04.002",
+      "role": "Direct aeronautical information studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S084",
+      "ref_key": "ref099",
+      "authors": "M.D.E.K. Gunathilaka, A.N.D. Perera, P.L. Weerasingha",
+      "title": "Application of neural network for automatic symbol recognition in production of electronic navigation charts from paper charts",
+      "citation": "M.D.E.K. Gunathilaka, A.N.D. Perera, P.L. Weerasingha. Application of neural network for automatic symbol recognition in production of electronic navigation charts from paper charts. The Journal of Navigation 77 (1) (2024) 116–123. https://doi.org/10.1017/S0373463324000201",
+      "doi": "10.1017/S0373463324000201",
+      "url": "https://doi.org/10.1017/S0373463324000201",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S085",
+      "ref_key": "ref100",
+      "authors": "J. Weinman, Z. Chen, B. Gafford, N. Gifford, A. Lamsal, L. Niehus-Staab",
+      "title": "Deep neural networks for text detection and recognition in historical maps",
+      "citation": "J. Weinman, Z. Chen, B. Gafford, N. Gifford, A. Lamsal, L. Niehus-Staab. Deep neural networks for text detection and recognition in historical maps. International Conference on Document Analysis and Recognition (2019) 902–909. https://doi.org/10.1109/ICDAR.2019.00149",
+      "doi": "10.1109/ICDAR.2019.00149",
+      "url": "https://doi.org/10.1109/ICDAR.2019.00149",
+      "role": "Transferable technical studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S086",
+      "ref_key": "ref054",
+      "authors": "J. Pyo, Y. Jiao, D. Jung, Z. Li, L. Jang, S. Kirsanova, J. Kim, Y. Lin, Q. Liu, J. Xie, H. Askari, N. Xu, M. Chen, Y.-Y. Chiang",
+      "title": "FRIEDA: Benchmarking multi-step cartographic reasoning in vision-language models",
+      "citation": "J. Pyo, Y. Jiao, D. Jung, Z. Li, L. Jang, S. Kirsanova, J. Kim, Y. Lin, Q. Liu, J. Xie, H. Askari, N. Xu, M. Chen, Y.-Y. Chiang. FRIEDA: Benchmarking multi-step cartographic reasoning in vision-language models. International Conference on Learning Representations (2026). arXiv:2512.08016v2. https://doi.org/10.48550/arXiv.2512.08016",
+      "doi": "10.48550/arXiv.2512.08016",
+      "url": "https://doi.org/10.48550/arXiv.2512.08016",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S087",
+      "ref_key": "ref055",
+      "authors": "S. Liu, Z. Zeng, T. Ren, F. Li, H. Zhang, J. Yang, Q. Jiang, C. Li, J. Yang, H. Su, J. Zhu, L. Zhang",
+      "title": "Grounding DINO: Marrying DINO with grounded pre-training for open-set object detection",
+      "citation": "S. Liu, Z. Zeng, T. Ren, F. Li, H. Zhang, J. Yang, Q. Jiang, C. Li, J. Yang, H. Su, J. Zhu, L. Zhang. Grounding DINO: Marrying DINO with grounded pre-training for open-set object detection. Computer Vision – ECCV 2024 (2024) 38–55. https://doi.org/10.1007/978-3-031-72970-6_3",
+      "doi": "10.1007/978-3-031-72970-6_3",
+      "url": "https://doi.org/10.1007/978-3-031-72970-6_3",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S088",
+      "ref_key": "ref101",
+      "authors": "M. Namgung, Y.-Y. Chiang",
+      "title": "Incorporating spatial context for post-OCR in map images",
+      "citation": "M. Namgung, Y.-Y. Chiang. Incorporating spatial context for post-OCR in map images. 5th ACM SIGSPATIAL International Workshop on AI for Geographic Knowledge Discovery (2022). https://doi.org/10.1145/3557918.3565864",
+      "doi": "10.1145/3557918.3565864",
+      "url": "https://doi.org/10.1145/3557918.3565864",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S089",
+      "ref_key": "ref030",
+      "authors": "Y. Lin, R. Olson, J. Wu, Y.-Y. Chiang, J. Weinman",
+      "title": "LIGHT: Multi-modal text linking on historical maps",
+      "citation": "Y. Lin, R. Olson, J. Wu, Y.-Y. Chiang, J. Weinman, LIGHT: Multi-modal text linking on historical maps, in: Document Analysis and Recognition – ICDAR 2025, Lecture Notes in Computer Science, vol. 16024, Springer, Cham, 2026, pp. 60–77. https://doi.org/10.1007/978-3-032-04617-8_4",
+      "doi": "10.1007/978-3-032-04617-8_4",
+      "url": "https://doi.org/10.1007/978-3-032-04617-8_4",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S090",
+      "ref_key": "ref113",
+      "authors": "X. Wu, L. Jiang, P.-S. Wang, Z. Liu, X. Liu, Y. Qiao, W. Ouyang, T. He, H. Zhao",
+      "title": "Point Transformer V3: Simpler faster stronger",
+      "citation": "X. Wu, L. Jiang, P.-S. Wang, Z. Liu, X. Liu, Y. Qiao, W. Ouyang, T. He, H. Zhao. Point Transformer V3: Simpler faster stronger. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2024) 4840–4851. https://doi.org/10.1109/CVPR52733.2024.00463",
+      "doi": "10.1109/CVPR52733.2024.00463",
+      "url": "https://doi.org/10.1109/CVPR52733.2024.00463",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S091",
+      "ref_key": "ref056",
+      "authors": "N. Ravi, V. Gabeur, Y.-T. Hu, R. Hu, C. Ryali, T. Ma, H. Khedr, R. Rädle, C. Rolland, L. Gustafson, E. Mintun, J. Pan, K.V. Alwala, N. Carion, C.-Y. Wu, R. Girshick, P. Dollár, C. Feichtenhofer",
+      "title": "SAM 2: Segment anything in images and videos",
+      "citation": "N. Ravi, V. Gabeur, Y.-T. Hu, R. Hu, C. Ryali, T. Ma, H. Khedr, R. Rädle, C. Rolland, L. Gustafson, E. Mintun, J. Pan, K.V. Alwala, N. Carion, C.-Y. Wu, R. Girshick, P. Dollár, C. Feichtenhofer. SAM 2: Segment anything in images and videos. International Conference on Learning Representations (2025).",
+      "doi": null,
+      "url": null,
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S092",
+      "ref_key": "ref103",
+      "authors": "J. Kim, Z. Li, Y. Lin, M. Namgung, L. Jang, Y.-Y. Chiang",
+      "title": "The mapKurator system: A complete pipeline for extracting and linking text from historical maps",
+      "citation": "J. Kim, Z. Li, Y. Lin, M. Namgung, L. Jang, Y.-Y. Chiang. The mapKurator system: A complete pipeline for extracting and linking text from historical maps. ACM SIGSPATIAL (2023), article 35. https://doi.org/10.1145/3589132.3625579",
+      "doi": "10.1145/3589132.3625579",
+      "url": "https://doi.org/10.1145/3589132.3625579",
+      "role": "Transferable technical studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S093",
+      "ref_key": "ref062",
+      "authors": "P. Li, T. Sun, Q. Tang, H. Yan, Y. Wu, X. Huang, X. Qiu",
+      "title": "CodeIE: Large code generation models are better few-shot information extractors",
+      "citation": "P. Li, T. Sun, Q. Tang, H. Yan, Y. Wu, X. Huang, X. Qiu. CodeIE: Large code generation models are better few-shot information extractors. Proceedings of the 61st Annual Meeting of the Association for Computational Linguistics, vol. 1 (2023) 15339–15353. https://doi.org/10.18653/v1/2023.acl-long.855",
+      "doi": "10.18653/v1/2023.acl-long.855",
+      "url": "https://doi.org/10.18653/v1/2023.acl-long.855",
+      "role": "Transferable technical studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S094",
+      "ref_key": "ref137",
+      "authors": "Y. Yao, D. Ye, P. Li, X. Han, Y. Lin, Z. Liu, Z. Liu, L. Huang, J. Zhou, M. Sun",
+      "title": "DocRED: A large-scale document-level relation extraction dataset",
+      "citation": "Y. Yao, D. Ye, P. Li, X. Han, Y. Lin, Z. Liu, Z. Liu, L. Huang, J. Zhou, M. Sun. DocRED: A large-scale document-level relation extraction dataset. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (2019) 764–777. https://doi.org/10.18653/v1/P19-1074",
+      "doi": "10.18653/v1/P19-1074",
+      "url": "https://doi.org/10.18653/v1/P19-1074",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S095",
+      "ref_key": "ref138",
+      "authors": "W. Zhou, K. Huang, T. Ma, J. Huang",
+      "title": "Document-level relation extraction with adaptive thresholding and localized context pooling",
+      "citation": "W. Zhou, K. Huang, T. Ma, J. Huang. Document-level relation extraction with adaptive thresholding and localized context pooling. Proceedings of the AAAI Conference on Artificial Intelligence 35 (16) (2021) 14612–14620. https://doi.org/10.1609/aaai.v35i16.17717",
+      "doi": "10.1609/aaai.v35i16.17717",
+      "url": "https://doi.org/10.1609/aaai.v35i16.17717",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S096",
+      "ref_key": "ref194",
+      "authors": "H.V. Nguyen, F. Gelli, S. Poria",
+      "title": "DOZEN: Cross-domain zero shot named entity recognition with knowledge graph",
+      "citation": "H.V. Nguyen, F. Gelli, S. Poria. DOZEN: Cross-domain zero shot named entity recognition with knowledge graph. Proceedings of the 44th International ACM SIGIR Conference on Research and Development in Information Retrieval (2021) 1642–1646. https://doi.org/10.1145/3404835.3463113",
+      "doi": "10.1145/3404835.3463113",
+      "url": "https://doi.org/10.1145/3404835.3463113",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S097",
+      "ref_key": "ref058",
+      "authors": "U. Zaratiana, G. Pasternak, O. Boyd, G. Hurn-Maloney, A. Lewis",
+      "title": "GLiNER2: Schema-driven multi-task learning for structured information extraction",
+      "citation": "U. Zaratiana, G. Pasternak, O. Boyd, G. Hurn-Maloney, A. Lewis. GLiNER2: Schema-driven multi-task learning for structured information extraction. Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing: System Demonstrations (2025) 130–140. https://doi.org/10.18653/v1/2025.emnlp-demos.10",
+      "doi": "10.18653/v1/2025.emnlp-demos.10",
+      "url": "https://doi.org/10.18653/v1/2025.emnlp-demos.10",
+      "role": "Transferable technical studies",
+      "record_count": 3,
+      "exchange_group": null
+    },
+    {
+      "id": "S098",
+      "ref_key": "ref057",
+      "authors": "U. Zaratiana, N. Tomeh, P. Holat, T. Charnois",
+      "title": "GLiNER: Generalist model for named entity recognition using bidirectional transformer",
+      "citation": "U. Zaratiana, N. Tomeh, P. Holat, T. Charnois. GLiNER: Generalist model for named entity recognition using bidirectional transformer. Proceedings of the 2024 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, vol. 1 (2024) 5364–5376. https://doi.org/10.18653/v1/2024.naacl-long.300",
+      "doi": "10.18653/v1/2024.naacl-long.300",
+      "url": "https://doi.org/10.18653/v1/2024.naacl-long.300",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S099",
+      "ref_key": "ref059",
+      "authors": "O. Sainz, I. García-Ferrero, R. Agerri, O. Lopez de Lacalle, G. Rigau, E. Agirre",
+      "title": "GoLLIE: Annotation guidelines improve zero-shot information-extraction",
+      "citation": "O. Sainz, I. García-Ferrero, R. Agerri, O. Lopez de Lacalle, G. Rigau, E. Agirre. GoLLIE: Annotation guidelines improve zero-shot information-extraction. International Conference on Learning Representations (2024).",
+      "doi": null,
+      "url": null,
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S100",
+      "ref_key": "ref061",
+      "authors": "X. Wang, W. Zhou, C. Zu, H. Xia, T. Chen, Y. Zhang, R. Zheng, J. Ye, Q. Zhang, T. Gui, J. Kang, J. Yang, S. Li, C. Du",
+      "title": "InstructUIE: Multi-task instruction tuning for unified information extraction",
+      "citation": "X. Wang, W. Zhou, C. Zu, H. Xia, T. Chen, Y. Zhang, R. Zheng, J. Ye, Q. Zhang, T. Gui, J. Kang, J. Yang, S. Li, C. Du. InstructUIE: Multi-task instruction tuning for unified information extraction. arXiv:2304.08085v1 (2023). https://doi.org/10.48550/arXiv.2304.08085",
+      "doi": "10.48550/arXiv.2304.08085",
+      "url": "https://doi.org/10.48550/arXiv.2304.08085",
+      "role": "Transferable technical studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S101",
+      "ref_key": "ref063",
+      "authors": "Z. Li, Y. Zeng, Y. Zuo, W. Ren, W. Liu, M. Su, Y. Guo, Y. Liu, X. Li, Z. Hu, L. Bai, W. Li, Y. Liu, P. Yang, X. Jin, J. Guo, X. Cheng",
+      "title": "KnowCoder: Coding structured knowledge into LLMs for universal information extraction",
+      "citation": "Z. Li, Y. Zeng, Y. Zuo, W. Ren, W. Liu, M. Su, Y. Guo, Y. Liu, X. Li, Z. Hu, L. Bai, W. Li, Y. Liu, P. Yang, X. Jin, J. Guo, X. Cheng. KnowCoder: Coding structured knowledge into LLMs for universal information extraction. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics, vol. 1 (2024) 8758–8779. https://doi.org/10.18653/v1/2024.acl-long.475",
+      "doi": "10.18653/v1/2024.acl-long.475",
+      "url": "https://doi.org/10.18653/v1/2024.acl-long.475",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S102",
+      "ref_key": "ref195",
+      "authors": "B.Y. Lin, W. Lu",
+      "title": "Neural adaptation layers for cross-domain named entity recognition",
+      "citation": "B.Y. Lin, W. Lu. Neural adaptation layers for cross-domain named entity recognition. Proceedings of the 2018 Conference on Empirical Methods in Natural Language Processing (2018) 2012–2022. https://doi.org/10.18653/v1/D18-1226",
+      "doi": "10.18653/v1/D18-1226",
+      "url": "https://doi.org/10.18653/v1/D18-1226",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S103",
+      "ref_key": "ref139",
+      "authors": "L. Menotti, S. Marchesin, G. Silvello",
+      "title": "Ontology-driven structural regularization for document-level relation extraction",
+      "citation": "L. Menotti, S. Marchesin, G. Silvello. Ontology-driven structural regularization for document-level relation extraction. Proceedings of the 2026 Conference on Empirical Methods in Natural Language Processing (2026) 756–773. https://doi.org/10.18653/2026.emnlp-main.35",
+      "doi": "10.18653/2026.emnlp-main.35",
+      "url": "https://doi.org/10.18653/2026.emnlp-main.35",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S104",
+      "ref_key": "ref193",
+      "authors": "T. Liu, J.-G. Yao, C.-Y. Lin",
+      "title": "Towards improving neural named entity recognition with gazetteers",
+      "citation": "T. Liu, J.-G. Yao, C.-Y. Lin. Towards improving neural named entity recognition with gazetteers. Proceedings of the 57th Annual Meeting of the Association for Computational Linguistics (2019) 5301–5307. https://doi.org/10.18653/v1/P19-1524",
+      "doi": "10.18653/v1/P19-1524",
+      "url": "https://doi.org/10.18653/v1/P19-1524",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S105",
+      "ref_key": "ref060",
+      "authors": "Y. Lu, Q. Liu, D. Dai, X. Xiao, H. Lin, X. Han, L. Sun, H. Wu",
+      "title": "Unified structure generation for universal information extraction",
+      "citation": "Y. Lu, Q. Liu, D. Dai, X. Xiao, H. Lin, X. Han, L. Sun, H. Wu. Unified structure generation for universal information extraction. Proceedings of the 60th Annual Meeting of the Association for Computational Linguistics, vol. 1 (2022) 5755–5772. https://doi.org/10.18653/v1/2022.acl-long.395",
+      "doi": "10.18653/v1/2022.acl-long.395",
+      "url": "https://doi.org/10.18653/v1/2022.acl-long.395",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S106",
+      "ref_key": "ref046",
+      "authors": "H. Wei, Y. Sun, Y. Li",
+      "title": "DeepSeek-OCR: Contexts optical compression",
+      "citation": "H. Wei, Y. Sun, Y. Li. DeepSeek-OCR: Contexts optical compression. arXiv:2510.18234v1 (2025). https://doi.org/10.48550/arXiv.2510.18234",
+      "doi": "10.48550/arXiv.2510.18234",
+      "url": "https://doi.org/10.48550/arXiv.2510.18234",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S107",
+      "ref_key": "ref039",
+      "authors": "M. Li, Y. Xu, L. Cui, S. Huang, F. Wei, Z. Li, M. Zhou",
+      "title": "DocBank: A benchmark dataset for document layout analysis",
+      "citation": "M. Li, Y. Xu, L. Cui, S. Huang, F. Wei, Z. Li, M. Zhou. DocBank: A benchmark dataset for document layout analysis. Proceedings of the 28th International Conference on Computational Linguistics (2020) 949–960. https://doi.org/10.18653/v1/2020.coling-main.82",
+      "doi": "10.18653/v1/2020.coling-main.82",
+      "url": "https://doi.org/10.18653/v1/2020.coling-main.82",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S108",
+      "ref_key": "ref040",
+      "authors": "B. Pfitzmann, C. Auer, M. Dolfi, A.S. Nassar, P. Staar",
+      "title": "DocLayNet: A large human-annotated dataset for document-layout segmentation",
+      "citation": "B. Pfitzmann, C. Auer, M. Dolfi, A.S. Nassar, P. Staar. DocLayNet: A large human-annotated dataset for document-layout segmentation. Proceedings of the 28th ACM SIGKDD Conference on Knowledge Discovery and Data Mining (2022). https://doi.org/10.1145/3534678.3539043",
+      "doi": "10.1145/3534678.3539043",
+      "url": "https://doi.org/10.1145/3534678.3539043",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S109",
+      "ref_key": "ref042",
+      "authors": "Z. Zhao, H. Kang, G. Liang, B. Wang, C. He",
+      "title": "DocLayout-YOLO: Axis-attentive document layout detector with mesh-guided synthetic pretraining",
+      "citation": "Z. Zhao, H. Kang, G. Liang, B. Wang, C. He. DocLayout-YOLO: Axis-attentive document layout detector with mesh-guided synthetic pretraining. arXiv:2610.28171v1 (2026). https://doi.org/10.48550/arXiv.2610.28171",
+      "doi": "10.48550/arXiv.2610.28171",
+      "url": "https://doi.org/10.48550/arXiv.2610.28171",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S110",
+      "ref_key": "ref041",
+      "authors": "Z. Zhao, H. Kang, B. Wang, C. He",
+      "title": "DocLayout-YOLO: Enhancing document layout analysis through diverse synthetic data and global-to-local adaptive perception",
+      "citation": "Z. Zhao, H. Kang, B. Wang, C. He. DocLayout-YOLO: Enhancing document layout analysis through diverse synthetic data and global-to-local adaptive perception. arXiv:2410.12628v1 (2024). https://doi.org/10.48550/arXiv.2410.12628",
+      "doi": "10.48550/arXiv.2410.12628",
+      "url": "https://doi.org/10.48550/arXiv.2410.12628",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S111",
+      "ref_key": "ref074",
+      "authors": "C. Auer et al.",
+      "title": "Docling Technical Report",
+      "citation": "C. Auer et al. Docling Technical Report. IBM Research (2024). arXiv:2408.09869. https://doi.org/10.48550/arXiv.2408.09869",
+      "doi": "10.48550/arXiv.2408.09869",
+      "url": "https://doi.org/10.48550/arXiv.2408.09869",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S112",
+      "ref_key": "ref077",
+      "authors": "D. Wang, N. Raman, M. Sibue, Z. Ma, P. Babkin, S. Kaur, Y. Pei, A. Nourbakhsh, X. Liu",
+      "title": "DocLLM: A layout-aware generative language model for multimodal document understanding",
+      "citation": "D. Wang, N. Raman, M. Sibue, Z. Ma, P. Babkin, S. Kaur, Y. Pei, A. Nourbakhsh, X. Liu. DocLLM: A layout-aware generative language model for multimodal document understanding. Proceedings of the 62nd Annual Meeting of the Association for Computational Linguistics, vol. 1 (2024) 8529–8548. https://doi.org/10.18653/v1/2024.acl-long.463",
+      "doi": "10.18653/v1/2024.acl-long.463",
+      "url": "https://doi.org/10.18653/v1/2024.acl-long.463",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S113",
+      "ref_key": "ref045",
+      "authors": "H. Wei, C. Liu, J. Chen, J. Wang, L. Kong, Y. Xu, Z. Ge, L. Zhao, J. Sun, Y. Peng, C. Han, X. Zhang",
+      "title": "General OCR theory: Towards OCR-2.0 via a unified end-to-end model",
+      "citation": "H. Wei, C. Liu, J. Chen, J. Wang, L. Kong, Y. Xu, Z. Ge, L. Zhao, J. Sun, Y. Peng, C. Han, X. Zhang. General OCR theory: Towards OCR-2.0 via a unified end-to-end model. arXiv:2409.01704v1 (2024). https://doi.org/10.48550/arXiv.2409.01704",
+      "doi": "10.48550/arXiv.2409.01704",
+      "url": "https://doi.org/10.48550/arXiv.2409.01704",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S114",
+      "ref_key": "ref081",
+      "authors": "B. Smock, R. Pesala, R. Abraham",
+      "title": "GriTS: Grid table similarity metric for table structure recognition",
+      "citation": "B. Smock, R. Pesala, R. Abraham. GriTS: Grid table similarity metric for table structure recognition. Document Analysis and Recognition – ICDAR 2023 (2023) 535–549. https://doi.org/10.1007/978-3-031-41734-4_33",
+      "doi": "10.1007/978-3-031-41734-4_33",
+      "url": "https://doi.org/10.1007/978-3-031-41734-4_33",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S115",
+      "ref_key": "ref050",
+      "authors": "Z. Li, Z. Ma, J. Chen, J. Zhang, Z. Su, Y. Zhang, Z. Yu, R. Liu, X. Lv, B. Li, J. Gao, Z. Zhang, C. Yuan, B. Li, W. Hu",
+      "title": "How far is document parsing from solved? PureDocBench: A source-traceable benchmark across clean, degraded, and real-world settings",
+      "citation": "Z. Li, Z. Ma, J. Chen, J. Zhang, Z. Su, Y. Zhang, Z. Yu, R. Liu, X. Lv, B. Li, J. Gao, Z. Zhang, C. Yuan, B. Li, W. Hu. How far is document parsing from solved? PureDocBench: A source-traceable benchmark across clean, degraded, and real-world settings. arXiv:2605.07492v2 (2026). https://doi.org/10.48550/arXiv.2605.07492",
+      "doi": "10.48550/arXiv.2605.07492",
+      "url": "https://doi.org/10.48550/arXiv.2605.07492",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S116",
+      "ref_key": "ref079",
+      "authors": "X. Zhong, E. ShafieiBavani, A. Jimeno Yepes",
+      "title": "Image-based table recognition: Data, model, and evaluation",
+      "citation": "X. Zhong, E. ShafieiBavani, A. Jimeno Yepes. Image-based table recognition: Data, model, and evaluation. European Conference on Computer Vision (2020) 564–580. https://doi.org/10.1007/978-3-030-58589-1_34",
+      "doi": "10.1007/978-3-030-58589-1_34",
+      "url": "https://doi.org/10.1007/978-3-030-58589-1_34",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S117",
+      "ref_key": "ref076",
+      "authors": "Y. Huang, T. Lv, L. Cui, Y. Lu, F. Wei",
+      "title": "LayoutLMv3: Pre-training for Document AI with unified text and image masking",
+      "citation": "Y. Huang, T. Lv, L. Cui, Y. Lu, F. Wei. LayoutLMv3: Pre-training for Document AI with unified text and image masking. Proceedings of the 30th ACM International Conference on Multimedia (2022) 4083–4091. https://doi.org/10.1145/3503161.3548112",
+      "doi": "10.1145/3503161.3548112",
+      "url": "https://doi.org/10.1145/3503161.3548112",
+      "role": "Transferable technical studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S118",
+      "ref_key": "ref075",
+      "authors": "J. Niu et al.",
+      "title": "MinerU2.5: A decoupled vision-language model for efficient high-resolution document parsing",
+      "citation": "J. Niu et al. MinerU2.5: A decoupled vision-language model for efficient high-resolution document parsing. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics, Industry Track (2026) 13–42. https://doi.org/10.18653/v1/2026.acl-industry.3",
+      "doi": "10.18653/v1/2026.acl-industry.3",
+      "url": "https://doi.org/10.18653/v1/2026.acl-industry.3",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S119",
+      "ref_key": "ref044",
+      "authors": "G. Kim, T. Hong, M. Yim, J. Nam, J. Park, J. Yim, W. Hwang, S. Yun, D. Han, S. Park",
+      "title": "OCR-free document understanding transformer",
+      "citation": "G. Kim, T. Hong, M. Yim, J. Nam, J. Park, J. Yim, W. Hwang, S. Yun, D. Han, S. Park. OCR-free document understanding transformer. Computer Vision – ECCV 2022 (2022) 498–517. https://doi.org/10.1007/978-3-031-19815-1_29",
+      "doi": "10.1007/978-3-031-19815-1_29",
+      "url": "https://doi.org/10.1007/978-3-031-19815-1_29",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S120",
+      "ref_key": "ref049",
+      "authors": "L. Ouyang, Y. Qu, H. Zhou, J. Zhu, R. Zhang, Q. Lin, B. Wang, Z. Zhao, M. Jiang, X. Zhao, J. Shi, F. Wu, P. Chu, M. Liu, Z. Li, C. Xu, B. Zhang, B. Shi, Z. Tu, C. He",
+      "title": "OmniDocBench: Benchmarking diverse PDF document parsing with comprehensive annotations",
+      "citation": "L. Ouyang, Y. Qu, H. Zhou, J. Zhu, R. Zhang, Q. Lin, B. Wang, Z. Zhao, M. Jiang, X. Zhao, J. Shi, F. Wu, P. Chu, M. Liu, Z. Li, C. Xu, B. Zhang, B. Shi, Z. Tu, C. He. OmniDocBench: Benchmarking diverse PDF document parsing with comprehensive annotations. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2025) 24838–24848. https://doi.org/10.1109/CVPR52734.2025.02313",
+      "doi": "10.1109/CVPR52734.2025.02313",
+      "url": "https://doi.org/10.1109/CVPR52734.2025.02313",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S121",
+      "ref_key": "ref048",
+      "authors": "C. Cui, T. Sun, S. Liang, T. Gao, Z. Zhang, J. Liu, X. Wang, C. Zhou, H. Liu, M. Lin, Y. Zhang, Y. Zhang, Y. Liu, D. Yu, Y. Ma",
+      "title": "PaddleOCR-VL-1.5: Towards a multi-task 0.9B VLM for robust in-the-wild document parsing",
+      "citation": "C. Cui, T. Sun, S. Liang, T. Gao, Z. Zhang, J. Liu, X. Wang, C. Zhou, H. Liu, M. Lin, Y. Zhang, Y. Zhang, Y. Liu, D. Yu, Y. Ma. PaddleOCR-VL-1.5: Towards a multi-task 0.9B VLM for robust in-the-wild document parsing. arXiv:2601.21957v2 (2026). https://doi.org/10.48550/arXiv.2601.21957",
+      "doi": "10.48550/arXiv.2601.21957",
+      "url": "https://doi.org/10.48550/arXiv.2601.21957",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S122",
+      "ref_key": "ref047",
+      "authors": "C. Cui, T. Sun, S. Liang, T. Gao, Z. Zhang, J. Liu, X. Wang, C. Zhou, H. Liu, M. Lin, Y. Zhang, Y. Zhang, H. Zheng, J. Zhang, J. Zhang, Y. Liu, D. Yu, Y. Ma",
+      "title": "PaddleOCR-VL: Boosting multilingual document parsing via a 0.9B ultra-compact vision-language model",
+      "citation": "C. Cui, T. Sun, S. Liang, T. Gao, Z. Zhang, J. Liu, X. Wang, C. Zhou, H. Liu, M. Lin, Y. Zhang, Y. Zhang, H. Zheng, J. Zhang, J. Zhang, Y. Liu, D. Yu, Y. Ma. PaddleOCR-VL: Boosting multilingual document parsing via a 0.9B ultra-compact vision-language model. arXiv:2510.14528v4 (2025). https://doi.org/10.48550/arXiv.2510.14528",
+      "doi": "10.48550/arXiv.2510.14528",
+      "url": "https://doi.org/10.48550/arXiv.2510.14528",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S123",
+      "ref_key": "ref029",
+      "authors": "B. Smock, R. Pesala, R. Abraham",
+      "title": "PubTables-1M: Towards comprehensive table extraction from unstructured documents",
+      "citation": "B. Smock, R. Pesala, R. Abraham, PubTables-1M: Towards comprehensive table extraction from unstructured documents, in: Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), 2022, pp. 4634–4642. https://doi.org/10.1109/CVPR52688.2022.00459",
+      "doi": "10.1109/CVPR52688.2022.00459",
+      "url": "https://doi.org/10.1109/CVPR52688.2022.00459",
+      "role": "Transferable technical studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S124",
+      "ref_key": "ref052",
+      "authors": "M. Huang, Y. Liu, Z. Peng, C. Liu, D. Lin, S. Zhu, N. Yuan, K. Ding, L. Jin",
+      "title": "SwinTextSpotter: Scene text spotting via better synergy between text detection and text recognition",
+      "citation": "M. Huang, Y. Liu, Z. Peng, C. Liu, D. Lin, S. Zhu, N. Yuan, K. Ding, L. Jin. SwinTextSpotter: Scene text spotting via better synergy between text detection and text recognition. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2022) 4593–4603. https://doi.org/10.1109/CVPR52688.2022.00455",
+      "doi": "10.1109/CVPR52688.2022.00455",
+      "url": "https://doi.org/10.1109/CVPR52688.2022.00455",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S125",
+      "ref_key": "ref080",
+      "authors": "A. Nassar, N. Livathinos, M. Lysak, P. Staar",
+      "title": "TableFormer: Table structure understanding with transformers",
+      "citation": "A. Nassar, N. Livathinos, M. Lysak, P. Staar. TableFormer: Table structure understanding with transformers. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2022) 4614–4623. https://doi.org/10.1109/CVPR52688.2022.00457",
+      "doi": "10.1109/CVPR52688.2022.00457",
+      "url": "https://doi.org/10.1109/CVPR52688.2022.00457",
+      "role": "Transferable technical studies",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S126",
+      "ref_key": "ref053",
+      "authors": "X. Zhang, Y. Su, S. Tripathi, Z. Tu",
+      "title": "Text spotting transformers",
+      "citation": "X. Zhang, Y. Su, S. Tripathi, Z. Tu. Text spotting transformers. Proceedings of the IEEE/CVF Conference on Computer Vision and Pattern Recognition (2022) 9519–9528. https://doi.org/10.1109/CVPR52688.2022.00930",
+      "doi": "10.1109/CVPR52688.2022.00930",
+      "url": "https://doi.org/10.1109/CVPR52688.2022.00930",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S127",
+      "ref_key": "ref051",
+      "authors": "J. Poznanski, K. Lo, L. Soldaini",
+      "title": "The olmOCR Project: Building fully open OCR using VLMs",
+      "citation": "J. Poznanski, K. Lo, L. Soldaini. The olmOCR Project: Building fully open OCR using VLMs. Proceedings of the 64th Annual Meeting of the Association for Computational Linguistics, vol. 3, System Demonstrations (2026) 626–635. https://doi.org/10.18653/v1/2026.acl-demo.62",
+      "doi": "10.18653/v1/2026.acl-demo.62",
+      "url": "https://doi.org/10.18653/v1/2026.acl-demo.62",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S128",
+      "ref_key": "ref043",
+      "authors": "M. Li, T. Lv, J. Chen, L. Cui, Y. Lu, D. Florencio, C. Zhang, Z. Li, F. Wei",
+      "title": "TrOCR: Transformer-based optical character recognition with pre-trained models",
+      "citation": "M. Li, T. Lv, J. Chen, L. Cui, Y. Lu, D. Florencio, C. Zhang, Z. Li, F. Wei. TrOCR: Transformer-based optical character recognition with pre-trained models. Proceedings of the AAAI Conference on Artificial Intelligence 37 (11) (2023) 13094–13102. https://doi.org/10.1609/aaai.v37i11.26538",
+      "doi": "10.1609/aaai.v37i11.26538",
+      "url": "https://doi.org/10.1609/aaai.v37i11.26538",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S129",
+      "ref_key": "ref087",
+      "authors": "E. Rahm, P.A. Bernstein",
+      "title": "A survey of approaches to automatic schema matching",
+      "citation": "E. Rahm, P.A. Bernstein. A survey of approaches to automatic schema matching. The VLDB Journal 10 (2001) 334–350. https://doi.org/10.1007/s007780100057",
+      "doi": "10.1007/s007780100057",
+      "url": "https://doi.org/10.1007/s007780100057",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S130",
+      "ref_key": "ref090",
+      "authors": "Y. He, J. Chen, D. Antonyrajah, I. Horrocks",
+      "title": "BERTMap: A BERT-based ontology alignment system",
+      "citation": "Y. He, J. Chen, D. Antonyrajah, I. Horrocks. BERTMap: A BERT-based ontology alignment system. Proceedings of the AAAI Conference on Artificial Intelligence 36 (5) (2022) 5684–5691. https://doi.org/10.1609/aaai.v36i5.20510",
+      "doi": "10.1609/aaai.v36i5.20510",
+      "url": "https://doi.org/10.1609/aaai.v36i5.20510",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S131",
+      "ref_key": "ref182",
+      "authors": "N. Seedat, M. van der Schaar",
+      "title": "Bootstrapping self-improvement of language model programs for zero-shot schema matching",
+      "citation": "N. Seedat, M. van der Schaar. Bootstrapping self-improvement of language model programs for zero-shot schema matching. Proceedings of the 42nd International Conference on Machine Learning, Proceedings of Machine Learning Research 267 (2025) 53791–53826. https://proceedings.mlr.press/v267/seedat25a.html",
+      "doi": null,
+      "url": "https://proceedings.mlr.press/v267/seedat25a.html",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S132",
+      "ref_key": "ref180",
+      "authors": "Y. Li, J. Li, Y. Suhara, A. Doan, W.-C. Tan",
+      "title": "Deep entity matching with pre-trained language models",
+      "citation": "Y. Li, J. Li, Y. Suhara, A. Doan, W.-C. Tan. Deep entity matching with pre-trained language models. Proceedings of the VLDB Endowment 14 (1) (2020) 50–60. https://doi.org/10.14778/3421424.3421431",
+      "doi": "10.14778/3421424.3421431",
+      "url": "https://doi.org/10.14778/3421424.3421431",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S133",
+      "ref_key": "ref088",
+      "authors": "J. Madhavan, P.A. Bernstein, E. Rahm",
+      "title": "Generic schema matching with Cupid",
+      "citation": "J. Madhavan, P.A. Bernstein, E. Rahm. Generic schema matching with Cupid. Proceedings of the 27th International Conference on Very Large Data Bases (2001) 49–58.",
+      "doi": null,
+      "url": null,
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S134",
+      "ref_key": "ref064",
+      "authors": "M. Parciak, B. Vandevoort, F. Neven, L.M. Peeters, S. Vansummeren",
+      "title": "LLM-Matcher: A name-based schema matching tool using large language models",
+      "citation": "M. Parciak, B. Vandevoort, F. Neven, L.M. Peeters, S. Vansummeren. LLM-Matcher: A name-based schema matching tool using large language models. Companion of the 2025 International Conference on Management of Data (2025) 203–206. https://doi.org/10.1145/3722212.3725112",
+      "doi": "10.1145/3722212.3725112",
+      "url": "https://doi.org/10.1145/3722212.3725112",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S135",
+      "ref_key": "ref091",
+      "authors": "H. Babaei Giglou, J. D’Souza, F. Engel, S. Auer",
+      "title": "LLMs4OM: Matching ontologies with large language models",
+      "citation": "H. Babaei Giglou, J. D’Souza, F. Engel, S. Auer. LLMs4OM: Matching ontologies with large language models. The Semantic Web: ESWC 2024 Satellite Events, Part I, Springer (2025) 25–35. https://doi.org/10.1007/978-3-031-78952-6_3",
+      "doi": "10.1007/978-3-031-78952-6_3",
+      "url": "https://doi.org/10.1007/978-3-031-78952-6_3",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S136",
+      "ref_key": "ref067",
+      "authors": "Y. Liu, E.H.M. Pena, A. Santos, E. Wu, J. Freire",
+      "title": "Magneto: Combining small and large language models for schema matching",
+      "citation": "Y. Liu, E.H.M. Pena, A. Santos, E. Wu, J. Freire. Magneto: Combining small and large language models for schema matching. Proceedings of the VLDB Endowment 18 (8) (2025) 2681–2694. https://doi.org/10.14778/3742728.3742757",
+      "doi": "10.14778/3742728.3742757",
+      "url": "https://doi.org/10.14778/3742728.3742757",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S137",
+      "ref_key": "ref066",
+      "authors": "E. Sheetrit, M. Brief, M. Mishaeli, O. Elisha",
+      "title": "ReMatch: Retrieval enhanced schema matching with LLMs",
+      "citation": "E. Sheetrit, M. Brief, M. Mishaeli, O. Elisha. ReMatch: Retrieval enhanced schema matching with LLMs. arXiv:2403.01567v2 (2024). https://doi.org/10.48550/arXiv.2403.01567",
+      "doi": "10.48550/arXiv.2403.01567",
+      "url": "https://doi.org/10.48550/arXiv.2403.01567",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S138",
+      "ref_key": "ref089",
+      "authors": "D. Aumueller, H.-H. Do, S. Massmann, E. Rahm",
+      "title": "Schema and ontology matching with COMA++",
+      "citation": "D. Aumueller, H.-H. Do, S. Massmann, E. Rahm. Schema and ontology matching with COMA++. Proceedings of the 2005 ACM SIGMOD International Conference on Management of Data (2005) 906–908. https://doi.org/10.1145/1066157.1066283",
+      "doi": "10.1145/1066157.1066283",
+      "url": "https://doi.org/10.1145/1066157.1066283",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S139",
+      "ref_key": "ref065",
+      "authors": "M. Parciak, B. Vandevoort, F. Neven, L.M. Peeters, S. Vansummeren",
+      "title": "Schema matching with large language models: An experimental study",
+      "citation": "M. Parciak, B. Vandevoort, F. Neven, L.M. Peeters, S. Vansummeren. Schema matching with large language models: An experimental study. VLDB 2024 Tabular Data Analysis Workshop (TaDA), 2024. https://www.vldb.org/workshops/2024/proceedings/TaDA/TaDA.8.pdf",
+      "doi": null,
+      "url": "https://www.vldb.org/workshops/2024/proceedings/TaDA/TaDA.8.pdf",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S140",
+      "ref_key": "ref189",
+      "authors": "E. Cibrián, J. Olivert-Iserte, J. Llorens, J.M. Álvarez-Rodríguez",
+      "title": "An agent-based approach for the automatic generation of valid SysMLv2 models in industrial contexts",
+      "citation": "E. Cibrián, J. Olivert-Iserte, J. Llorens, J.M. Álvarez-Rodríguez. An agent-based approach for the automatic generation of valid SysMLv2 models in industrial contexts. Computers in Industry 172 (2025) 104350. https://doi.org/10.1016/j.compind.2025.104350",
+      "doi": "10.1016/j.compind.2025.104350",
+      "url": "https://doi.org/10.1016/j.compind.2025.104350",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S141",
+      "ref_key": "ref183",
+      "authors": "X. Xiong, H. Cai, H. Yu, B. Shen, P. Hu",
+      "title": "DR-RAG: Domain-rule-based retrieval-augmented generation for aviation digital model design",
+      "citation": "X. Xiong, H. Cai, H. Yu, B. Shen, P. Hu. DR-RAG: Domain-rule-based retrieval-augmented generation for aviation digital model design. Advanced Engineering Informatics 68 (2025) 103688. https://doi.org/10.1016/j.aei.2025.103688",
+      "doi": "10.1016/j.aei.2025.103688",
+      "url": "https://doi.org/10.1016/j.aei.2025.103688",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S142",
+      "ref_key": "ref190",
+      "authors": "K. Park, J. Wang, T. Berg-Kirkpatrick, N. Polikarpova, L. D’Antoni",
+      "title": "Grammar-aligned decoding",
+      "citation": "K. Park, J. Wang, T. Berg-Kirkpatrick, N. Polikarpova, L. D’Antoni. Grammar-aligned decoding. Advances in Neural Information Processing Systems 37 (2024) 24547–24568. https://doi.org/10.52202/079017-0774",
+      "doi": "10.52202/079017-0774",
+      "url": "https://doi.org/10.52202/079017-0774",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S143",
+      "ref_key": "ref070",
+      "authors": "S. Geng, M. Josifoski, M. Peyrard, R. West",
+      "title": "Grammar-constrained decoding for structured NLP tasks without finetuning",
+      "citation": "S. Geng, M. Josifoski, M. Peyrard, R. West. Grammar-constrained decoding for structured NLP tasks without finetuning. Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing (2023) 10932–10952. https://doi.org/10.18653/v1/2023.emnlp-main.674",
+      "doi": "10.18653/v1/2023.emnlp-main.674",
+      "url": "https://doi.org/10.18653/v1/2023.emnlp-main.674",
+      "role": "Transferable technical studies",
+      "record_count": 3,
+      "exchange_group": null
+    },
+    {
+      "id": "S144",
+      "ref_key": "ref191",
+      "authors": "S. Geng, H. Cooper, M. Moskal, S. Jenkins, J. Berman, N. Ranchin, R. West, E. Horvitz, H. Nori",
+      "title": "JSONSchemaBench: A rigorous benchmark of structured outputs for language models",
+      "citation": "S. Geng, H. Cooper, M. Moskal, S. Jenkins, J. Berman, N. Ranchin, R. West, E. Horvitz, H. Nori. JSONSchemaBench: A rigorous benchmark of structured outputs for language models. arXiv:2501.10868v3 (2025). https://doi.org/10.48550/arXiv.2501.10868",
+      "doi": "10.48550/arXiv.2501.10868",
+      "url": "https://doi.org/10.48550/arXiv.2501.10868",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S145",
+      "ref_key": "ref068",
+      "authors": "T. Scholak, N. Schucher, D. Bahdanau",
+      "title": "PICARD: Parsing incrementally for constrained auto-regressive decoding from language models",
+      "citation": "T. Scholak, N. Schucher, D. Bahdanau. PICARD: Parsing incrementally for constrained auto-regressive decoding from language models. Proceedings of the 2021 Conference on Empirical Methods in Natural Language Processing (2021) 9895–9901. https://doi.org/10.18653/v1/2021.emnlp-main.779",
+      "doi": "10.18653/v1/2021.emnlp-main.779",
+      "url": "https://doi.org/10.18653/v1/2021.emnlp-main.779",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S146",
+      "ref_key": "ref069",
+      "authors": "L. Beurer-Kellner, M. Fischer, M. Vechev",
+      "title": "Prompting is programming: A query language for large language models",
+      "citation": "L. Beurer-Kellner, M. Fischer, M. Vechev. Prompting is programming: A query language for large language models. Proceedings of the ACM on Programming Languages 7 (PLDI) (2023) 1946–1969. https://doi.org/10.1145/3591300",
+      "doi": "10.1145/3591300",
+      "url": "https://doi.org/10.1145/3591300",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S147",
+      "ref_key": "ref192",
+      "authors": "X. Xiong, Z. Xu, J. Chen, S. Bai, R. Gong, X. Liu",
+      "title": "StructureBench: A unified benchmark suite for multi-scenario structured generation tasks with on-device models",
+      "citation": "X. Xiong, Z. Xu, J. Chen, S. Bai, R. Gong, X. Liu. StructureBench: A unified benchmark suite for multi-scenario structured generation tasks with on-device models. Proceedings of the 35th International Joint Conference on Artificial Intelligence (2026) 2400–2408. https://doi.org/10.24963/ijcai.2026/267",
+      "doi": "10.24963/ijcai.2026/267",
+      "url": "https://doi.org/10.24963/ijcai.2026/267",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S148",
+      "ref_key": "ref184",
+      "authors": "Y. Luo, M. Zhu, H. Su, Y. Zhuo, T. Chen",
+      "title": "X-MAG: LLM-driven multi-agent framework for XML-based SysML model generation",
+      "citation": "Y. Luo, M. Zhu, H. Su, Y. Zhuo, T. Chen. X-MAG: LLM-driven multi-agent framework for XML-based SysML model generation. Advanced Engineering Informatics 77 (2027) 105348. https://doi.org/10.1016/j.aei.2026.105348",
+      "doi": "10.1016/j.aei.2026.105348",
+      "url": "https://doi.org/10.1016/j.aei.2026.105348",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S149",
+      "ref_key": "ref071",
+      "authors": "Y. Dong, C.F. Ruan, Y. Cai, Z. Xu, Y. Zhao, R. Lai, T. Chen",
+      "title": "XGrammar: Flexible and efficient structured generation engine for large language models",
+      "citation": "Y. Dong, C.F. Ruan, Y. Cai, Z. Xu, Y. Zhao, R. Lai, T. Chen. XGrammar: Flexible and efficient structured generation engine for large language models. Proceedings of Machine Learning and Systems 7 (2025). https://proceedings.mlsys.org/paper_files/paper/2025/hash/5c20ca4b0b20b0bd2f1d839dc605e70f-Abstract-Conference.html",
+      "doi": null,
+      "url": "https://proceedings.mlsys.org/paper_files/paper/2025/hash/5c20ca4b0b20b0bd2f1d839dc605e70f-Abstract-Conference.html",
+      "role": "Transferable technical studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S150",
+      "ref_key": "ref027",
+      "authors": "M.J. Grant, A. Booth",
+      "title": "A typology of reviews: An analysis of 14 review types and associated methodologies",
+      "citation": "M.J. Grant, A. Booth. A typology of reviews: An analysis of 14 review types and associated methodologies. Health Information & Libraries Journal 26 (2) (2009) 91–108. https://doi.org/10.1111/j.1471-1842.2009.00848.x",
+      "doi": "10.1111/j.1471-1842.2009.00848.x",
+      "url": "https://doi.org/10.1111/j.1471-1842.2009.00848.x",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S151",
+      "ref_key": "ref028",
+      "authors": "J. Webster, R.T. Watson",
+      "title": "Analyzing the past to prepare for the future: Writing a literature review",
+      "citation": "J. Webster, R.T. Watson. Analyzing the past to prepare for the future: Writing a literature review. MIS Quarterly 26 (2) (2002) xiii–xxiii. https://doi.org/10.2307/4132319",
+      "doi": "10.2307/4132319",
+      "url": "https://doi.org/10.2307/4132319",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S152",
+      "ref_key": "ref175",
+      "authors": "S. Wu, G. Wang, J. Lu, Y. Yan, Y. Gong, M. Dong, D. Kiritsis",
+      "title": "Digital thread in engineering: Concept, state of art, and enabling framework",
+      "citation": "S. Wu, G. Wang, J. Lu, Y. Yan, Y. Gong, M. Dong, D. Kiritsis. Digital thread in engineering: Concept, state of art, and enabling framework. Advanced Engineering Informatics 65 (2025) 103258. https://doi.org/10.1016/j.aei.2025.103258",
+      "doi": "10.1016/j.aei.2025.103258",
+      "url": "https://doi.org/10.1016/j.aei.2025.103258",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S153",
+      "ref_key": "ref022",
+      "authors": "C.Y. Yiu, W.-C. Li, K.K.H. Ng, C.-F. Chi, J. Schiefele",
+      "title": "Enhancing aviation safety with artificial intelligence: A systematic literature review on recent advances, challenges and future perspectives",
+      "citation": "C.Y. Yiu, W.-C. Li, K.K.H. Ng, C.-F. Chi, J. Schiefele. Enhancing aviation safety with artificial intelligence: A systematic literature review on recent advances, challenges and future perspectives. Advanced Engineering Informatics 71 (2026) 104378. https://doi.org/10.1016/j.aei.2026.104378",
+      "doi": "10.1016/j.aei.2026.104378",
+      "url": "https://doi.org/10.1016/j.aei.2026.104378",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S154",
+      "ref_key": "ref033",
+      "authors": "D.F. Bucher, J.J. Hunhevicz, R.K. Soman, P. Pauwels, D.M. Hall",
+      "title": "From BIM to Web3: A critical interpretive synthesis of present and emerging data management approaches in construction informatics",
+      "citation": "D.F. Bucher, J.J. Hunhevicz, R.K. Soman, P. Pauwels, D.M. Hall. From BIM to Web3: A critical interpretive synthesis of present and emerging data management approaches in construction informatics. Advanced Engineering Informatics 62 (2024) 102884. https://doi.org/10.1016/j.aei.2024.102884",
+      "doi": "10.1016/j.aei.2024.102884",
+      "url": "https://doi.org/10.1016/j.aei.2024.102884",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S155",
+      "ref_key": "ref031",
+      "authors": "C. Wohlin",
+      "title": "Guidelines for snowballing in systematic literature studies and a replication in software engineering",
+      "citation": "C. Wohlin. Guidelines for snowballing in systematic literature studies and a replication in software engineering. Proceedings of the 18th International Conference on Evaluation and Assessment in Software Engineering (2014), article 38. https://doi.org/10.1145/2601248.2601268",
+      "doi": "10.1145/2601248.2601268",
+      "url": "https://doi.org/10.1145/2601248.2601268",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S156",
+      "ref_key": "ref176",
+      "authors": "M. Dong, G. Wang, J. Lu, S. Wu, Y. Gong, Y. Yan, D. Kiritsis",
+      "title": "Insights into ontology-based model-based systems engineering: State of the art and enabling framework",
+      "citation": "M. Dong, G. Wang, J. Lu, S. Wu, Y. Gong, Y. Yan, D. Kiritsis. Insights into ontology-based model-based systems engineering: State of the art and enabling framework. Advanced Engineering Informatics 76 (2026) 104947. https://doi.org/10.1016/j.aei.2026.104947",
+      "doi": "10.1016/j.aei.2026.104947",
+      "url": "https://doi.org/10.1016/j.aei.2026.104947",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S157",
+      "ref_key": "ref034",
+      "authors": "Z. Zeman, A. Mikkola, G. Orzechowski, J. Suder, M. Mihola",
+      "title": "Large language models in mechanical design of mechatronic systems: A review",
+      "citation": "Z. Zeman, A. Mikkola, G. Orzechowski, J. Suder, M. Mihola. Large language models in mechanical design of mechatronic systems: A review. Advanced Engineering Informatics 75 (2026) 104807. https://doi.org/10.1016/j.aei.2026.104807",
+      "doi": "10.1016/j.aei.2026.104807",
+      "url": "https://doi.org/10.1016/j.aei.2026.104807",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S158",
+      "ref_key": "ref174",
+      "authors": "S. Ma, K.A. Flanigan, M. Bergés",
+      "title": "State-of-the-art review and synthesis: A requirement-based roadmap for standardized predictive maintenance automation using digital twin technologies",
+      "citation": "S. Ma, K.A. Flanigan, M. Bergés. State-of-the-art review and synthesis: A requirement-based roadmap for standardized predictive maintenance automation using digital twin technologies. Advanced Engineering Informatics 62 (2024) 102800. https://doi.org/10.1016/j.aei.2024.102800",
+      "doi": "10.1016/j.aei.2024.102800",
+      "url": "https://doi.org/10.1016/j.aei.2024.102800",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S159",
+      "ref_key": "ref032",
+      "authors": "H.-F. Hsieh, S.E. Shannon",
+      "title": "Three approaches to qualitative content analysis",
+      "citation": "H.-F. Hsieh, S.E. Shannon. Three approaches to qualitative content analysis. Qualitative Health Research 15 (9) (2005) 1277–1288. https://doi.org/10.1177/1049732305276687",
+      "doi": "10.1177/1049732305276687",
+      "url": "https://doi.org/10.1177/1049732305276687",
+      "role": "Reviews and methodological studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S160",
+      "ref_key": "ref150",
+      "authors": "EUROCONTROL, Federal Aviation Administration",
+      "title": "AIXM 5.1.1 Temporality Concept",
+      "citation": "EUROCONTROL, Federal Aviation Administration. AIXM 5.1.1 Temporality Concept. Version 1.1, 6 February 2019.",
+      "doi": null,
+      "url": null,
+      "role": "Standards and industry materials",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S161",
+      "ref_key": "ref092",
+      "authors": "M. Jumelle, J.-M. Varon",
+      "title": "Data acquisition using AI for AIXM 5.1.1",
+      "citation": "M. Jumelle, J.-M. Varon. Data acquisition using AI for AIXM 5.1.1. FLY AI Forum, EUROCONTROL, 23 April 2025. Industry presentation.",
+      "doi": null,
+      "url": null,
+      "role": "Standards and industry materials",
+      "record_count": 2,
+      "exchange_group": null
+    },
+    {
+      "id": "S162",
+      "ref_key": "ref006",
+      "authors": "EUROCONTROL",
+      "title": "EUROCONTROL Guidelines: Operating Procedures AIS Dynamic Data (OPADD)",
+      "citation": "EUROCONTROL. EUROCONTROL Guidelines: Operating Procedures AIS Dynamic Data (OPADD). Edition 4.1. EUROCONTROL-GUID-121, 2020.",
+      "doi": null,
+      "url": null,
+      "role": "Standards and industry materials",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S163",
+      "ref_key": "ref004",
+      "authors": "EUROCONTROL",
+      "title": "EUROCONTROL Specification for the Electronic Aeronautical Information Publication (eAIP)",
+      "citation": "EUROCONTROL. EUROCONTROL Specification for the Electronic Aeronautical Information Publication (eAIP). Edition 3.0, EUROCONTROL-SPEC-146, 2021.",
+      "doi": null,
+      "url": null,
+      "role": "Standards and industry materials",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S164",
+      "ref_key": "ref110",
+      "authors": "EUROCONTROL",
+      "title": "EUROCONTROL Terrain and Obstacle Data Manual",
+      "citation": "EUROCONTROL. EUROCONTROL Terrain and Obstacle Data Manual. Edition 3.0, EUROCONTROL-GUID-158, 2021.",
+      "doi": null,
+      "url": null,
+      "role": "Standards and industry materials",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S165",
+      "ref_key": "ref098",
+      "authors": "M. Yeh, J.M. Jaworski, C. Swider, S. Chase",
+      "title": "Examining Minimum Information Requirements for Electronic Aeronautical Charts",
+      "citation": "M. Yeh, J.M. Jaworski, C. Swider, S. Chase. Examining Minimum Information Requirements for Electronic Aeronautical Charts. Federal Aviation Administration, DOT/FAA/AM-21/15, 2021.",
+      "doi": null,
+      "url": null,
+      "role": "Related operational studies",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S166",
+      "ref_key": "ref172",
+      "authors": "A. Vennesland, B. Neumayr, C. Schuetz, A. Savulov",
+      "title": "Experimental ontology modules formalising concept definition of ATM data",
+      "citation": "A. Vennesland, B. Neumayr, C. Schuetz, A. Savulov. Experimental ontology modules formalising concept definition of ATM data. BEST Consortium, SESAR Deliverable D1.1, Edition 01.03.00, 31 May 2017.",
+      "doi": null,
+      "url": null,
+      "role": "Standards and industry materials",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S167",
+      "ref_key": "ref038",
+      "authors": "A. McMillan, S. Meek (Eds.)",
+      "title": "OGC Testbed-13: Aviation Abstract Quality Model Engineering Report",
+      "citation": "A. McMillan, S. Meek (Eds.). OGC Testbed-13: Aviation Abstract Quality Model Engineering Report. Open Geospatial Consortium, OGC 17-032r2, 2018. https://docs.ogc.org/per/17-032r2.html",
+      "doi": null,
+      "url": "https://docs.ogc.org/per/17-032r2.html",
+      "role": "Standards and industry materials",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S168",
+      "ref_key": "ref173",
+      "authors": "S. Fellah (Ed.)",
+      "title": "OGC Testbed-14: Semantically Enabled Aviation Data Models Engineering Report",
+      "citation": "S. Fellah (Ed.). OGC Testbed-14: Semantically Enabled Aviation Data Models Engineering Report. Open Geospatial Consortium, OGC 18-035, 2019. https://docs.ogc.org/per/18-035.html",
+      "doi": null,
+      "url": "https://docs.ogc.org/per/18-035.html",
+      "role": "Standards and industry materials",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S169",
+      "ref_key": "ref145",
+      "authors": "E. Gringinger",
+      "title": "Ontology-based representation and semantic querying of Digital Notices to Airmen",
+      "citation": "E. Gringinger. Ontology-based representation and semantic querying of Digital Notices to Airmen. Integrated Communications, Navigation and Surveillance Conference (ICNS), 9 April 2014. Conference presentation.",
+      "doi": null,
+      "url": null,
+      "role": "Standards and industry materials",
+      "record_count": 1,
+      "exchange_group": null
+    },
+    {
+      "id": "S170",
+      "ref_key": "ref153",
+      "authors": "C. Roman",
+      "title": "Transforming NOTAMs to Digital NOTAMs",
+      "citation": "C. Roman. Transforming NOTAMs to Digital NOTAMs. FLY AI Forum 2025, EUROCONTROL, 2025. Industry presentation. https://www.eurocontrol.int/event/fly-ai-forum-2025",
+      "doi": null,
+      "url": "https://www.eurocontrol.int/event/fly-ai-forum-2025",
+      "role": "Standards and industry materials",
+      "record_count": 1,
+      "exchange_group": null
+    }
+  ],
+  "tasks": [
+    {
+      "id": "T001",
+      "source_id": "S001",
+      "inputs": [
+        "AIP documents",
+        "Aeronautical charts"
+      ],
+      "family": "Exchange and verification",
+      "task": "Check taxiway data across products",
+      "output": "Discrepant pavement codes for taxiway G and the source of the discrepancy",
+      "evaluation": "Worked example",
+      "locator": "1, 4–6"
+    },
+    {
+      "id": "T002",
+      "source_id": "S002",
+      "inputs": [
+        "AIP documents",
+        "Aeronautical charts"
+      ],
+      "family": "Exchange and verification",
+      "task": "Compare data before publication",
+      "output": "Differences in frequencies, altitudes, names and coordinates",
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–5"
+    },
+    {
+      "id": "T003",
+      "source_id": "S003",
+      "inputs": [
+        "AIP documents"
+      ],
+      "family": "Exchange and verification",
+      "task": "Check AIP entries against external records",
+      "output": "Findings for GEN 1.3, GEN 1.7 and related entries",
+      "evaluation": "Worked example",
+      "locator": "1, 5–7"
+    },
+    {
+      "id": "T004",
+      "source_id": "S004",
+      "inputs": [
+        "AIP documents"
+      ],
+      "family": "Fields and structure",
+      "task": "Identify AIP sections and extract tables",
+      "output": "Runway and declared-distance records from AD 2.2, 2.12 and 2.13",
+      "evaluation": "Quantitative evaluation",
+      "locator": "5–9"
+    },
+    {
+      "id": "T005",
+      "source_id": "S004",
+      "inputs": [
+        "AIP documents"
+      ],
+      "family": "Fields and structure",
+      "task": "Load values into relational tables",
+      "output": "Keyed runway, intersection and declared-distance tuples",
+      "evaluation": "Worked example",
+      "locator": "7–10"
+    },
+    {
+      "id": "T006",
+      "source_id": "S007",
+      "inputs": [
+        "Structured aeronautical data",
+        "Survey and sensor observations"
+      ],
+      "family": "Exchange and verification",
+      "task": "Merge airport records and verify locations",
+      "output": "Candidate locations and runway-presence scores",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1"
+    },
+    {
+      "id": "T007",
+      "source_id": "S008",
+      "inputs": [
+        "AIP documents"
+      ],
+      "family": "Recognition and classification",
+      "task": "Identify aeronautical named entities",
+      "output": "Terms and text spans labelled by entity type",
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–4, Table 4"
+    },
+    {
+      "id": "T008",
+      "source_id": "S009",
+      "inputs": [
+        "AIP documents"
+      ],
+      "family": "Features and relationships",
+      "task": "Analyse keyword co-occurrence",
+      "output": "Keyword frequencies, a co-occurrence matrix and clusters",
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–5"
+    },
+    {
+      "id": "T009",
+      "source_id": "S010",
+      "inputs": [
+        "AIP documents"
+      ],
+      "family": "Fields and structure",
+      "task": "Extract entities from aviation tables",
+      "output": "Typed entities describing airspace, boundaries or restrictions",
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–6"
+    },
+    {
+      "id": "T010",
+      "source_id": "S011",
+      "inputs": [
+        "Other source documents"
+      ],
+      "family": "Exchange and verification",
+      "task": "Enter cross-border airspace in EAD and publish it",
+      "output": "Ohrid airspace record, index chart and AIS products",
+      "evaluation": "Worked example",
+      "locator": "4–5"
+    },
+    {
+      "id": "T011",
+      "source_id": "S015",
+      "inputs": [
+        "Other source documents"
+      ],
+      "family": "Exchange and verification",
+      "task": "Encode and publish airspace properties",
+      "output": "Airspace XML, a two-dimensional view and AIP content",
+      "evaluation": "Worked example",
+      "locator": "7–11"
+    },
+    {
+      "id": "T012",
+      "source_id": "S016",
+      "inputs": [
+        "NOTAMs",
+        "Structured aeronautical data"
+      ],
+      "family": "Spatial and temporal state",
+      "task": "Link temporary closures to specific features",
+      "output": "Closure status for an identified runway or taxiway",
+      "evaluation": "Worked example",
+      "locator": "7–8"
+    },
+    {
+      "id": "T013",
+      "source_id": "S016",
+      "inputs": [
+        "Structured aeronautical data"
+      ],
+      "family": "Application and display",
+      "task": "Display active airspace in the cockpit",
+      "output": "Airspace activation layer for pilots",
+      "evaluation": "Worked example",
+      "locator": "5–7"
+    },
+    {
+      "id": "T014",
+      "source_id": "S022",
+      "inputs": [
+        "AIP documents"
+      ],
+      "family": "Features and relationships",
+      "task": "Map source fields to classes and properties",
+      "output": "Paths from objects to attributes through valid associations",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 27, 31–32"
+    },
+    {
+      "id": "T015",
+      "source_id": "S023",
+      "inputs": [
+        "AIP documents",
+        "NOTAMs"
+      ],
+      "family": "Exchange and verification",
+      "task": "Combine airport data and a closure notice",
+      "output": "Aerodrome XML with static attributes and operational status",
+      "evaluation": "Worked example",
+      "locator": "7–11"
+    },
+    {
+      "id": "T016",
+      "source_id": "S026",
+      "inputs": [
+        "Survey and sensor observations",
+        "Other source documents"
+      ],
+      "family": "Fields and structure",
+      "task": "Harmonise geographic feature descriptions",
+      "output": "A data model for geometry, properties and time",
+      "evaluation": "Worked example",
+      "locator": "4–7"
+    },
+    {
+      "id": "T017",
+      "source_id": "S028",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Recognition and classification",
+      "task": "Route notices by operational type",
+      "output": "One of seven routing labels per notice",
+      "evaluation": "Quantitative evaluation",
+      "locator": "10, 13–14"
+    },
+    {
+      "id": "T018",
+      "source_id": "S028",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Extract, check and repair typed records",
+      "output": "Type-specific fields and processing status",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 15–17"
+    },
+    {
+      "id": "T019",
+      "source_id": "S029",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Recognition and classification",
+      "task": "Assign multiple topic labels",
+      "output": "Set of topics for each notice",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 5–6"
+    },
+    {
+      "id": "T020",
+      "source_id": "S030",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Features and relationships",
+      "task": "Link events to times and places",
+      "output": "Ontology instances linking events, times and aerodrome locations",
+      "evaluation": "Worked example",
+      "locator": "8–12"
+    },
+    {
+      "id": "T021",
+      "source_id": "S031",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Exchange and verification",
+      "task": "Check NOTAM Item Q",
+      "output": "Predicted Q-line components and proposed corrections",
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–5"
+    },
+    {
+      "id": "T022",
+      "source_id": "S032",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Recognition and classification",
+      "task": "Select an operational type and ontology",
+      "output": "Type label and activated subontology",
+      "evaluation": "Quantitative evaluation",
+      "locator": "13, 16–17"
+    },
+    {
+      "id": "T023",
+      "source_id": "S032",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Extract fields for ontology properties",
+      "output": "Intermediate field records",
+      "evaluation": "Quantitative evaluation",
+      "locator": "13, 17–18"
+    },
+    {
+      "id": "T024",
+      "source_id": "S032",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Features and relationships",
+      "task": "Map fields and relationships to RDF",
+      "output": "Triples linking events, objects and attributes",
+      "evaluation": "Quantitative evaluation",
+      "locator": "13–15, 18–19"
+    },
+    {
+      "id": "T025",
+      "source_id": "S034",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Identify facilities, conditions and causes",
+      "output": "Token-level entity boundaries and types",
+      "evaluation": "Quantitative evaluation",
+      "locator": "6, Tables 7–8"
+    },
+    {
+      "id": "T026",
+      "source_id": "S034",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Recognition and classification",
+      "task": "Classify aerodrome operations",
+      "output": "Operational category associated with the entities",
+      "evaluation": "Quantitative evaluation",
+      "locator": "5–7"
+    },
+    {
+      "id": "T027",
+      "source_id": "S034",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Features and relationships",
+      "task": "Retrieve responses to reported events",
+      "output": "Links between facilities, states and responses",
+      "evaluation": "Worked example",
+      "locator": "7, Tables 12–14"
+    },
+    {
+      "id": "T028",
+      "source_id": "S035",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Extract coordinates, altitudes and activities",
+      "output": "Typed entities and parameters for spatial display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–4, Fig. 3 and Table 1"
+    },
+    {
+      "id": "T029",
+      "source_id": "S035",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Application and display",
+      "task": "Render the affected area",
+      "output": "Three-dimensional airspace or obstacle geometry",
+      "evaluation": "Worked example",
+      "locator": "3–6"
+    },
+    {
+      "id": "T030",
+      "source_id": "S036",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Spatial and temporal state",
+      "task": "Maintain object histories",
+      "output": "Object events, historical versions and current states",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 16–18"
+    },
+    {
+      "id": "T031",
+      "source_id": "S036",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Spatial and temporal state",
+      "task": "Reconstruct states at a given time",
+      "output": "Object states and aerodrome overviews",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 18–21"
+    },
+    {
+      "id": "T032",
+      "source_id": "S037",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Recognition and classification",
+      "task": "Classify entire notices",
+      "output": "Notice category and confidence",
+      "evaluation": "Quantitative evaluation",
+      "locator": "6–9"
+    },
+    {
+      "id": "T033",
+      "source_id": "S038",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Identify fields for annotation",
+      "output": "Knots dataset and fields for five operational categories",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 8–12"
+    },
+    {
+      "id": "T034",
+      "source_id": "S038",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Normalise and infer field values",
+      "output": "Structured records for individual scenarios",
+      "evaluation": "Quantitative evaluation",
+      "locator": "10–13"
+    },
+    {
+      "id": "T035",
+      "source_id": "S039",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Recognition and classification",
+      "task": "Estimate notice importance",
+      "output": "Importance score per notice",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3–4"
+    },
+    {
+      "id": "T036",
+      "source_id": "S039",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Identify runways, taxiways and restrictions",
+      "output": "Typed text spans",
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–6"
+    },
+    {
+      "id": "T037",
+      "source_id": "S039",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Translate free text into Airlang",
+      "output": "Machine-readable Airlang expressions",
+      "evaluation": "Quantitative evaluation",
+      "locator": "5–6"
+    },
+    {
+      "id": "T038",
+      "source_id": "S040",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Recognition and classification",
+      "task": "Classify notices for briefing selection",
+      "output": "Binary and fine-grained operational labels",
+      "evaluation": "Quantitative evaluation",
+      "locator": "10–11, 14–18"
+    },
+    {
+      "id": "T039",
+      "source_id": "S041",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Recognition and classification",
+      "task": "Identify topics and group notices",
+      "output": "Topic keywords, clusters and sample notices",
+      "evaluation": "Worked example",
+      "locator": "7–11"
+    },
+    {
+      "id": "T040",
+      "source_id": "S041",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Extract searchable event parameters",
+      "output": "Typed spans and records for objects, conditions, causes and times",
+      "evaluation": "Quantitative evaluation",
+      "locator": "15–18"
+    },
+    {
+      "id": "T041",
+      "source_id": "S041",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Extract answers to questions",
+      "output": "Answer spans describing affected areas and other details",
+      "evaluation": "Quantitative evaluation",
+      "locator": "19–23"
+    },
+    {
+      "id": "T042",
+      "source_id": "S042",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Spatial and temporal state",
+      "task": "Infer operational states",
+      "output": "Scenario records enriched with domain knowledge",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 5–7"
+    },
+    {
+      "id": "T043",
+      "source_id": "S043",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Exchange and verification",
+      "task": "Correct spelling errors",
+      "output": "Corrected Chinese NOTAM text",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 6–8"
+    },
+    {
+      "id": "T044",
+      "source_id": "S044",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Extract nested entities and events",
+      "output": "Three levels of entity labels and two levels of event labels",
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–4"
+    },
+    {
+      "id": "T045",
+      "source_id": "S047",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Extract entities for NOTAM scenarios",
+      "output": "Scenario, feature identifiers or clues, location and event parameters",
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–4"
+    },
+    {
+      "id": "T046",
+      "source_id": "S047",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Exchange and verification",
+      "task": "Resolve features and generate Digital NOTAMs",
+      "output": "Candidate Digital NOTAMs with feature references and spatial and temporal properties",
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–5"
+    },
+    {
+      "id": "T047",
+      "source_id": "S050",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Fields and structure",
+      "task": "Identify entities in closure notices",
+      "output": "Spans for runways, time intervals and restrictions",
+      "evaluation": "Quantitative evaluation",
+      "locator": "2, 4–6"
+    },
+    {
+      "id": "T048",
+      "source_id": "S051",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Recognition and classification",
+      "task": "Select a domain ontology",
+      "output": "Seven semantic classes and corresponding ontology routes",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 6–7"
+    },
+    {
+      "id": "T049",
+      "source_id": "S051",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Features and relationships",
+      "task": "Map fields and semantic relations",
+      "output": "Instances of events, objects, properties and relationships",
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–7"
+    },
+    {
+      "id": "T050",
+      "source_id": "S052",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Exchange and verification",
+      "task": "Assess event-template coverage",
+      "output": "Counts and proportions of notices eligible for encoding",
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–5"
+    },
+    {
+      "id": "T051",
+      "source_id": "S052",
+      "inputs": [
+        "NOTAMs"
+      ],
+      "family": "Exchange and verification",
+      "task": "Encode a temporary airspace event",
+      "output": "XML for a new airspace and its associated event",
+      "evaluation": "Worked example",
+      "locator": "4–6"
+    },
+    {
+      "id": "T052",
+      "source_id": "S054",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Fields and structure",
+      "task": "Compile an aerodrome marking dataset",
+      "output": "Image tiles and annotations for surface markings",
+      "evaluation": "Worked example",
+      "locator": "4–6"
+    },
+    {
+      "id": "T053",
+      "source_id": "S054",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Recognition and classification",
+      "task": "Detect and segment surface markings",
+      "output": "Class-specific bounding boxes and masks",
+      "evaluation": "Quantitative evaluation",
+      "locator": "6"
+    },
+    {
+      "id": "T054",
+      "source_id": "S055",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Fields and structure",
+      "task": "Update taxiway and apron geometry",
+      "output": "Polygons for new or extended pavement",
+      "evaluation": "Quantitative evaluation",
+      "locator": "6–7"
+    },
+    {
+      "id": "T055",
+      "source_id": "S056",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Recognition and classification",
+      "task": "Detect atypical obstacles",
+      "output": "Bounding boxes and labels for four obstacle types",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 14–16"
+    },
+    {
+      "id": "T056",
+      "source_id": "S056",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Fields and structure",
+      "task": "Estimate obstacle position and height",
+      "output": "Obstacle measurement records",
+      "evaluation": "Quantitative evaluation",
+      "locator": "17–18"
+    },
+    {
+      "id": "T057",
+      "source_id": "S057",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Recognition and classification",
+      "task": "Classify pavement conditions",
+      "output": "One surface condition per image",
+      "evaluation": "Quantitative evaluation",
+      "locator": "10–11"
+    },
+    {
+      "id": "T058",
+      "source_id": "S057",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Recognition and classification",
+      "task": "Segment surface contaminants",
+      "output": "Contaminant masks by class",
+      "evaluation": "Quantitative evaluation",
+      "locator": "11–14"
+    },
+    {
+      "id": "T059",
+      "source_id": "S057",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Spatial and temporal state",
+      "task": "Reconstruct snow and ice thickness",
+      "output": "Continuous thickness estimates and point measurements",
+      "evaluation": "Quantitative evaluation",
+      "locator": "14–19"
+    },
+    {
+      "id": "T060",
+      "source_id": "S057",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Spatial and temporal state",
+      "task": "Compute a surface score and warning level",
+      "output": "RSCS scores and warnings by condition",
+      "evaluation": "Worked example",
+      "locator": "18–20"
+    },
+    {
+      "id": "T061",
+      "source_id": "S058",
+      "inputs": [
+        "Survey and sensor observations",
+        "Structured aeronautical data"
+      ],
+      "family": "Exchange and verification",
+      "task": "Verify survey data and produce mapping products",
+      "output": "Terrain and obstacle data, aerodrome mapping data, electronic charts and master records",
+      "evaluation": "Worked example",
+      "locator": "1, 4–5"
+    },
+    {
+      "id": "T062",
+      "source_id": "S059",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Fields and structure",
+      "task": "Compile an eTOD obstacle inventory",
+      "output": "Terrain and obstacle features and database updates",
+      "evaluation": "Worked example",
+      "locator": "1, 3–4"
+    },
+    {
+      "id": "T063",
+      "source_id": "S060",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Recognition and classification",
+      "task": "Identify runway contaminants",
+      "output": "Longitudinal friction response model and contaminant classes",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 6–9"
+    },
+    {
+      "id": "T064",
+      "source_id": "S061",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Spatial and temporal state",
+      "task": "Derive runway conditions from water depth",
+      "output": "Runway condition codes and reports",
+      "evaluation": "Quantitative evaluation",
+      "locator": "6–9"
+    },
+    {
+      "id": "T065",
+      "source_id": "S064",
+      "inputs": [
+        "Survey and sensor observations"
+      ],
+      "family": "Recognition and classification",
+      "task": "Assess obstacle detection at different spacings",
+      "output": "Detection rate by sampling resolution",
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–5"
+    },
+    {
+      "id": "T066",
+      "source_id": "S070",
+      "inputs": [
+        "Aeronautical charts"
+      ],
+      "family": "Exchange and verification",
+      "task": "Check duplicate waypoint names and coordinates",
+      "output": "Conflicting waypoint coordinates and source chart identifiers",
+      "evaluation": "Worked example",
+      "locator": "1, 3–4"
+    },
+    {
+      "id": "T067",
+      "source_id": "S071",
+      "inputs": [
+        "Structured aeronautical data"
+      ],
+      "family": "Application and display",
+      "task": "Produce and distribute terminal charts",
+      "output": "Electronic procedure charts and mobile versions",
+      "evaluation": "Worked example",
+      "locator": "2–4"
+    },
+    {
+      "id": "T068",
+      "source_id": "S072",
+      "inputs": [
+        "Aeronautical charts"
+      ],
+      "family": "Recognition and classification",
+      "task": "Detect chart symbols",
+      "output": "Symbol classes and bounding boxes",
+      "evaluation": "Quantitative evaluation",
+      "locator": "54, 57, 88"
+    },
+    {
+      "id": "T069",
+      "source_id": "S072",
+      "inputs": [
+        "Aeronautical charts"
+      ],
+      "family": "Fields and structure",
+      "task": "Read chart text",
+      "output": "Aerodrome and runway text strings",
+      "evaluation": "Quantitative evaluation",
+      "locator": "60–70"
+    },
+    {
+      "id": "T070",
+      "source_id": "S072",
+      "inputs": [
+        "Aeronautical charts"
+      ],
+      "family": "Features and relationships",
+      "task": "Match symbols to labels",
+      "output": "Links between facility symbols and text",
+      "evaluation": "Worked example",
+      "locator": "70–72, 84–85"
+    },
+    {
+      "id": "T071",
+      "source_id": "S072",
+      "inputs": [
+        "Aeronautical charts"
+      ],
+      "family": "Features and relationships",
+      "task": "Model chart elements and procedures",
+      "output": "Chart ontology with attributes and relationships",
+      "evaluation": "Quantitative evaluation",
+      "locator": "33–45"
+    },
+    {
+      "id": "T072",
+      "source_id": "S073",
+      "inputs": [
+        "Aeronautical charts"
+      ],
+      "family": "Features and relationships",
+      "task": "Relate procedure concepts and attributes",
+      "output": "PANS-Onto and instances of procedure concepts",
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–8"
+    },
+    {
+      "id": "T073",
+      "source_id": "S083",
+      "inputs": [
+        "AIP documents"
+      ],
+      "family": "Fields and structure",
+      "task": "Prepare a corpus and annotate entities",
+      "output": "Bilingual sentence pairs and reference entities",
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–8"
+    },
+    {
+      "id": "T074",
+      "source_id": "S083",
+      "inputs": [
+        "AIP documents"
+      ],
+      "family": "Recognition and classification",
+      "task": "Identify named entities",
+      "output": "Text spans with entity types",
+      "evaluation": "Quantitative evaluation",
+      "locator": "8–10"
+    }
+  ],
+  "supporting_records": [
+    {
+      "id": "U001",
+      "source_id": "S005",
+      "use": "Compare responsibilities for checking input data and reviewing the finished publication",
+      "family": "Exchange and verification",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3–5"
+    },
+    {
+      "id": "U002",
+      "source_id": "S006",
+      "use": "Estimate staffing workload per update cycle",
+      "family": "Application and display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3–4"
+    },
+    {
+      "id": "U003",
+      "source_id": "S012",
+      "use": "Flatten hierarchical records into tables for analysis",
+      "family": "Fields and structure",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 9–11"
+    },
+    {
+      "id": "U004",
+      "source_id": "S013",
+      "use": "Combine spatial and temporal filters and control distribution costs",
+      "family": "Application and display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "5–7, 247–248, 252–256"
+    },
+    {
+      "id": "U005",
+      "source_id": "S014",
+      "use": "Identify spatial and temporal interactions among flights, controlled airspace and weather messages",
+      "family": "Features and relationships",
+      "evaluation": "Worked example",
+      "locator": "4, 7–10"
+    },
+    {
+      "id": "U006",
+      "source_id": "S017",
+      "use": "Convert schemas and instances into Semantic Web data",
+      "family": "Exchange and verification",
+      "evaluation": "Worked example",
+      "locator": "29–31, 45–47, 64"
+    },
+    {
+      "id": "U007",
+      "source_id": "S018",
+      "use": "Review uses of aviation ontologies in data governance",
+      "family": "Features and relationships",
+      "evaluation": "Conceptual discussion",
+      "locator": "1, 4–7"
+    },
+    {
+      "id": "U008",
+      "source_id": "S019",
+      "use": "Assemble briefing information by task, location and time",
+      "family": "Application and display",
+      "evaluation": "Worked example",
+      "locator": "4–9"
+    },
+    {
+      "id": "U009",
+      "source_id": "S020",
+      "use": "Convert business constraints written in natural language into executable checks",
+      "family": "Exchange and verification",
+      "evaluation": "Worked example",
+      "locator": "7–11"
+    },
+    {
+      "id": "U010",
+      "source_id": "S021",
+      "use": "Survey airborne chart and display requirements",
+      "family": "Application and display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "12–14"
+    },
+    {
+      "id": "U011",
+      "source_id": "S021",
+      "use": "Develop a service for publishing geographical data across platforms",
+      "family": "Application and display",
+      "evaluation": "Worked example",
+      "locator": "20–22, 29–31"
+    },
+    {
+      "id": "U012",
+      "source_id": "S024",
+      "use": "Distribute aeronautical data updates to matching subscribers",
+      "family": "Application and display",
+      "evaluation": "Worked example",
+      "locator": "6–9"
+    },
+    {
+      "id": "U013",
+      "source_id": "S025",
+      "use": "Store aeronautical geometries and relationships in a spatial database",
+      "family": "Exchange and verification",
+      "evaluation": "Worked example",
+      "locator": "2–3"
+    },
+    {
+      "id": "U014",
+      "source_id": "S027",
+      "use": "Review exchange model development, versions and applications",
+      "family": "Exchange and verification",
+      "evaluation": "Conceptual discussion",
+      "locator": "1–5"
+    },
+    {
+      "id": "U015",
+      "source_id": "S033",
+      "use": "Filter and organise briefings by time, location, aircraft type and user rules",
+      "family": "Application and display",
+      "evaluation": "Worked example",
+      "locator": "1–3, 9–11"
+    },
+    {
+      "id": "U016",
+      "source_id": "S045",
+      "use": "Organise briefings by event, flight segment and importance",
+      "family": "Application and display",
+      "evaluation": "Worked example",
+      "locator": "6–11"
+    },
+    {
+      "id": "U017",
+      "source_id": "S046",
+      "use": "Group, summarise and inspect information at successive levels of detail",
+      "family": "Application and display",
+      "evaluation": "Worked example",
+      "locator": "4–8, 16–19, 22–24"
+    },
+    {
+      "id": "U018",
+      "source_id": "S048",
+      "use": "Organise rules into a reusable workflow for filtering notices",
+      "family": "Application and display",
+      "evaluation": "Worked example",
+      "locator": "5–9"
+    },
+    {
+      "id": "U019",
+      "source_id": "S049",
+      "use": "Identify user needs and conditions for accepting cockpit support tools",
+      "family": "Application and display",
+      "evaluation": "Qualitative evaluation",
+      "locator": "1, 3–7"
+    },
+    {
+      "id": "U020",
+      "source_id": "S053",
+      "use": "Compute obstacle avoidance routes from existing features",
+      "family": "Application and display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "12–14"
+    },
+    {
+      "id": "U021",
+      "source_id": "S062",
+      "use": "Separate ground points from non-ground points",
+      "family": "Recognition and classification",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 8–10"
+    },
+    {
+      "id": "U022",
+      "source_id": "S063",
+      "use": "Identify routes and flights affected by volcanic ash",
+      "family": "Application and display",
+      "evaluation": "Worked example",
+      "locator": "5, 7–9"
+    },
+    {
+      "id": "U023",
+      "source_id": "S065",
+      "use": "Estimate the heights of ground features",
+      "family": "Fields and structure",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 15–18"
+    },
+    {
+      "id": "U024",
+      "source_id": "S066",
+      "use": "Select obstacles and plan helicopter routes",
+      "family": "Application and display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–4, 6–8"
+    },
+    {
+      "id": "U025",
+      "source_id": "S067",
+      "use": "Query obstacles by time, location and protected area",
+      "family": "Application and display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "6–8"
+    },
+    {
+      "id": "U026",
+      "source_id": "S068",
+      "use": "Identify three types of arrival manoeuvre in observed flights",
+      "family": "Recognition and classification",
+      "evaluation": "Quantitative evaluation",
+      "locator": "11–15"
+    },
+    {
+      "id": "U027",
+      "source_id": "S069",
+      "use": "Assess the legibility of airspace boundaries, altitude information and base maps",
+      "family": "Application and display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4–9"
+    },
+    {
+      "id": "U028",
+      "source_id": "S074",
+      "use": "Examine timing errors at different update intervals in a prototype for measuring dynamic traffic complexity",
+      "family": "Exchange and verification",
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–7"
+    },
+    {
+      "id": "U029",
+      "source_id": "S075",
+      "use": "Review named entity recognition in aviation",
+      "family": "Recognition and classification",
+      "evaluation": "Conceptual discussion",
+      "locator": "1, 7–9, 19–22"
+    },
+    {
+      "id": "U030",
+      "source_id": "S076",
+      "use": "Accelerate spatial and temporal queries in ATMGRAPH",
+      "family": "Application and display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 5–6"
+    },
+    {
+      "id": "U031",
+      "source_id": "S077",
+      "use": "Construct an air traffic control knowledge graph to support human situational awareness",
+      "family": "Features and relationships",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4–8"
+    },
+    {
+      "id": "U032",
+      "source_id": "S078",
+      "use": "Determine whether an agreement belongs to a civil category",
+      "family": "Recognition and classification",
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–4, 9–10"
+    },
+    {
+      "id": "U033",
+      "source_id": "S079",
+      "use": "Discuss applications of large models in aeronautical information services",
+      "family": "Application and display",
+      "evaluation": "Conceptual discussion",
+      "locator": "1–5"
+    },
+    {
+      "id": "U034",
+      "source_id": "S080",
+      "use": "Identify aeronautical entities in procedural text",
+      "family": "Recognition and classification",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 7–12"
+    },
+    {
+      "id": "U035",
+      "source_id": "S080",
+      "use": "Combine entity parameters into flight constraints",
+      "family": "Features and relationships",
+      "evaluation": "Worked example",
+      "locator": "12–15"
+    },
+    {
+      "id": "U036",
+      "source_id": "S081",
+      "use": "Integrate operational records and assess query scalability",
+      "family": "Application and display",
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3–4"
+    },
+    {
+      "id": "U037",
+      "source_id": "S082",
+      "use": "Review display design in relation to pilot task performance",
+      "family": "Application and display",
+      "evaluation": "Conceptual discussion",
+      "locator": "2, 7–10"
+    },
+    {
+      "id": "U038",
+      "source_id": "S084",
+      "use": "Detect and classify symbols",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4–7"
+    },
+    {
+      "id": "U039",
+      "source_id": "S085",
+      "use": "Detect map text",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3, 6–7"
+    },
+    {
+      "id": "U040",
+      "source_id": "S085",
+      "use": "Transcribe map text",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4, 7"
+    },
+    {
+      "id": "U041",
+      "source_id": "S086",
+      "use": "Evaluate spatial question answering across maps",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "5, 7–9"
+    },
+    {
+      "id": "U042",
+      "source_id": "S087",
+      "use": "Localise objects using an open vocabulary",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "5, 8–12"
+    },
+    {
+      "id": "U043",
+      "source_id": "S088",
+      "use": "Correct map text",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–4"
+    },
+    {
+      "id": "U044",
+      "source_id": "S089",
+      "use": "Link fragments of multiword place names",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "9–12"
+    },
+    {
+      "id": "U045",
+      "source_id": "S090",
+      "use": "Segment point clouds into semantic classes",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3, 6–8"
+    },
+    {
+      "id": "U046",
+      "source_id": "S091",
+      "use": "Segment pixels using prompts",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 9–10"
+    },
+    {
+      "id": "U047",
+      "source_id": "S092",
+      "use": "Detect and transcribe text and produce digital map fragments",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "1–3"
+    },
+    {
+      "id": "U048",
+      "source_id": "S092",
+      "use": "Link map labels to external geographic features",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "2–3"
+    },
+    {
+      "id": "U049",
+      "source_id": "S093",
+      "use": "Recognise entities from a few examples",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3–5"
+    },
+    {
+      "id": "U050",
+      "source_id": "S093",
+      "use": "Extract relationships from a few examples",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–5"
+    },
+    {
+      "id": "U051",
+      "source_id": "S094",
+      "use": "Annotate entity relations at document level and construct a benchmark",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–5, 7"
+    },
+    {
+      "id": "U052",
+      "source_id": "S095",
+      "use": "Extract multiple relation labels at document level",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–5"
+    },
+    {
+      "id": "U053",
+      "source_id": "S096",
+      "use": "Perform zero-shot entity recognition across domains",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–4"
+    },
+    {
+      "id": "U054",
+      "source_id": "S097",
+      "use": "Perform zero-shot entity recognition",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–4"
+    },
+    {
+      "id": "U055",
+      "source_id": "S097",
+      "use": "Perform zero-shot text classification",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–4"
+    },
+    {
+      "id": "U056",
+      "source_id": "S097",
+      "use": "Extract hierarchical fields",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "5–6"
+    },
+    {
+      "id": "U057",
+      "source_id": "S098",
+      "use": "Recognise entities with an open set of types",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2, 4–6"
+    },
+    {
+      "id": "U058",
+      "source_id": "S099",
+      "use": "Apply annotation guidelines to zero-shot information extraction",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–5, 7–8"
+    },
+    {
+      "id": "U059",
+      "source_id": "S100",
+      "use": "Extract entities using a common instruction format",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–5"
+    },
+    {
+      "id": "U060",
+      "source_id": "S100",
+      "use": "Extract relationships and event arguments",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–5"
+    },
+    {
+      "id": "U061",
+      "source_id": "S101",
+      "use": "Unify information extraction through schemas",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–4, 6–7"
+    },
+    {
+      "id": "U062",
+      "source_id": "S102",
+      "use": "Adapt entity recognition from news to social media",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2, 5–7"
+    },
+    {
+      "id": "U063",
+      "source_id": "S103",
+      "use": "Check the structural consistency of relation triples",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "5, 7–8"
+    },
+    {
+      "id": "U064",
+      "source_id": "S104",
+      "use": "Identify entity spans with gazetteer support",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–5"
+    },
+    {
+      "id": "U065",
+      "source_id": "S105",
+      "use": "Generate multiple forms of structured information in a common extraction model",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3–4, 7"
+    },
+    {
+      "id": "U066",
+      "source_id": "S106",
+      "use": "Recover text after visual compression",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 10–12"
+    },
+    {
+      "id": "U067",
+      "source_id": "S107",
+      "use": "Classify document layout at word level",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4–7"
+    },
+    {
+      "id": "U068",
+      "source_id": "S108",
+      "use": "Detect layout regions and evaluate performance across sources",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4, 6–8"
+    },
+    {
+      "id": "U069",
+      "source_id": "S109",
+      "use": "Detect layout regions",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 6–9"
+    },
+    {
+      "id": "U070",
+      "source_id": "S110",
+      "use": "Detect layout and classify regions at multiple scales",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 7–9"
+    },
+    {
+      "id": "U071",
+      "source_id": "S111",
+      "use": "Convert the structure of an entire PDF",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–5"
+    },
+    {
+      "id": "U072",
+      "source_id": "S112",
+      "use": "Use two-dimensional layout for field extraction and document question answering",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "5–8, 16"
+    },
+    {
+      "id": "U073",
+      "source_id": "S113",
+      "use": "Recognise diverse types of content optically",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 9–10"
+    },
+    {
+      "id": "U074",
+      "source_id": "S114",
+      "use": "Evaluate table structure",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3, 9–10"
+    },
+    {
+      "id": "U075",
+      "source_id": "S115",
+      "use": "Use paired comparisons to assess document parsing with degraded inputs",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4–7"
+    },
+    {
+      "id": "U076",
+      "source_id": "S116",
+      "use": "Generate HTML tables and cell contents from table images",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1–2, 5–6"
+    },
+    {
+      "id": "U077",
+      "source_id": "S117",
+      "use": "Label document fields and answer questions",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4–5"
+    },
+    {
+      "id": "U078",
+      "source_id": "S117",
+      "use": "Detect page components",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "5–7"
+    },
+    {
+      "id": "U079",
+      "source_id": "S118",
+      "use": "Locate layout regions before recognising their contents",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 5–7"
+    },
+    {
+      "id": "U080",
+      "source_id": "S119",
+      "use": "Extract document fields without external optical character recognition",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3–4, 9–10"
+    },
+    {
+      "id": "U081",
+      "source_id": "S120",
+      "use": "Parse documents end to end and assess individual components",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3–8"
+    },
+    {
+      "id": "U082",
+      "source_id": "S121",
+      "use": "Parse full pages across image acquisition conditions",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 11–14"
+    },
+    {
+      "id": "U083",
+      "source_id": "S122",
+      "use": "Parse multilingual page layouts and recognise their elements",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 11–16"
+    },
+    {
+      "id": "U084",
+      "source_id": "S123",
+      "use": "Detect tables",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4, 7"
+    },
+    {
+      "id": "U085",
+      "source_id": "S123",
+      "use": "Recover table structure and the functions of headers",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "6–8"
+    },
+    {
+      "id": "U086",
+      "source_id": "S124",
+      "use": "Locate and transcribe text jointly",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 6–8"
+    },
+    {
+      "id": "U087",
+      "source_id": "S125",
+      "use": "Detect cell locations",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 3–4, 7"
+    },
+    {
+      "id": "U088",
+      "source_id": "S125",
+      "use": "Match PDF characters to cells",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 6–7"
+    },
+    {
+      "id": "U089",
+      "source_id": "S126",
+      "use": "Locate text boundaries and recognise characters",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 6–8"
+    },
+    {
+      "id": "U090",
+      "source_id": "S127",
+      "use": "Evaluate full-page optical character recognition and individual visual elements",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4–5, 9–10"
+    },
+    {
+      "id": "U091",
+      "source_id": "S128",
+      "use": "Transcribe line images",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4–7"
+    },
+    {
+      "id": "U092",
+      "source_id": "S129",
+      "use": "Review schema matching methods",
+      "family": null,
+      "evaluation": "Conceptual discussion",
+      "locator": "3–6, 11–12"
+    },
+    {
+      "id": "U093",
+      "source_id": "S130",
+      "use": "Align classes across ontologies",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–6"
+    },
+    {
+      "id": "U094",
+      "source_id": "S131",
+      "use": "Perform zero-shot schema matching",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–5, 8"
+    },
+    {
+      "id": "U095",
+      "source_id": "S132",
+      "use": "Determine whether two records refer to the same entity",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–4, 6–7"
+    },
+    {
+      "id": "U096",
+      "source_id": "S133",
+      "use": "Match elements and attributes using names and context",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–4, 8–10"
+    },
+    {
+      "id": "U097",
+      "source_id": "S134",
+      "use": "Match fields interactively",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "2–4"
+    },
+    {
+      "id": "U098",
+      "source_id": "S135",
+      "use": "Match ontology concepts in a zero-shot setting",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–7"
+    },
+    {
+      "id": "U099",
+      "source_id": "S136",
+      "use": "Match fields across tables and rank candidates",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–5, 8–9"
+    },
+    {
+      "id": "U100",
+      "source_id": "S137",
+      "use": "Map fields using retrieval",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–4"
+    },
+    {
+      "id": "U101",
+      "source_id": "S138",
+      "use": "Combine multiple strategies for interactive schema and ontology matching",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "1–3"
+    },
+    {
+      "id": "U102",
+      "source_id": "S139",
+      "use": "Compare the effects of prompt context on semantic matching",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–7"
+    },
+    {
+      "id": "U103",
+      "source_id": "S140",
+      "use": "Generate and revise formal models from natural language requirements",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "5, 8–10"
+    },
+    {
+      "id": "U104",
+      "source_id": "S141",
+      "use": "Retrieve knowledge of associations and sequences",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–5, 10–12"
+    },
+    {
+      "id": "U105",
+      "source_id": "S142",
+      "use": "Preserve the conditional distribution of a model under grammar constraints",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 7–9"
+    },
+    {
+      "id": "U106",
+      "source_id": "S143",
+      "use": "Extract triples using a closed vocabulary",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–4, 6"
+    },
+    {
+      "id": "U107",
+      "source_id": "S143",
+      "use": "Disambiguate entities from a given set of candidates",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "5, 7"
+    },
+    {
+      "id": "U108",
+      "source_id": "S143",
+      "use": "Generate parse trees under grammar constraints",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "5, 7–8"
+    },
+    {
+      "id": "U109",
+      "source_id": "S144",
+      "use": "Benchmark constrained generation systems",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 5–8"
+    },
+    {
+      "id": "U110",
+      "source_id": "S145",
+      "use": "Generate SQL from text with incremental syntax checks",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–5"
+    },
+    {
+      "id": "U111",
+      "source_id": "S146",
+      "use": "Compile prompt programs with constraints",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1–3, 16–20"
+    },
+    {
+      "id": "U112",
+      "source_id": "S147",
+      "use": "Separate the structural and semantic effects of output format constraints",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–6"
+    },
+    {
+      "id": "U113",
+      "source_id": "S148",
+      "use": "Generate importable multi-view SysML 1.6 models",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "8–10, 13–14"
+    },
+    {
+      "id": "U114",
+      "source_id": "S149",
+      "use": "Improve the efficiency of constrained decoding",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–5, 8–10"
+    },
+    {
+      "id": "U115",
+      "source_id": "S150",
+      "use": "Distinguish review types and their methodological characteristics",
+      "family": null,
+      "evaluation": "Conceptual discussion",
+      "locator": "1, 3–6"
+    },
+    {
+      "id": "U116",
+      "source_id": "S151",
+      "use": "Organise notes on individual publications into a comparison by concept",
+      "family": null,
+      "evaluation": "Conceptual discussion",
+      "locator": "4–6"
+    },
+    {
+      "id": "U117",
+      "source_id": "S152",
+      "use": "Compare definitions, applications and enabling technologies for the digital thread",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "3–4, 15"
+    },
+    {
+      "id": "U118",
+      "source_id": "S153",
+      "use": "Summarise application areas, techniques and implementation difficulties",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1–3, 10, 14–15"
+    },
+    {
+      "id": "U119",
+      "source_id": "S154",
+      "use": "Identify conceptual links between approaches to data management",
+      "family": null,
+      "evaluation": "Conceptual discussion",
+      "locator": "4–6, 14"
+    },
+    {
+      "id": "U120",
+      "source_id": "S155",
+      "use": "Assess the additional literature found through backward and forward citation searches",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "2–4, 8–9"
+    },
+    {
+      "id": "U121",
+      "source_id": "S156",
+      "use": "Review the roles and implementation of ontologies in engineering modelling",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "1, 4, 13"
+    },
+    {
+      "id": "U122",
+      "source_id": "S157",
+      "use": "Compare the use of large language models in design activities and the evaluation of their outputs",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "4–6, 20"
+    },
+    {
+      "id": "U123",
+      "source_id": "S158",
+      "use": "Examine the coverage of information and functional requirements in engineering research",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "7, 14–15"
+    },
+    {
+      "id": "U124",
+      "source_id": "S159",
+      "use": "Compare the bases for coding in conventional, directed and summative content analysis",
+      "family": null,
+      "evaluation": "Conceptual discussion",
+      "locator": "2–3, 6–7, 11"
+    },
+    {
+      "id": "U125",
+      "source_id": "S160",
+      "use": "Interpret the state of an aeronautical feature over time",
+      "family": null,
+      "evaluation": "Specification",
+      "locator": "8–11"
+    },
+    {
+      "id": "U126",
+      "source_id": "S161",
+      "use": "Convert free-text time conditions and remarks into structured records",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "4–8"
+    },
+    {
+      "id": "U127",
+      "source_id": "S161",
+      "use": "Test the throughput of a time extraction service under concurrent requests",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "9"
+    },
+    {
+      "id": "U128",
+      "source_id": "S162",
+      "use": "Specify procedures for producing, processing and publishing dynamic aeronautical information",
+      "family": null,
+      "evaluation": "Specification",
+      "locator": "12, 50, 83"
+    },
+    {
+      "id": "U129",
+      "source_id": "S163",
+      "use": "Standardise navigation, presentation and change tracking in electronic AIPs",
+      "family": null,
+      "evaluation": "Specification",
+      "locator": "3, 16, 65"
+    },
+    {
+      "id": "U130",
+      "source_id": "S164",
+      "use": "Specify technical procedures for data collection, quality descriptions and data services",
+      "family": null,
+      "evaluation": "Specification",
+      "locator": "48–51, 90, 136"
+    },
+    {
+      "id": "U131",
+      "source_id": "S165",
+      "use": "Identify minimum information requirements for configurable charts",
+      "family": null,
+      "evaluation": "Quantitative evaluation",
+      "locator": "8, 21, 24"
+    },
+    {
+      "id": "U132",
+      "source_id": "S166",
+      "use": "Convert model classes, attributes and associations into a shared ontology vocabulary",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "4, 20, 35–36, 43"
+    },
+    {
+      "id": "U133",
+      "source_id": "S167",
+      "use": "Define exchangeable quality descriptions for aeronautical data",
+      "family": null,
+      "evaluation": "Conceptual discussion",
+      "locator": "8, 46–49, 54"
+    },
+    {
+      "id": "U134",
+      "source_id": "S168",
+      "use": "Compare ways of representing the semantics of existing aviation data and service models",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "7, 55–59, 74"
+    },
+    {
+      "id": "U135",
+      "source_id": "S169",
+      "use": "Explain semantic filtering and briefing queries for Digital NOTAMs",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "9–14, 16, 20–22"
+    },
+    {
+      "id": "U136",
+      "source_id": "S170",
+      "use": "Identify aeronautical features in notices and generate Digital NOTAMs",
+      "family": null,
+      "evaluation": "Worked example",
+      "locator": "4–10"
+    }
+  ]
+}

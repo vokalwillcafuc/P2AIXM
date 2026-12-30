@@ -1,0 +1,18 @@
+table_row,case_id,condition_id,design,input_condition,result_summary,input_fragments,generated_events,start_utc,end_utc,pending_items,xml_generated,xsd_valid,xml_paths
+1,D1,none,full,Full input,Both runway directions closed.,7,1,2024-09-06T03:30:00Z,2024-09-06T10:20:00Z,1,yes,yes,16
+2,D1,AIP,subset,AIP entries withheld,Closure retained without dimensions or bearing.,3,1,2024-09-06T03:30:00Z,2024-09-06T10:20:00Z,0,yes,yes,13
+3,D1,diagram,subset,Airport diagram withheld,The direction pair could not be established.,6,0,,,6,no,,0
+4,D1,closure,subset,Closure notice withheld,The cancellation could not be linked to a closure.,6,0,,,2,yes,yes,12
+5,D1,cancellation,subset,Cancellation notice withheld,The original closure end time was retained.,6,1,2024-09-06T03:30:00Z,2024-09-06T10:30:00Z,1,yes,yes,16
+6,D2,full,full,Full input,Continuous activation across midnight.,8,1,2024-09-23T20:00:00Z,2024-09-24T04:00:00Z,0,yes,yes,10
+7,D2,without_baseline,subset,Published definition withheld,The airspace could not be identified.,1,0,,,1,no,,0
+8,D2,without_notice,subset,Activation notice withheld,Published volume retained without activation.,7,0,,,0,yes,yes,7
+9,D3,full,full,Full input,HFW service unavailable.,3,1,2024-09-21T08:02:00Z,2024-09-21T11:00:00Z,0,yes,yes,19
+10,D3,notice_only,subset,Outage notice alone,The installation could not be confirmed.,1,0,,,1,no,,0
+11,D3,no_notice,subset,Outage notice withheld,Service and equipment links retained.,2,0,,,0,yes,yes,17
+12,D2,without_levels,constructed,Missing vertical limits,Baseline volume retained without activation.,7,0,,,1,yes,yes,7
+13,D2,without_time,constructed,Missing activation time,Baseline volume retained without activation.,7,0,,,1,yes,yes,7
+14,D2,conflicting_reference,constructed,Conflicting reference,Airspace encoding deferred.,8,0,,,9,no,,0
+15,D3,no_components,constructed,Missing component records,Service association deferred.,3,0,,,2,no,,0
+16,D3,no_direction,constructed,Missing runway direction,Service association deferred.,3,0,,,2,no,,0
+17,D3,identity_conflict,constructed,Conflicting identifiers,Identifier conflict flagged for review.,4,0,,,3,no,,0

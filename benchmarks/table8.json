@@ -1,0 +1,34 @@
+{
+  "source_features": 1028,
+  "selected_features": 214,
+  "feature_types": 12,
+  "items": [
+    1289,
+    1289
+  ],
+  "references": [
+    109,
+    109
+  ],
+  "explicit_nil": [
+    180,
+    180
+  ],
+  "nil_reasons": {
+    "unstated": 78,
+    "inapplicable": 54,
+    "unknown": 48
+  },
+  "symbolic_vertical_limits": [
+    31,
+    31
+  ],
+  "vertical_values": {
+    "UNL": 6,
+    "GND": 25
+  },
+  "xsd_datasets": [
+    1,
+    1
+  ]
+}

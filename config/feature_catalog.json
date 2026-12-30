@@ -1,0 +1,2530 @@
+{
+  "version": "5.2",
+  "profile": "P2AIXM-partial-0.3",
+  "entries": [
+    {
+      "concept": "AirportHeliport.designator",
+      "aliases": [
+        "AirportHeliport designator",
+        "designator"
+      ],
+      "target_type": "AirportHeliport",
+      "path": "designator",
+      "kind": "text",
+      "data_type": "CodeAirportHeliportDesignatorType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-AirportHeliport-designator",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirportHeliportTimeSliceType / CodeAirportHeliportDesignatorType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 5,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "AirportHeliport.name",
+      "aliases": [
+        "AirportHeliport name",
+        "name"
+      ],
+      "target_type": "AirportHeliport",
+      "path": "name",
+      "kind": "text",
+      "data_type": "TextNameType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-AirportHeliport-name",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirportHeliportTimeSliceType / TextNameType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 5,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "AirportHeliport.locationIndicatorICAO",
+      "aliases": [
+        "AirportHeliport locationIndicatorICAO",
+        "locationIndicatorICAO"
+      ],
+      "target_type": "AirportHeliport",
+      "path": "locationIndicatorICAO",
+      "kind": "text",
+      "data_type": "CodeICAOType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-AirportHeliport-locationIndicatorICAO",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirportHeliportTimeSliceType / CodeICAOType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 5,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Runway.designator",
+      "aliases": [
+        "Runway designator",
+        "designator"
+      ],
+      "target_type": "Runway",
+      "path": "designator",
+      "kind": "text",
+      "data_type": "TextDesignatorType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Runway-designator",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RunwayTimeSliceType / TextDesignatorType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 4,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Runway.type",
+      "aliases": [
+        "Runway type",
+        "type"
+      ],
+      "target_type": "Runway",
+      "path": "type",
+      "kind": "enum",
+      "data_type": "CodeRunwayType",
+      "values": [
+        "FATO",
+        "RWY",
+        "WATER_RWY"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Runway-type",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RunwayTimeSliceType / CodeRunwayType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 4,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Runway.nominalLength",
+      "aliases": [
+        "Runway nominalLength",
+        "nominalLength"
+      ],
+      "target_type": "Runway",
+      "path": "nominalLength",
+      "kind": "number",
+      "data_type": "ValDistanceType",
+      "values": [],
+      "units": [
+        "M",
+        "FT",
+        "KM",
+        "NM"
+      ],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Runway-nominalLength",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RunwayTimeSliceType / ValDistanceType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 4,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "Runway.nominalWidth",
+      "aliases": [
+        "Runway nominalWidth",
+        "nominalWidth"
+      ],
+      "target_type": "Runway",
+      "path": "nominalWidth",
+      "kind": "number",
+      "data_type": "ValDistanceType",
+      "values": [],
+      "units": [
+        "M",
+        "FT",
+        "KM",
+        "NM"
+      ],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Runway-nominalWidth",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RunwayTimeSliceType / ValDistanceType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 4,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "Runway.associatedAirportHeliport",
+      "aliases": [
+        "Runway associatedAirportHeliport",
+        "associatedAirportHeliport"
+      ],
+      "target_type": "Runway",
+      "path": "associatedAirportHeliport",
+      "kind": "reference",
+      "data_type": "AirportHeliportPropertyType",
+      "values": [],
+      "units": [],
+      "target_types": [
+        "AirportHeliport"
+      ],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Runway-associatedAirportHeliport",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RunwayTimeSliceType / AirportHeliportPropertyType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 4,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "RunwayDirection.designator",
+      "aliases": [
+        "RunwayDirection designator",
+        "designator"
+      ],
+      "target_type": "RunwayDirection",
+      "path": "designator",
+      "kind": "text",
+      "data_type": "TextDesignatorType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-RunwayDirection-designator",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RunwayDirectionTimeSliceType / TextDesignatorType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 8,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "RunwayDirection.trueBearing",
+      "aliases": [
+        "RunwayDirection trueBearing",
+        "trueBearing"
+      ],
+      "target_type": "RunwayDirection",
+      "path": "trueBearing",
+      "kind": "number",
+      "data_type": "ValBearingType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-RunwayDirection-trueBearing",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RunwayDirectionTimeSliceType / ValBearingType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 8,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "RunwayDirection.usedRunway",
+      "aliases": [
+        "RunwayDirection usedRunway",
+        "usedRunway"
+      ],
+      "target_type": "RunwayDirection",
+      "path": "usedRunway",
+      "kind": "reference",
+      "data_type": "RunwayPropertyType",
+      "values": [],
+      "units": [],
+      "target_types": [
+        "Runway"
+      ],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-RunwayDirection-usedRunway",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RunwayDirectionTimeSliceType / RunwayPropertyType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 8,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VOR.designator",
+      "aliases": [
+        "VOR designator",
+        "designator"
+      ],
+      "target_type": "VOR",
+      "path": "designator",
+      "kind": "text",
+      "data_type": "CodeNavaidDesignatorType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VOR-designator",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VORTimeSliceType / CodeNavaidDesignatorType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VOR.name",
+      "aliases": [
+        "VOR name",
+        "name"
+      ],
+      "target_type": "VOR",
+      "path": "name",
+      "kind": "text",
+      "data_type": "TextNameType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VOR-name",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VORTimeSliceType / TextNameType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VOR.type",
+      "aliases": [
+        "VOR type",
+        "type"
+      ],
+      "target_type": "VOR",
+      "path": "type",
+      "kind": "enum",
+      "data_type": "CodeVORType",
+      "values": [
+        "DVOR",
+        "VOR",
+        "VOT"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VOR-type",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VORTimeSliceType / CodeVORType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VOR.frequency",
+      "aliases": [
+        "VOR frequency",
+        "frequency"
+      ],
+      "target_type": "VOR",
+      "path": "frequency",
+      "kind": "number",
+      "data_type": "ValFrequencyType",
+      "values": [],
+      "units": [
+        "HZ",
+        "KHZ",
+        "MHZ"
+      ],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VOR-frequency",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VORTimeSliceType / ValFrequencyType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "DME.designator",
+      "aliases": [
+        "DME designator",
+        "designator"
+      ],
+      "target_type": "DME",
+      "path": "designator",
+      "kind": "text",
+      "data_type": "CodeNavaidDesignatorType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-DME-designator",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "DMETimeSliceType / CodeNavaidDesignatorType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 6,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "DME.name",
+      "aliases": [
+        "DME name",
+        "name"
+      ],
+      "target_type": "DME",
+      "path": "name",
+      "kind": "text",
+      "data_type": "TextNameType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-DME-name",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "DMETimeSliceType / TextNameType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 6,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "DME.type",
+      "aliases": [
+        "DME type",
+        "type"
+      ],
+      "target_type": "DME",
+      "path": "type",
+      "kind": "enum",
+      "data_type": "CodeDMEType",
+      "values": [
+        "NARROW",
+        "PRECISION",
+        "WIDE"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-DME-type",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "DMETimeSliceType / CodeDMEType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 6,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "DME.channel",
+      "aliases": [
+        "DME channel",
+        "channel"
+      ],
+      "target_type": "DME",
+      "path": "channel",
+      "kind": "enum",
+      "data_type": "CodeDMEChannelType",
+      "values": [
+        "100X",
+        "100Y",
+        "100Z",
+        "101X",
+        "101Y",
+        "101Z",
+        "102X",
+        "102Y",
+        "102Z",
+        "103X",
+        "103Y",
+        "103Z",
+        "104X",
+        "104Y",
+        "104Z",
+        "105X",
+        "105Y",
+        "105Z",
+        "106X",
+        "106Y",
+        "106Z",
+        "107X",
+        "107Y",
+        "107Z",
+        "108X",
+        "108Y",
+        "108Z",
+        "109X",
+        "109Y",
+        "109Z",
+        "10X",
+        "10Y",
+        "110X",
+        "110Y",
+        "110Z",
+        "111X",
+        "111Y",
+        "111Z",
+        "112X",
+        "112Y",
+        "112Z",
+        "113X",
+        "113Y",
+        "113Z",
+        "114X",
+        "114Y",
+        "114Z",
+        "115X",
+        "115Y",
+        "115Z",
+        "116X",
+        "116Y",
+        "116Z",
+        "117X",
+        "117Y",
+        "117Z",
+        "118X",
+        "118Y",
+        "118Z",
+        "119X",
+        "119Y",
+        "119Z",
+        "11X",
+        "11Y",
+        "120X",
+        "120Y",
+        "121X",
+        "121Y",
+        "122X",
+        "122Y",
+        "123X",
+        "123Y",
+        "124X",
+        "124Y",
+        "125X",
+        "125Y",
+        "126X",
+        "126Y",
+        "12X",
+        "12Y",
+        "13X",
+        "13Y",
+        "14X",
+        "14Y",
+        "15X",
+        "15Y",
+        "16X",
+        "16Y",
+        "17X",
+        "17Y",
+        "17Z",
+        "18W",
+        "18X",
+        "18Y",
+        "18Z",
+        "19X",
+        "19Y",
+        "19Z",
+        "1X",
+        "1Y",
+        "20W",
+        "20X",
+        "20Y",
+        "20Z",
+        "21X",
+        "21Y",
+        "21Z",
+        "22W",
+        "22X",
+        "22Y",
+        "22Z",
+        "23X",
+        "23Y",
+        "23Z",
+        "24W",
+        "24X",
+        "24Y",
+        "24Z",
+        "25X",
+        "25Y",
+        "25Z",
+        "26W",
+        "26X",
+        "26Y",
+        "26Z",
+        "27X",
+        "27Y",
+        "27Z",
+        "28W",
+        "28X",
+        "28Y",
+        "28Z",
+        "29X",
+        "29Y",
+        "29Z",
+        "2X",
+        "2Y",
+        "30W",
+        "30X",
+        "30Y",
+        "30Z",
+        "31X",
+        "31Y",
+        "31Z",
+        "32W",
+        "32X",
+        "32Y",
+        "32Z",
+        "33X",
+        "33Y",
+        "33Z",
+        "34W",
+        "34X",
+        "34Y",
+        "34Z",
+        "35X",
+        "35Y",
+        "35Z",
+        "36W",
+        "36X",
+        "36Y",
+        "36Z",
+        "37X",
+        "37Y",
+        "37Z",
+        "38W",
+        "38X",
+        "38Y",
+        "38Z",
+        "39X",
+        "39Y",
+        "39Z",
+        "3X",
+        "3Y",
+        "40W",
+        "40X",
+        "40Y",
+        "40Z",
+        "41X",
+        "41Y",
+        "41Z",
+        "42W",
+        "42X",
+        "42Y",
+        "42Z",
+        "43X",
+        "43Y",
+        "43Z",
+        "44W",
+        "44X",
+        "44Y",
+        "44Z",
+        "45X",
+        "45Y",
+        "45Z",
+        "46W",
+        "46X",
+        "46Y",
+        "46Z",
+        "47X",
+        "47Y",
+        "47Z",
+        "48W",
+        "48X",
+        "48Y",
+        "48Z",
+        "49X",
+        "49Y",
+        "49Z",
+        "4X",
+        "4Y",
+        "50W",
+        "50X",
+        "50Y",
+        "50Z",
+        "51X",
+        "51Y",
+        "51Z",
+        "52W",
+        "52X",
+        "52Y",
+        "52Z",
+        "53X",
+        "53Y",
+        "53Z",
+        "54W",
+        "54X",
+        "54Y",
+        "54Z",
+        "55X",
+        "55Y",
+        "55Z",
+        "56W",
+        "56X",
+        "56Y",
+        "56Z",
+        "57X",
+        "57Y",
+        "58X",
+        "58Y",
+        "59X",
+        "59Y",
+        "5X",
+        "5Y",
+        "60X",
+        "60Y",
+        "61X",
+        "61Y",
+        "62X",
+        "62Y",
+        "63X",
+        "63Y",
+        "64X",
+        "64Y",
+        "65X",
+        "65Y",
+        "66X",
+        "66Y",
+        "67X",
+        "67Y",
+        "68X",
+        "68Y",
+        "69X",
+        "69Y",
+        "6X",
+        "6Y",
+        "70X",
+        "70Y",
+        "71X",
+        "71Y",
+        "72X",
+        "72Y",
+        "73X",
+        "73Y",
+        "74X",
+        "74Y",
+        "75X",
+        "75Y",
+        "76X",
+        "76Y",
+        "77X",
+        "77Y",
+        "78X",
+        "78Y",
+        "79X",
+        "79Y",
+        "7X",
+        "7Y",
+        "80X",
+        "80Y",
+        "80Z",
+        "81X",
+        "81Y",
+        "81Z",
+        "82X",
+        "82Y",
+        "82Z",
+        "83X",
+        "83Y",
+        "83Z",
+        "84X",
+        "84Y",
+        "84Z",
+        "85X",
+        "85Y",
+        "85Z",
+        "86X",
+        "86Y",
+        "86Z",
+        "87X",
+        "87Y",
+        "87Z",
+        "88X",
+        "88Y",
+        "88Z",
+        "89X",
+        "89Y",
+        "89Z",
+        "8X",
+        "8Y",
+        "90X",
+        "90Y",
+        "90Z",
+        "91X",
+        "91Y",
+        "91Z",
+        "92X",
+        "92Y",
+        "92Z",
+        "93X",
+        "93Y",
+        "93Z",
+        "94X",
+        "94Y",
+        "94Z",
+        "95X",
+        "95Y",
+        "95Z",
+        "96X",
+        "96Y",
+        "96Z",
+        "97X",
+        "97Y",
+        "97Z",
+        "98X",
+        "98Y",
+        "98Z",
+        "99X",
+        "99Y",
+        "99Z",
+        "9X",
+        "9Y"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-DME-channel",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "DMETimeSliceType / CodeDMEChannelType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 6,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Airspace.type",
+      "aliases": [
+        "Airspace type",
+        "type"
+      ],
+      "target_type": "Airspace",
+      "path": "type",
+      "kind": "enum",
+      "data_type": "CodeAirspaceType",
+      "values": [
+        "A",
+        "ADIZ",
+        "ADV",
+        "ASR",
+        "ATZ",
+        "ATZ_P",
+        "AWY",
+        "CBA",
+        "CLASS",
+        "CTA",
+        "CTA_P",
+        "CTR",
+        "CTR_P",
+        "D",
+        "D_OTHER",
+        "FBZ",
+        "FIR",
+        "FIR_P",
+        "FIZ",
+        "FRA",
+        "MOA",
+        "MTR",
+        "NAS",
+        "NAS_P",
+        "NOZ",
+        "NO_FIR",
+        "NPZ",
+        "NTZ",
+        "OCA",
+        "OCA_P",
+        "OTA",
+        "P",
+        "PART",
+        "POLITICAL",
+        "PROTECT",
+        "R",
+        "RAS",
+        "RCA",
+        "RCZ",
+        "RMZ",
+        "SECTOR",
+        "SECTOR_C",
+        "TMA",
+        "TMA_P",
+        "TMZ",
+        "TRA",
+        "TSA",
+        "UADV",
+        "UIR",
+        "UIR_P",
+        "UTA",
+        "UTA_P",
+        "W"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Airspace-type",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirspaceTimeSliceType / CodeAirspaceType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 61,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Airspace.designator",
+      "aliases": [
+        "Airspace designator",
+        "designator"
+      ],
+      "target_type": "Airspace",
+      "path": "designator",
+      "kind": "text",
+      "data_type": "CodeAirspaceDesignatorType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Airspace-designator",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirspaceTimeSliceType / CodeAirspaceDesignatorType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 61,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Airspace.name",
+      "aliases": [
+        "Airspace name",
+        "name"
+      ],
+      "target_type": "Airspace",
+      "path": "name",
+      "kind": "text",
+      "data_type": "TextNameType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Airspace-name",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirspaceTimeSliceType / TextNameType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 61,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.upperLimit",
+      "aliases": [
+        "Airspace upperLimit",
+        "upperLimit"
+      ],
+      "target_type": "Airspace",
+      "path": "geometryComponent/AirspaceGeometryComponent/theAirspaceVolume/AirspaceVolume/upperLimit",
+      "kind": "number",
+      "data_type": "ValDistanceVerticalType",
+      "values": [],
+      "units": [
+        "M",
+        "FT",
+        "FL",
+        "SM"
+      ],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Airspace-upperLimit",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirspaceTimeSliceType / ValDistanceVerticalType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 75,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.upperLimitReference",
+      "aliases": [
+        "Airspace upperLimitReference",
+        "upperLimitReference"
+      ],
+      "target_type": "Airspace",
+      "path": "geometryComponent/AirspaceGeometryComponent/theAirspaceVolume/AirspaceVolume/upperLimitReference",
+      "kind": "enum",
+      "data_type": "CodeVerticalReferenceType",
+      "values": [
+        "MSL",
+        "SFC",
+        "STD",
+        "W84"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Airspace-upperLimitReference",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirspaceTimeSliceType / CodeVerticalReferenceType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 75,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.lowerLimit",
+      "aliases": [
+        "Airspace lowerLimit",
+        "lowerLimit"
+      ],
+      "target_type": "Airspace",
+      "path": "geometryComponent/AirspaceGeometryComponent/theAirspaceVolume/AirspaceVolume/lowerLimit",
+      "kind": "number",
+      "data_type": "ValDistanceVerticalType",
+      "values": [],
+      "units": [
+        "M",
+        "FT",
+        "FL",
+        "SM"
+      ],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Airspace-lowerLimit",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirspaceTimeSliceType / ValDistanceVerticalType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 75,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.lowerLimitReference",
+      "aliases": [
+        "Airspace lowerLimitReference",
+        "lowerLimitReference"
+      ],
+      "target_type": "Airspace",
+      "path": "geometryComponent/AirspaceGeometryComponent/theAirspaceVolume/AirspaceVolume/lowerLimitReference",
+      "kind": "enum",
+      "data_type": "CodeVerticalReferenceType",
+      "values": [
+        "MSL",
+        "SFC",
+        "STD",
+        "W84"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Airspace-lowerLimitReference",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirspaceTimeSliceType / CodeVerticalReferenceType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 75,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "DesignatedPoint.designator",
+      "aliases": [
+        "DesignatedPoint designator",
+        "designator"
+      ],
+      "target_type": "DesignatedPoint",
+      "path": "designator",
+      "kind": "text",
+      "data_type": "CodeDesignatedPointDesignatorType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-DesignatedPoint-designator",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "DesignatedPointTimeSliceType / CodeDesignatedPointDesignatorType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 22,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "DesignatedPoint.type",
+      "aliases": [
+        "DesignatedPoint type",
+        "type"
+      ],
+      "target_type": "DesignatedPoint",
+      "path": "type",
+      "kind": "enum",
+      "data_type": "CodeDesignatedPointType",
+      "values": [
+        "BRG_DIST",
+        "CNF",
+        "COORD",
+        "ICAO",
+        "TERMINAL",
+        "VRP"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-DesignatedPoint-type",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "DesignatedPointTimeSliceType / CodeDesignatedPointType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 22,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "DesignatedPoint.name",
+      "aliases": [
+        "DesignatedPoint name",
+        "name"
+      ],
+      "target_type": "DesignatedPoint",
+      "path": "name",
+      "kind": "text",
+      "data_type": "TextNameType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-DesignatedPoint-name",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "DesignatedPointTimeSliceType / TextNameType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 22,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Route.designatorPrefix",
+      "aliases": [
+        "Route designatorPrefix",
+        "designatorPrefix"
+      ],
+      "target_type": "Route",
+      "path": "designatorPrefix",
+      "kind": "enum",
+      "data_type": "CodeRouteDesignatorPrefixType",
+      "values": [
+        "K",
+        "S",
+        "T",
+        "U"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Route-designatorPrefix",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteTimeSliceType / CodeRouteDesignatorPrefixType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Route.designatorSecondLetter",
+      "aliases": [
+        "Route designatorSecondLetter",
+        "designatorSecondLetter"
+      ],
+      "target_type": "Route",
+      "path": "designatorSecondLetter",
+      "kind": "enum",
+      "data_type": "CodeRouteDesignatorLetterType",
+      "values": [
+        "A",
+        "B",
+        "G",
+        "H",
+        "J",
+        "L",
+        "M",
+        "N",
+        "P",
+        "Q",
+        "R",
+        "T",
+        "V",
+        "W",
+        "Y",
+        "Z"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Route-designatorSecondLetter",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteTimeSliceType / CodeRouteDesignatorLetterType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Route.designatorNumber",
+      "aliases": [
+        "Route designatorNumber",
+        "designatorNumber"
+      ],
+      "target_type": "Route",
+      "path": "designatorNumber",
+      "kind": "number",
+      "data_type": "NoNumberType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Route-designatorNumber",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteTimeSliceType / NoNumberType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "Route.name",
+      "aliases": [
+        "Route name",
+        "name"
+      ],
+      "target_type": "Route",
+      "path": "name",
+      "kind": "text",
+      "data_type": "TextNameType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Route-name",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteTimeSliceType / TextNameType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Route.type",
+      "aliases": [
+        "Route type",
+        "type"
+      ],
+      "target_type": "Route",
+      "path": "type",
+      "kind": "enum",
+      "data_type": "CodeRouteType",
+      "values": [
+        "ATS",
+        "NAT"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Route-type",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteTimeSliceType / CodeRouteType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "RouteSegment.length",
+      "aliases": [
+        "RouteSegment length",
+        "length"
+      ],
+      "target_type": "RouteSegment",
+      "path": "length",
+      "kind": "number",
+      "data_type": "ValDistanceType",
+      "values": [],
+      "units": [
+        "M",
+        "FT",
+        "KM",
+        "NM"
+      ],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-RouteSegment-length",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteSegmentTimeSliceType / ValDistanceType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 41,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "RouteSegment.trueTrack",
+      "aliases": [
+        "RouteSegment trueTrack",
+        "trueTrack"
+      ],
+      "target_type": "RouteSegment",
+      "path": "trueTrack",
+      "kind": "number",
+      "data_type": "ValBearingType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-RouteSegment-trueTrack",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteSegmentTimeSliceType / ValBearingType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 41,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "RouteSegment.start.EnRouteSegmentPoint.pointChoice_fixDesignatedPoint",
+      "aliases": [
+        "RouteSegment pointChoice_fixDesignatedPoint",
+        "pointChoice_fixDesignatedPoint"
+      ],
+      "target_type": "RouteSegment",
+      "path": "start/EnRouteSegmentPoint/pointChoice_fixDesignatedPoint",
+      "kind": "reference",
+      "data_type": "DesignatedPointPropertyType",
+      "values": [],
+      "units": [],
+      "target_types": [
+        "DesignatedPoint"
+      ],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-RouteSegment-pointChoice_fixDesignatedPoint",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteSegmentTimeSliceType / DesignatedPointPropertyType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 21,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "RouteSegment.routeFormed",
+      "aliases": [
+        "RouteSegment routeFormed",
+        "routeFormed"
+      ],
+      "target_type": "RouteSegment",
+      "path": "routeFormed",
+      "kind": "reference",
+      "data_type": "RoutePropertyType",
+      "values": [],
+      "units": [],
+      "target_types": [
+        "Route"
+      ],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-RouteSegment-routeFormed",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteSegmentTimeSliceType / RoutePropertyType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 41,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "RouteSegment.end.EnRouteSegmentPoint.pointChoice_fixDesignatedPoint",
+      "aliases": [
+        "RouteSegment pointChoice_fixDesignatedPoint",
+        "pointChoice_fixDesignatedPoint"
+      ],
+      "target_type": "RouteSegment",
+      "path": "end/EnRouteSegmentPoint/pointChoice_fixDesignatedPoint",
+      "kind": "reference",
+      "data_type": "DesignatedPointPropertyType",
+      "values": [],
+      "units": [],
+      "target_types": [
+        "DesignatedPoint"
+      ],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-RouteSegment-pointChoice_fixDesignatedPoint",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "RouteSegmentTimeSliceType / DesignatedPointPropertyType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 19,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Taxiway.designator",
+      "aliases": [
+        "Taxiway designator",
+        "designator"
+      ],
+      "target_type": "Taxiway",
+      "path": "designator",
+      "kind": "text",
+      "data_type": "TextDesignatorType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Taxiway-designator",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "TaxiwayTimeSliceType / TextDesignatorType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Taxiway.type",
+      "aliases": [
+        "Taxiway type",
+        "type"
+      ],
+      "target_type": "Taxiway",
+      "path": "type",
+      "kind": "enum",
+      "data_type": "CodeTaxiwayType",
+      "values": [
+        "AIR",
+        "BYPASS",
+        "CHANNEL",
+        "EXIT",
+        "FASTEXIT",
+        "GND",
+        "PARALLEL",
+        "STUB",
+        "TURNING_BASIN",
+        "TURN_AROUND"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Taxiway-type",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "TaxiwayTimeSliceType / CodeTaxiwayType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Taxiway.width",
+      "aliases": [
+        "Taxiway width",
+        "width"
+      ],
+      "target_type": "Taxiway",
+      "path": "width",
+      "kind": "number",
+      "data_type": "ValDistanceType",
+      "values": [],
+      "units": [
+        "M",
+        "FT",
+        "KM",
+        "NM"
+      ],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Taxiway-width",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "TaxiwayTimeSliceType / ValDistanceType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "Taxiway.length",
+      "aliases": [
+        "Taxiway length",
+        "length"
+      ],
+      "target_type": "Taxiway",
+      "path": "length",
+      "kind": "number",
+      "data_type": "ValDistanceType",
+      "values": [],
+      "units": [
+        "M",
+        "FT",
+        "KM",
+        "NM"
+      ],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Taxiway-length",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "TaxiwayTimeSliceType / ValDistanceType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "Taxiway.associatedAirportHeliport",
+      "aliases": [
+        "Taxiway associatedAirportHeliport",
+        "associatedAirportHeliport"
+      ],
+      "target_type": "Taxiway",
+      "path": "associatedAirportHeliport",
+      "kind": "reference",
+      "data_type": "AirportHeliportPropertyType",
+      "values": [],
+      "units": [],
+      "target_types": [
+        "AirportHeliport"
+      ],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Taxiway-associatedAirportHeliport",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "TaxiwayTimeSliceType / AirportHeliportPropertyType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 12,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Apron.name",
+      "aliases": [
+        "Apron name",
+        "name"
+      ],
+      "target_type": "Apron",
+      "path": "name",
+      "kind": "text",
+      "data_type": "TextNameType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Apron-name",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "ApronTimeSliceType / TextNameType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 4,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Apron.associatedAirportHeliport",
+      "aliases": [
+        "Apron associatedAirportHeliport",
+        "associatedAirportHeliport"
+      ],
+      "target_type": "Apron",
+      "path": "associatedAirportHeliport",
+      "kind": "reference",
+      "data_type": "AirportHeliportPropertyType",
+      "values": [],
+      "units": [],
+      "target_types": [
+        "AirportHeliport"
+      ],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-Apron-associatedAirportHeliport",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "ApronTimeSliceType / AirportHeliportPropertyType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 4,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VerticalStructure.name",
+      "aliases": [
+        "VerticalStructure name",
+        "name"
+      ],
+      "target_type": "VerticalStructure",
+      "path": "name",
+      "kind": "text",
+      "data_type": "TextNameType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VerticalStructure-name",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VerticalStructureTimeSliceType / TextNameType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 27,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VerticalStructure.type",
+      "aliases": [
+        "VerticalStructure type",
+        "type"
+      ],
+      "target_type": "VerticalStructure",
+      "path": "type",
+      "kind": "enum",
+      "data_type": "CodeVerticalStructureType",
+      "values": [
+        "AG_EQUIP",
+        "AIRCRAFT",
+        "AIRPORT_BEACON",
+        "ANEMOMETER",
+        "ANTENNA",
+        "ARCH",
+        "BLAST_FENCE",
+        "BRIDGE",
+        "BUILDING",
+        "BUSH",
+        "CABLE_CAR",
+        "CAPTIVE_BALLOON_KITE",
+        "CATENARY",
+        "CHURCH",
+        "CITY",
+        "COAST_GUARD_STATION",
+        "COMPRESSED_AIR_SYSTEM",
+        "CONIFEROUS_TREES",
+        "CONTROL_MONITORING_SYSTEM",
+        "CONTROL_TOWER",
+        "COOLING_TOWER",
+        "CRANE",
+        "DAM",
+        "DOME",
+        "EARTHEN_WORKS",
+        "ELECTRICAL_EXIT_LIGHT",
+        "ELECTRICAL_SYSTEM",
+        "ELEVATOR",
+        "FENCE",
+        "FIRE_STATION",
+        "FIXED_BASE_OPERATOR",
+        "FOREST",
+        "FORT",
+        "FUEL_SYSTEM",
+        "GATE",
+        "GENERAL_UTILITY",
+        "GRAIN_ELEVATOR",
+        "HANGAR",
+        "HEAT_COOL_SYSTEM",
+        "INDUSTRIAL_STRUCTURE",
+        "INDUSTRIAL_SYSTEM",
+        "LIGHTHOUSE",
+        "LIGHT_POLE",
+        "LIGHT_STANCHION",
+        "LOOKOUT_TOWER",
+        "MONUMENT",
+        "MOSQUE",
+        "NATURAL_GAS_SYSTEM",
+        "NAVAID",
+        "NUCLEAR_REACTOR",
+        "OIL_GAS_FIELD",
+        "PAGODA",
+        "PALM",
+        "PEDESTRIAN_BRIDGE",
+        "PIPELINE",
+        "POLE",
+        "POWER_PLANT",
+        "RAILROAD_BRIDGE",
+        "RECREATIONAL_STRUCTURE",
+        "REFINERY",
+        "RIG",
+        "ROAD_BRIDGE",
+        "RUINS",
+        "SALTWATER_SYSTEM",
+        "SHIP",
+        "SIGN",
+        "SOLAR_PANELS",
+        "SPIRE",
+        "STACK",
+        "STADIUM",
+        "STORAGE_STRUCTURE",
+        "STORM_SYSTEM",
+        "TANK",
+        "TELEPHONE_LINE",
+        "TELE_POLE",
+        "TEMPLE",
+        "TERMINAL_BUILDING",
+        "TERRAIN_HIGHPOINT",
+        "TOWER",
+        "TOWN",
+        "TRAIN",
+        "TRAMWAY",
+        "TRANSMISSION_LINE",
+        "TRANSMISSION_TOWER",
+        "TREE",
+        "URBAN",
+        "VEGETATION",
+        "VEHICLE",
+        "VILLAGE",
+        "WALL",
+        "WASTEWATER_SYSTEM",
+        "WATER_SYSTEM",
+        "WATER_TOWER",
+        "WINDMILL",
+        "WINDMILL_FARMS",
+        "WIND_INDICATOR"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VerticalStructure-type",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VerticalStructureTimeSliceType / CodeVerticalStructureType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 27,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VerticalStructure.lighted",
+      "aliases": [
+        "VerticalStructure lighted",
+        "lighted"
+      ],
+      "target_type": "VerticalStructure",
+      "path": "lighted",
+      "kind": "enum",
+      "data_type": "CodeYesNoType",
+      "values": [
+        "NO",
+        "YES"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VerticalStructure-lighted",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VerticalStructureTimeSliceType / CodeYesNoType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 27,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VerticalStructure.part.VerticalStructurePart.verticalExtent",
+      "aliases": [
+        "VerticalStructure verticalExtent",
+        "verticalExtent"
+      ],
+      "target_type": "VerticalStructure",
+      "path": "part/VerticalStructurePart/verticalExtent",
+      "kind": "number",
+      "data_type": "ValDistanceType",
+      "values": [],
+      "units": [
+        "M",
+        "FT",
+        "KM",
+        "NM"
+      ],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VerticalStructure-verticalExtent",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VerticalStructureTimeSliceType / ValDistanceType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 79,
+      "pending_reference_instances": 0,
+      "unit_conversion": "Explicit length factors to M; frequency to HZ; vertical FL/M/FT retained"
+    },
+    {
+      "concept": "VerticalStructure.part.VerticalStructurePart.type",
+      "aliases": [
+        "VerticalStructure type",
+        "type"
+      ],
+      "target_type": "VerticalStructure",
+      "path": "part/VerticalStructurePart/type",
+      "kind": "enum",
+      "data_type": "CodeVerticalStructureType",
+      "values": [
+        "AG_EQUIP",
+        "AIRCRAFT",
+        "AIRPORT_BEACON",
+        "ANEMOMETER",
+        "ANTENNA",
+        "ARCH",
+        "BLAST_FENCE",
+        "BRIDGE",
+        "BUILDING",
+        "BUSH",
+        "CABLE_CAR",
+        "CAPTIVE_BALLOON_KITE",
+        "CATENARY",
+        "CHURCH",
+        "CITY",
+        "COAST_GUARD_STATION",
+        "COMPRESSED_AIR_SYSTEM",
+        "CONIFEROUS_TREES",
+        "CONTROL_MONITORING_SYSTEM",
+        "CONTROL_TOWER",
+        "COOLING_TOWER",
+        "CRANE",
+        "DAM",
+        "DOME",
+        "EARTHEN_WORKS",
+        "ELECTRICAL_EXIT_LIGHT",
+        "ELECTRICAL_SYSTEM",
+        "ELEVATOR",
+        "FENCE",
+        "FIRE_STATION",
+        "FIXED_BASE_OPERATOR",
+        "FOREST",
+        "FORT",
+        "FUEL_SYSTEM",
+        "GATE",
+        "GENERAL_UTILITY",
+        "GRAIN_ELEVATOR",
+        "HANGAR",
+        "HEAT_COOL_SYSTEM",
+        "INDUSTRIAL_STRUCTURE",
+        "INDUSTRIAL_SYSTEM",
+        "LIGHTHOUSE",
+        "LIGHT_POLE",
+        "LIGHT_STANCHION",
+        "LOOKOUT_TOWER",
+        "MONUMENT",
+        "MOSQUE",
+        "NATURAL_GAS_SYSTEM",
+        "NAVAID",
+        "NUCLEAR_REACTOR",
+        "OIL_GAS_FIELD",
+        "PAGODA",
+        "PALM",
+        "PEDESTRIAN_BRIDGE",
+        "PIPELINE",
+        "POLE",
+        "POWER_PLANT",
+        "RAILROAD_BRIDGE",
+        "RECREATIONAL_STRUCTURE",
+        "REFINERY",
+        "RIG",
+        "ROAD_BRIDGE",
+        "RUINS",
+        "SALTWATER_SYSTEM",
+        "SHIP",
+        "SIGN",
+        "SOLAR_PANELS",
+        "SPIRE",
+        "STACK",
+        "STADIUM",
+        "STORAGE_STRUCTURE",
+        "STORM_SYSTEM",
+        "TANK",
+        "TELEPHONE_LINE",
+        "TELE_POLE",
+        "TEMPLE",
+        "TERMINAL_BUILDING",
+        "TERRAIN_HIGHPOINT",
+        "TOWER",
+        "TOWN",
+        "TRAIN",
+        "TRAMWAY",
+        "TRANSMISSION_LINE",
+        "TRANSMISSION_TOWER",
+        "TREE",
+        "URBAN",
+        "VEGETATION",
+        "VEHICLE",
+        "VILLAGE",
+        "WALL",
+        "WASTEWATER_SYSTEM",
+        "WATER_SYSTEM",
+        "WATER_TOWER",
+        "WINDMILL",
+        "WINDMILL_FARMS",
+        "WIND_INDICATOR"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VerticalStructure-type",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VerticalStructureTimeSliceType / CodeVerticalStructureType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 79,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VerticalStructure.part.VerticalStructurePart.mobile",
+      "aliases": [
+        "VerticalStructure mobile",
+        "mobile"
+      ],
+      "target_type": "VerticalStructure",
+      "path": "part/VerticalStructurePart/mobile",
+      "kind": "enum",
+      "data_type": "CodeYesNoType",
+      "values": [
+        "NO",
+        "YES"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-SCHEMA-VerticalStructure-mobile",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "VerticalStructureTimeSliceType / CodeYesNoType",
+      "required_context": [
+        "confirmed_feature_reference",
+        "baseline_valid_time"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "A2 scoped",
+      "tested_reference_instances": 79,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Airspace.temporary_status",
+      "aliases": [
+        "Airspace temporary status"
+      ],
+      "target_type": "Airspace",
+      "path": "activation/AirspaceActivation/status",
+      "kind": "enum",
+      "data_type": "CodeStatusAirspaceType",
+      "values": [
+        "ACTIVE",
+        "INACTIVE"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-TEMP-Airspace",
+      "rule_kind": "bounded_encoding_not_complete_Digital_NOTAM",
+      "official_basis": "https://aixm.aero/page/aixm-52",
+      "required_context": [
+        "confirmed_feature_reference",
+        "explicit_interval"
+      ],
+      "temporal_kinds": [
+        "temporary",
+        "withdrawal"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "outside A2; see case or software checks",
+      "tested_reference_instances": 0,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "RunwayDirection.temporary_status",
+      "aliases": [
+        "RunwayDirection temporary status"
+      ],
+      "target_type": "RunwayDirection",
+      "path": "availability/ManoeuvringAreaAvailability/operationalStatus",
+      "kind": "enum",
+      "data_type": "CodeStatusAirportType",
+      "values": [
+        "CLOSED"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-TEMP-RunwayDirection",
+      "rule_kind": "bounded_encoding_not_complete_Digital_NOTAM",
+      "official_basis": "https://aixm.aero/page/aixm-52",
+      "required_context": [
+        "confirmed_feature_reference",
+        "explicit_interval"
+      ],
+      "temporal_kinds": [
+        "temporary",
+        "withdrawal"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "outside A2; see case or software checks",
+      "tested_reference_instances": 0,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "VOR.temporary_status",
+      "aliases": [
+        "VOR temporary status"
+      ],
+      "target_type": "VOR",
+      "path": "availability/NavaidOperationalStatus/operationalStatus",
+      "kind": "enum",
+      "data_type": "CodeStatusNavaidType",
+      "values": [
+        "UNSERVICEABLE"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-TEMP-VOR",
+      "rule_kind": "bounded_encoding_not_complete_Digital_NOTAM",
+      "official_basis": "https://aixm.aero/page/aixm-52",
+      "required_context": [
+        "confirmed_feature_reference",
+        "explicit_interval"
+      ],
+      "temporal_kinds": [
+        "temporary",
+        "withdrawal"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "outside A2; see case or software checks",
+      "tested_reference_instances": 0,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "DME.temporary_status",
+      "aliases": [
+        "DME temporary status"
+      ],
+      "target_type": "DME",
+      "path": "availability/NavaidOperationalStatus/operationalStatus",
+      "kind": "enum",
+      "data_type": "CodeStatusNavaidType",
+      "values": [
+        "UNSERVICEABLE"
+      ],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-TEMP-DME",
+      "rule_kind": "bounded_encoding_not_complete_Digital_NOTAM",
+      "official_basis": "https://aixm.aero/page/aixm-52",
+      "required_context": [
+        "confirmed_feature_reference",
+        "explicit_interval"
+      ],
+      "temporal_kinds": [
+        "temporary",
+        "withdrawal"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "outside A2; see case or software checks",
+      "tested_reference_instances": 0,
+      "pending_reference_instances": 0,
+      "unit_conversion": "No numeric conversion"
+    },
+    {
+      "concept": "Airspace.horizontal_projection",
+      "aliases": [
+        "Published area boundary"
+      ],
+      "target_type": "Airspace",
+      "path": "geometryComponent/AirspaceGeometryComponent/theAirspaceVolume/AirspaceVolume/horizontalProjection",
+      "kind": "nad83_ring",
+      "data_type": "SurfacePropertyType",
+      "values": [],
+      "units": [],
+      "target_types": [],
+      "version": "5.2",
+      "rule": "PROFILE-NAD83-SURFACE",
+      "rule_kind": "implementation_profile_not_official_rule_number",
+      "official_basis": "https://aixm.aero/sites/default/files/imce/library/aixm_5_2_0_xsd.zip",
+      "source_schema_component": "AirspaceTimeSliceType / ValDistanceVerticalType",
+      "required_context": [
+        "closed ring",
+        "EPSG:4269"
+      ],
+      "temporal_kinds": [
+        "baseline"
+      ],
+      "implementation": "implemented_bounded",
+      "test_status": "outside A2; see case or software checks",
+      "tested_reference_instances": 0,
+      "pending_reference_instances": 0,
+      "unit_conversion": "NAD83 latitude longitude"
+    }
+  ],
+  "limits": [
+    "Single baseline edition per feature",
+    "At most one instance per nested property path",
+    "No geometry conversion",
+    "No full Digital NOTAM Event extension",
+    "No complete procedure encoding"
+  ],
+  "nil_profile": [
+    "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.upperLimitReference",
+    "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.lowerLimitReference",
+    "DesignatedPoint.name",
+    "Route.designatorPrefix",
+    "Route.name",
+    "RouteSegment.trueTrack",
+    "Taxiway.length",
+    "VerticalStructure.part.VerticalStructurePart.verticalExtent",
+    "AirportHeliport.locationIndicatorICAO",
+    "DME.name",
+    "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.upperLimit",
+    "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.lowerLimit",
+    "VerticalStructure.lighted",
+    "VerticalStructure.part.VerticalStructurePart.mobile"
+  ]
+}

@@ -1,0 +1,137 @@
+id,source_id,use,family,evaluation,locator
+U001,S005,Compare responsibilities for checking input data and reviewing the finished publication,Exchange and verification,Quantitative evaluation,"1, 3–5"
+U002,S006,Estimate staffing workload per update cycle,Application and display,Quantitative evaluation,"1, 3–4"
+U003,S012,Flatten hierarchical records into tables for analysis,Fields and structure,Quantitative evaluation,"1, 9–11"
+U004,S013,Combine spatial and temporal filters and control distribution costs,Application and display,Quantitative evaluation,"5–7, 247–248, 252–256"
+U005,S014,"Identify spatial and temporal interactions among flights, controlled airspace and weather messages",Features and relationships,Worked example,"4, 7–10"
+U006,S017,Convert schemas and instances into Semantic Web data,Exchange and verification,Worked example,"29–31, 45–47, 64"
+U007,S018,Review uses of aviation ontologies in data governance,Features and relationships,Conceptual discussion,"1, 4–7"
+U008,S019,"Assemble briefing information by task, location and time",Application and display,Worked example,4–9
+U009,S020,Convert business constraints written in natural language into executable checks,Exchange and verification,Worked example,7–11
+U010,S021,Survey airborne chart and display requirements,Application and display,Quantitative evaluation,12–14
+U011,S021,Develop a service for publishing geographical data across platforms,Application and display,Worked example,"20–22, 29–31"
+U012,S024,Distribute aeronautical data updates to matching subscribers,Application and display,Worked example,6–9
+U013,S025,Store aeronautical geometries and relationships in a spatial database,Exchange and verification,Worked example,2–3
+U014,S027,"Review exchange model development, versions and applications",Exchange and verification,Conceptual discussion,1–5
+U015,S033,"Filter and organise briefings by time, location, aircraft type and user rules",Application and display,Worked example,"1–3, 9–11"
+U016,S045,"Organise briefings by event, flight segment and importance",Application and display,Worked example,6–11
+U017,S046,"Group, summarise and inspect information at successive levels of detail",Application and display,Worked example,"4–8, 16–19, 22–24"
+U018,S048,Organise rules into a reusable workflow for filtering notices,Application and display,Worked example,5–9
+U019,S049,Identify user needs and conditions for accepting cockpit support tools,Application and display,Qualitative evaluation,"1, 3–7"
+U020,S053,Compute obstacle avoidance routes from existing features,Application and display,Quantitative evaluation,12–14
+U021,S062,Separate ground points from non-ground points,Recognition and classification,Quantitative evaluation,"1, 8–10"
+U022,S063,Identify routes and flights affected by volcanic ash,Application and display,Worked example,"5, 7–9"
+U023,S065,Estimate the heights of ground features,Fields and structure,Quantitative evaluation,"1, 15–18"
+U024,S066,Select obstacles and plan helicopter routes,Application and display,Quantitative evaluation,"3–4, 6–8"
+U025,S067,"Query obstacles by time, location and protected area",Application and display,Quantitative evaluation,6–8
+U026,S068,Identify three types of arrival manoeuvre in observed flights,Recognition and classification,Quantitative evaluation,11–15
+U027,S069,"Assess the legibility of airspace boundaries, altitude information and base maps",Application and display,Quantitative evaluation,"1, 4–9"
+U028,S074,Examine timing errors at different update intervals in a prototype for measuring dynamic traffic complexity,Exchange and verification,Quantitative evaluation,4–7
+U029,S075,Review named entity recognition in aviation,Recognition and classification,Conceptual discussion,"1, 7–9, 19–22"
+U030,S076,Accelerate spatial and temporal queries in ATMGRAPH,Application and display,Quantitative evaluation,"1, 5–6"
+U031,S077,Construct an air traffic control knowledge graph to support human situational awareness,Features and relationships,Quantitative evaluation,"1, 4–8"
+U032,S078,Determine whether an agreement belongs to a civil category,Recognition and classification,Quantitative evaluation,"2–4, 9–10"
+U033,S079,Discuss applications of large models in aeronautical information services,Application and display,Conceptual discussion,1–5
+U034,S080,Identify aeronautical entities in procedural text,Recognition and classification,Quantitative evaluation,"1, 7–12"
+U035,S080,Combine entity parameters into flight constraints,Features and relationships,Worked example,12–15
+U036,S081,Integrate operational records and assess query scalability,Application and display,Quantitative evaluation,"1, 3–4"
+U037,S082,Review display design in relation to pilot task performance,Application and display,Conceptual discussion,"2, 7–10"
+U038,S084,Detect and classify symbols,,Quantitative evaluation,"1, 4–7"
+U039,S085,Detect map text,,Quantitative evaluation,"1, 3, 6–7"
+U040,S085,Transcribe map text,,Quantitative evaluation,"1, 4, 7"
+U041,S086,Evaluate spatial question answering across maps,,Quantitative evaluation,"5, 7–9"
+U042,S087,Localise objects using an open vocabulary,,Quantitative evaluation,"5, 8–12"
+U043,S088,Correct map text,,Quantitative evaluation,2–4
+U044,S089,Link fragments of multiword place names,,Quantitative evaluation,9–12
+U045,S090,Segment point clouds into semantic classes,,Quantitative evaluation,"1, 3, 6–8"
+U046,S091,Segment pixels using prompts,,Quantitative evaluation,"1, 9–10"
+U047,S092,Detect and transcribe text and produce digital map fragments,,Worked example,1–3
+U048,S092,Link map labels to external geographic features,,Worked example,2–3
+U049,S093,Recognise entities from a few examples,,Quantitative evaluation,"1, 3–5"
+U050,S093,Extract relationships from a few examples,,Quantitative evaluation,3–5
+U051,S094,Annotate entity relations at document level and construct a benchmark,,Quantitative evaluation,"3–5, 7"
+U052,S095,Extract multiple relation labels at document level,,Quantitative evaluation,3–5
+U053,S096,Perform zero-shot entity recognition across domains,,Quantitative evaluation,2–4
+U054,S097,Perform zero-shot entity recognition,,Quantitative evaluation,2–4
+U055,S097,Perform zero-shot text classification,,Quantitative evaluation,3–4
+U056,S097,Extract hierarchical fields,,Worked example,5–6
+U057,S098,Recognise entities with an open set of types,,Quantitative evaluation,"2, 4–6"
+U058,S099,Apply annotation guidelines to zero-shot information extraction,,Quantitative evaluation,"3–5, 7–8"
+U059,S100,Extract entities using a common instruction format,,Quantitative evaluation,2–5
+U060,S100,Extract relationships and event arguments,,Quantitative evaluation,4–5
+U061,S101,Unify information extraction through schemas,,Quantitative evaluation,"3–4, 6–7"
+U062,S102,Adapt entity recognition from news to social media,,Quantitative evaluation,"2, 5–7"
+U063,S103,Check the structural consistency of relation triples,,Quantitative evaluation,"5, 7–8"
+U064,S104,Identify entity spans with gazetteer support,,Quantitative evaluation,3–5
+U065,S105,Generate multiple forms of structured information in a common extraction model,,Quantitative evaluation,"1, 3–4, 7"
+U066,S106,Recover text after visual compression,,Quantitative evaluation,"1, 10–12"
+U067,S107,Classify document layout at word level,,Quantitative evaluation,"1, 4–7"
+U068,S108,Detect layout regions and evaluate performance across sources,,Quantitative evaluation,"1, 4, 6–8"
+U069,S109,Detect layout regions,,Quantitative evaluation,"1, 6–9"
+U070,S110,Detect layout and classify regions at multiple scales,,Quantitative evaluation,"1, 7–9"
+U071,S111,Convert the structure of an entire PDF,,Quantitative evaluation,2–5
+U072,S112,Use two-dimensional layout for field extraction and document question answering,,Quantitative evaluation,"5–8, 16"
+U073,S113,Recognise diverse types of content optically,,Quantitative evaluation,"1, 9–10"
+U074,S114,Evaluate table structure,,Quantitative evaluation,"1, 3, 9–10"
+U075,S115,Use paired comparisons to assess document parsing with degraded inputs,,Quantitative evaluation,"1, 4–7"
+U076,S116,Generate HTML tables and cell contents from table images,,Quantitative evaluation,"1–2, 5–6"
+U077,S117,Label document fields and answer questions,,Quantitative evaluation,"1, 4–5"
+U078,S117,Detect page components,,Quantitative evaluation,5–7
+U079,S118,Locate layout regions before recognising their contents,,Quantitative evaluation,"1, 5–7"
+U080,S119,Extract document fields without external optical character recognition,,Quantitative evaluation,"1, 3–4, 9–10"
+U081,S120,Parse documents end to end and assess individual components,,Quantitative evaluation,"1, 3–8"
+U082,S121,Parse full pages across image acquisition conditions,,Quantitative evaluation,"1, 11–14"
+U083,S122,Parse multilingual page layouts and recognise their elements,,Quantitative evaluation,"1, 11–16"
+U084,S123,Detect tables,,Quantitative evaluation,"1, 4, 7"
+U085,S123,Recover table structure and the functions of headers,,Quantitative evaluation,6–8
+U086,S124,Locate and transcribe text jointly,,Quantitative evaluation,"1, 6–8"
+U087,S125,Detect cell locations,,Quantitative evaluation,"1, 3–4, 7"
+U088,S125,Match PDF characters to cells,,Quantitative evaluation,"1, 6–7"
+U089,S126,Locate text boundaries and recognise characters,,Quantitative evaluation,"1, 6–8"
+U090,S127,Evaluate full-page optical character recognition and individual visual elements,,Quantitative evaluation,"1, 4–5, 9–10"
+U091,S128,Transcribe line images,,Quantitative evaluation,"1, 4–7"
+U092,S129,Review schema matching methods,,Conceptual discussion,"3–6, 11–12"
+U093,S130,Align classes across ontologies,,Quantitative evaluation,3–6
+U094,S131,Perform zero-shot schema matching,,Quantitative evaluation,"2–5, 8"
+U095,S132,Determine whether two records refer to the same entity,,Quantitative evaluation,"3–4, 6–7"
+U096,S133,Match elements and attributes using names and context,,Quantitative evaluation,"3–4, 8–10"
+U097,S134,Match fields interactively,,Worked example,2–4
+U098,S135,Match ontology concepts in a zero-shot setting,,Quantitative evaluation,4–7
+U099,S136,Match fields across tables and rank candidates,,Quantitative evaluation,"3–5, 8–9"
+U100,S137,Map fields using retrieval,,Quantitative evaluation,2–4
+U101,S138,Combine multiple strategies for interactive schema and ontology matching,,Worked example,1–3
+U102,S139,Compare the effects of prompt context on semantic matching,,Quantitative evaluation,3–7
+U103,S140,Generate and revise formal models from natural language requirements,,Quantitative evaluation,"5, 8–10"
+U104,S141,Retrieve knowledge of associations and sequences,,Quantitative evaluation,"4–5, 10–12"
+U105,S142,Preserve the conditional distribution of a model under grammar constraints,,Quantitative evaluation,"1, 7–9"
+U106,S143,Extract triples using a closed vocabulary,,Quantitative evaluation,"3–4, 6"
+U107,S143,Disambiguate entities from a given set of candidates,,Quantitative evaluation,"5, 7"
+U108,S143,Generate parse trees under grammar constraints,,Quantitative evaluation,"5, 7–8"
+U109,S144,Benchmark constrained generation systems,,Quantitative evaluation,"1, 5–8"
+U110,S145,Generate SQL from text with incremental syntax checks,,Quantitative evaluation,2–5
+U111,S146,Compile prompt programs with constraints,,Quantitative evaluation,"1–3, 16–20"
+U112,S147,Separate the structural and semantic effects of output format constraints,,Quantitative evaluation,3–6
+U113,S148,Generate importable multi-view SysML 1.6 models,,Quantitative evaluation,"8–10, 13–14"
+U114,S149,Improve the efficiency of constrained decoding,,Quantitative evaluation,"4–5, 8–10"
+U115,S150,Distinguish review types and their methodological characteristics,,Conceptual discussion,"1, 3–6"
+U116,S151,Organise notes on individual publications into a comparison by concept,,Conceptual discussion,4–6
+U117,S152,"Compare definitions, applications and enabling technologies for the digital thread",,Quantitative evaluation,"3–4, 15"
+U118,S153,"Summarise application areas, techniques and implementation difficulties",,Quantitative evaluation,"1–3, 10, 14–15"
+U119,S154,Identify conceptual links between approaches to data management,,Conceptual discussion,"4–6, 14"
+U120,S155,Assess the additional literature found through backward and forward citation searches,,Quantitative evaluation,"2–4, 8–9"
+U121,S156,Review the roles and implementation of ontologies in engineering modelling,,Quantitative evaluation,"1, 4, 13"
+U122,S157,Compare the use of large language models in design activities and the evaluation of their outputs,,Quantitative evaluation,"4–6, 20"
+U123,S158,Examine the coverage of information and functional requirements in engineering research,,Quantitative evaluation,"7, 14–15"
+U124,S159,"Compare the bases for coding in conventional, directed and summative content analysis",,Conceptual discussion,"2–3, 6–7, 11"
+U125,S160,Interpret the state of an aeronautical feature over time,,Specification,8–11
+U126,S161,Convert free-text time conditions and remarks into structured records,,Worked example,4–8
+U127,S161,Test the throughput of a time extraction service under concurrent requests,,Quantitative evaluation,9
+U128,S162,"Specify procedures for producing, processing and publishing dynamic aeronautical information",,Specification,"12, 50, 83"
+U129,S163,"Standardise navigation, presentation and change tracking in electronic AIPs",,Specification,"3, 16, 65"
+U130,S164,"Specify technical procedures for data collection, quality descriptions and data services",,Specification,"48–51, 90, 136"
+U131,S165,Identify minimum information requirements for configurable charts,,Quantitative evaluation,"8, 21, 24"
+U132,S166,"Convert model classes, attributes and associations into a shared ontology vocabulary",,Worked example,"4, 20, 35–36, 43"
+U133,S167,Define exchangeable quality descriptions for aeronautical data,,Conceptual discussion,"8, 46–49, 54"
+U134,S168,Compare ways of representing the semantics of existing aviation data and service models,,Worked example,"7, 55–59, 74"
+U135,S169,Explain semantic filtering and briefing queries for Digital NOTAMs,,Worked example,"9–14, 16, 20–22"
+U136,S170,Identify aeronautical features in notices and generate Digital NOTAMs,,Worked example,4–10

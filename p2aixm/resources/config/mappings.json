@@ -1,0 +1,24 @@
+{
+  "version": "5.2",
+  "profile": "P2AIXM-RWY-5.2-v0.1",
+  "entries": [
+    {"concept":"runway.identity","aliases":["runway designator","runway pair"],"target_type":"Runway","path":"designator","kind":"identity","rule":"AIP-RWY","description":"Physical runway identified by paired directions"},
+    {"concept":"runway.length","aliases":["length","true length","nominal length","runway length"],"target_type":"Runway","path":"nominalLength","kind":"number","units":["FT","M"],"rule":"AIP-RWY","description":"Physical length of a runway, not a declared distance"},
+    {"concept":"runway.width","aliases":["width","nominal width","runway width"],"target_type":"Runway","path":"nominalWidth","kind":"number","units":["FT","M"],"rule":"AIP-RWY","description":"Physical width of a runway"},
+    {"concept":"direction.true_bearing","aliases":["true bearing","true direction"],"target_type":"RunwayDirection","path":"trueBearing","kind":"number","min":0,"max":360,"rule":"AIP-RWY-DIR","description":"True bearing for one runway direction, distinct from magnetic bearing"},
+    {"concept":"distance.lda","aliases":["lda","landing distance available"],"target_type":"RunwayCentrelinePoint","path":"associatedDeclaredDistance/RunwayDeclaredDistance/declaredValue/RunwayDeclaredDistanceValue/distance","kind":"number","units":["FT","M"],"required_context":["reference_point_key"],"rule":"AIP-DD","description":"Landing distance available from a confirmed runway centreline point"},
+    {"concept":"runway.status","aliases":["runway status","runway closed"],"source_owner_type":"Runway","target_type":"RunwayDirection","expand_relation":"usedRunway","path":"availability/ManoeuvringAreaAvailability/operationalStatus","kind":"enum","values":{"CLSD":"CLOSED","CLOSED":"CLOSED"},"temporal":"TEMPDELTA","rule":"RWY-CLS-BOUNDED","description":"Unconditional closure of a whole named runway expands to both associated RunwayDirection features"},
+    {"concept":"navaid.identity","aliases":["ILS identification"],"target_type":"Navaid","path":"designator","kind":"identifier","rule":"AIP-NAV","description":"ILS service identity with evidence for components and served runway direction"},
+    {"concept":"navaid.status","aliases":["ILS service status"],"target_type":"Navaid","path":"availability/NavaidOperationalStatus/operationalStatus","kind":"enum","values":{"U/S":"UNSERVICEABLE"},"rule":"NAV-UNS-BOUNDED","description":"Explicit unavailability of an identified ILS service; component propagation is outside this bounded encoder"},
+    {"concept":"airspace.activation","aliases":["airspace activation"],"target_type":"Airspace","path":"activation/AirspaceActivation/status","kind":"enum","values":{"ACT":"ACTIVE"},"rule":"SAA-ACT","description":"Activation of a published airspace requiring a confirmed baseline identity and vertical limits"}
+  ],
+  "rules": {
+    "AIP-RWY":"https://swim-eurocontrol.atlassian.net/wiki/spaces/ACGAIP/pages/212014759",
+    "AIP-RWY-DIR":"https://swim-eurocontrol.atlassian.net/wiki/spaces/ACGAIP/pages/212014580",
+    "AIP-DD":"https://swim-eurocontrol.atlassian.net/wiki/spaces/ACGAIP/pages/212014597",
+    "RWY-CLS-BOUNDED":"https://swim-eurocontrol.atlassian.net/wiki/spaces/DNOTAM/pages/220791360",
+    "AIP-NAV":"https://swim-eurocontrol.atlassian.net/wiki/spaces/ACGAIP/pages/212014350",
+    "NAV-UNS-BOUNDED":"https://swim-eurocontrol.atlassian.net/wiki/spaces/DNOTAM/pages/220791463",
+    "SAA-ACT":"https://swim-eurocontrol.atlassian.net/wiki/spaces/DNOTAM/pages/220791204/Coding+scenarios"
+  }
+}

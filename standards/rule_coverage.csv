@@ -1,0 +1,53 @@
+dataset,check,status,scope
+v03/reference,XSD-5.2,pass,5.2 bounded check
+v03/reference,unique_xml_ids,pass,5.2 bounded check
+v03/reference,local_references,pass,5.2 bounded check
+v03/reference,no_unprovided_lifetime,pass,5.2 bounded check
+v03/reference,persistent_feature_identifiers,pass,5.2 bounded check
+v03/reference,Complete business and national rules,not checked,outside scope
+v03/reference,Full Digital NOTAM scenario conformance,not checked,outside scope
+v03/reference,Geometry/topology correctness,not checked,outside scope
+v03/reference,Operational truth,not checked,outside scope
+v03/reference,Complete BASELINE/PERMDELTA/correction lifecycle,not checked,outside scope
+extended,XSD-5.2,pass,5.2 bounded check
+extended,unique_xml_ids,pass,5.2 bounded check
+extended,local_references,pass,5.2 bounded check
+extended,no_unprovided_lifetime,pass,5.2 bounded check
+extended,persistent_feature_identifiers,pass,5.2 bounded check
+extended,Complete business and national rules,not checked,outside scope
+extended,Full Digital NOTAM scenario conformance,not checked,outside scope
+extended,Geometry/topology correctness,not checked,outside scope
+extended,Operational truth,not checked,outside scope
+extended,Complete BASELINE/PERMDELTA/correction lifecycle,not checked,outside scope
+airspace,XSD-5.2,pass,5.2 bounded check
+airspace,unique_xml_ids,pass,5.2 bounded check
+airspace,local_references,pass,5.2 bounded check
+airspace,no_unprovided_lifetime,pass,5.2 bounded check
+airspace,persistent_feature_identifiers,pass,5.2 bounded check
+airspace,Complete business and national rules,not checked,outside scope
+airspace,Full Digital NOTAM scenario conformance,not checked,outside scope
+airspace,Geometry/topology correctness,not checked,outside scope
+airspace,Operational truth,not checked,outside scope
+airspace,Complete BASELINE/PERMDELTA/correction lifecycle,not checked,outside scope
+extensions,official_5.2_XSD,pass,5.2 bounded check
+extensions,unique_gml_ids,pass,5.2 bounded check
+extensions,local_reference_resolution_and_types,pass,5.2 bounded check
+extensions,persistent_UUID4_identifiers,pass,5.2 bounded check
+extensions,positive_explicit_intervals,pass,5.2 bounded check
+extensions,no_invented_lifetime_or_normal_status,pass,5.2 bounded check
+extensions,Complete Digital NOTAM Event extension/scenario compliance,not checked,outside scope
+extensions,Full AIP dataset completeness,not checked,outside scope
+extensions,All international/national business rules,not checked,outside scope
+extensions,Independent operational accuracy,not checked,outside scope
+extensions,All overlapping-event and correction semantics,not checked,outside scope
+runway,official_5.2_XSD,pass,5.2 bounded check
+runway,unique_gml_ids,pass,5.2 bounded check
+runway,local_reference_resolution_and_types,pass,5.2 bounded check
+runway,persistent_UUID4_identifiers,pass,5.2 bounded check
+runway,positive_explicit_intervals,pass,5.2 bounded check
+runway,no_invented_lifetime_or_normal_status,pass,5.2 bounded check
+runway,Complete Digital NOTAM Event extension/scenario compliance,not checked,outside scope
+runway,Full AIP dataset completeness,not checked,outside scope
+runway,All international/national business rules,not checked,outside scope
+runway,Independent operational accuracy,not checked,outside scope
+runway,All overlapping-event and correction semantics,not checked,outside scope

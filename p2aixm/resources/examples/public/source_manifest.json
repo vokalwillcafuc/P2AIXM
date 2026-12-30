@@ -1,0 +1,13 @@
+{
+  "repository": "https://github.com/aixm/Donlon_2025",
+  "commit": "cee9597ee2b4f235ad9068d2a9599e3aca9e9f10",
+  "url": "https://raw.githubusercontent.com/aixm/Donlon_2025/cee9597ee2b4f235ad9068d2a9599e3aca9e9f10/Donlon/DONLON%20original%20files/Donlon_ALL_Baseline.xml",
+  "git_blob": "a6309416cb6a66dea2ce4e5e5eb602801cf1e868",
+  "sha256": "dc6430e936c3d1a721592eb9705bb5126323dbc1c6615437a284f966fd22a490",
+  "retrieved_at": "2026-12-11T15:36:10.929368+00:00",
+  "source_version": "5.1.1",
+  "fictitious": true,
+  "license_url": "https://raw.githubusercontent.com/aixm/Donlon_2025/cee9597ee2b4f235ad9068d2a9599e3aca9e9f10/LICENSE",
+  "license_sha256": "bf3831a8ee51a488f9010ab42c8b7ede8ec193f2904877e43ff4c5d81bb005f8",
+  "use": "Scoped, explicit 5.1.1-to-5.2 fact projection, not full dataset conversion"
+}

@@ -1,0 +1,918 @@
+{
+  "observations": [
+    {
+      "label": "AirportHeliport name",
+      "value": "DONLON/INTL.",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+        "type": "AirportHeliport"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+        "locator": "//a:AirportHeliport[g:identifier=\"1b54b2d6-a5ff-4e57-94c2-f4047a381c64\"]/a:timeSlice/a:AirportHeliportTimeSlice/a:name",
+        "quote": "DONLON/INTL.",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "AirportHeliport name",
+      "value": "DONLON/DOWNTOWN HELIPORT",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:dd062d88-3e64-4a5d-bebd-89476db9ebea",
+        "type": "AirportHeliport"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "dd062d88-3e64-4a5d-bebd-89476db9ebea",
+        "locator": "//a:AirportHeliport[g:identifier=\"dd062d88-3e64-4a5d-bebd-89476db9ebea\"]/a:timeSlice/a:AirportHeliportTimeSlice/a:name",
+        "quote": "DONLON/DOWNTOWN HELIPORT",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Runway type",
+      "value": "RWY",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:9e51668f-bf8a-4f5b-ba6e-27087972b9b8",
+        "type": "Runway"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "9e51668f-bf8a-4f5b-ba6e-27087972b9b8",
+        "locator": "//a:Runway[g:identifier=\"9e51668f-bf8a-4f5b-ba6e-27087972b9b8\"]/a:timeSlice/a:RunwayTimeSlice/a:type",
+        "quote": "RWY",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Runway associatedAirportHeliport",
+      "value": "urn:uuid:1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:9e51668f-bf8a-4f5b-ba6e-27087972b9b8",
+        "type": "Runway"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "9e51668f-bf8a-4f5b-ba6e-27087972b9b8",
+        "locator": "//a:Runway[g:identifier=\"9e51668f-bf8a-4f5b-ba6e-27087972b9b8\"]/a:timeSlice/a:RunwayTimeSlice/a:associatedAirportHeliport",
+        "quote": "urn:uuid:1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+        "source_version": "5.1.1",
+        "quote_attribute": "href"
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Runway nominalLength",
+      "value": "2700",
+      "unit": "M",
+      "object_hints": {
+        "reference_key": "urn:uuid:4428d037-1cdf-433a-9bfa-d0857aaf448a",
+        "type": "Runway"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "4428d037-1cdf-433a-9bfa-d0857aaf448a",
+        "locator": "//a:Runway[g:identifier=\"4428d037-1cdf-433a-9bfa-d0857aaf448a\"]/a:timeSlice/a:RunwayTimeSlice/a:nominalLength",
+        "quote": "2700",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "RunwayDirection designator",
+      "value": "09L",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:c8455a6b-9319-4bb7-b797-08e644342d64",
+        "type": "RunwayDirection"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "c8455a6b-9319-4bb7-b797-08e644342d64",
+        "locator": "//a:RunwayDirection[g:identifier=\"c8455a6b-9319-4bb7-b797-08e644342d64\"]/a:timeSlice/a:RunwayDirectionTimeSlice/a:designator",
+        "quote": "09L",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "RunwayDirection designator",
+      "value": "27R",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:b802d439-e9f3-49f9-96e1-0153b837e113",
+        "type": "RunwayDirection"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "b802d439-e9f3-49f9-96e1-0153b837e113",
+        "locator": "//a:RunwayDirection[g:identifier=\"b802d439-e9f3-49f9-96e1-0153b837e113\"]/a:timeSlice/a:RunwayDirectionTimeSlice/a:designator",
+        "quote": "27R",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "VOR designator",
+      "value": "DNS",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:8b9fa444-7c3d-47ea-9abc-c29f457936a5",
+        "type": "VOR"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "8b9fa444-7c3d-47ea-9abc-c29f457936a5",
+        "locator": "//a:VOR[g:identifier=\"8b9fa444-7c3d-47ea-9abc-c29f457936a5\"]/a:timeSlice/a:VORTimeSlice/a:designator",
+        "quote": "DNS",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "VOR frequency",
+      "value": "115.300",
+      "unit": "MHZ",
+      "object_hints": {
+        "reference_key": "urn:uuid:8b9fa444-7c3d-47ea-9abc-c29f457936a5",
+        "type": "VOR"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "8b9fa444-7c3d-47ea-9abc-c29f457936a5",
+        "locator": "//a:VOR[g:identifier=\"8b9fa444-7c3d-47ea-9abc-c29f457936a5\"]/a:timeSlice/a:VORTimeSlice/a:frequency",
+        "quote": "115.300",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "VOR type",
+      "value": "VOR",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:0a45a38f-0f96-4ace-b09e-310ac0415693",
+        "type": "VOR"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "0a45a38f-0f96-4ace-b09e-310ac0415693",
+        "locator": "//a:VOR[g:identifier=\"0a45a38f-0f96-4ace-b09e-310ac0415693\"]/a:timeSlice/a:VORTimeSlice/a:type",
+        "quote": "VOR",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "DME name",
+      "value": "BOORSPIJK",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:7692166e-60e6-467d-b5f0-c728aeae85d6",
+        "type": "DME"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "7692166e-60e6-467d-b5f0-c728aeae85d6",
+        "locator": "//a:DME[g:identifier=\"7692166e-60e6-467d-b5f0-c728aeae85d6\"]/a:timeSlice/a:DMETimeSlice/a:name",
+        "quote": "BOORSPIJK",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "DME designator",
+      "value": "DON",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:8979e959-492b-4b30-83d2-060f362cf5c4",
+        "type": "DME"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "8979e959-492b-4b30-83d2-060f362cf5c4",
+        "locator": "//a:DME[g:identifier=\"8979e959-492b-4b30-83d2-060f362cf5c4\"]/a:timeSlice/a:DMETimeSlice/a:designator",
+        "quote": "DON",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "DME channel",
+      "value": "111X",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:8979e959-492b-4b30-83d2-060f362cf5c4",
+        "type": "DME"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "8979e959-492b-4b30-83d2-060f362cf5c4",
+        "locator": "//a:DME[g:identifier=\"8979e959-492b-4b30-83d2-060f362cf5c4\"]/a:timeSlice/a:DMETimeSlice/a:channel",
+        "quote": "111X",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Airspace name",
+      "value": "AMSWELL FIR",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:f4d5e4d4-d84a-481f-b9e3-b359e42c0dff",
+        "type": "Airspace"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "f4d5e4d4-d84a-481f-b9e3-b359e42c0dff",
+        "locator": "//a:Airspace[g:identifier=\"f4d5e4d4-d84a-481f-b9e3-b359e42c0dff\"]/a:timeSlice/a:AirspaceTimeSlice/a:name",
+        "quote": "AMSWELL FIR",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.lowerLimit",
+      "value": "GND",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:f4d5e4d4-d84a-481f-b9e3-b359e42c0dff",
+        "type": "Airspace"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "f4d5e4d4-d84a-481f-b9e3-b359e42c0dff",
+        "locator": "//a:Airspace[g:identifier=\"f4d5e4d4-d84a-481f-b9e3-b359e42c0dff\"]/a:timeSlice/a:AirspaceTimeSlice/a:geometryComponent/a:AirspaceGeometryComponent/a:theAirspaceVolume/a:AirspaceVolume/a:lowerLimit",
+        "quote": "GND",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Airspace designator",
+      "value": "KAAD",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:b75a32cf-65da-4028-81f2-70ad30072736",
+        "type": "Airspace"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "b75a32cf-65da-4028-81f2-70ad30072736",
+        "locator": "//a:Airspace[g:identifier=\"b75a32cf-65da-4028-81f2-70ad30072736\"]/a:timeSlice/a:AirspaceTimeSlice/a:designator",
+        "quote": "KAAD",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.upperLimitReference",
+      "value": "STD",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:b75a32cf-65da-4028-81f2-70ad30072736",
+        "type": "Airspace"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "b75a32cf-65da-4028-81f2-70ad30072736",
+        "locator": "//a:Airspace[g:identifier=\"b75a32cf-65da-4028-81f2-70ad30072736\"]/a:timeSlice/a:AirspaceTimeSlice/a:geometryComponent/a:AirspaceGeometryComponent/a:theAirspaceVolume/a:AirspaceVolume/a:upperLimitReference",
+        "quote": "STD",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "DesignatedPoint designator",
+      "value": "TEMPO",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:81e47548-9f00-4970-b641-8ff8f99098a5",
+        "type": "DesignatedPoint"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "81e47548-9f00-4970-b641-8ff8f99098a5",
+        "locator": "//a:DesignatedPoint[g:identifier=\"81e47548-9f00-4970-b641-8ff8f99098a5\"]/a:timeSlice/a:DesignatedPointTimeSlice/a:designator",
+        "quote": "TEMPO",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "DesignatedPoint designator",
+      "value": "ABOLA",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:9fcb360c-6933-46d6-9c85-a337202efe70",
+        "type": "DesignatedPoint"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "9fcb360c-6933-46d6-9c85-a337202efe70",
+        "locator": "//a:DesignatedPoint[g:identifier=\"9fcb360c-6933-46d6-9c85-a337202efe70\"]/a:timeSlice/a:DesignatedPointTimeSlice/a:designator",
+        "quote": "ABOLA",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Route designatorPrefix",
+      "value": null,
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:80548a75-4d82-4a85-b779-40df99359a6b",
+        "type": "Route"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {
+        "nil_reason": "inapplicable"
+      },
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "80548a75-4d82-4a85-b779-40df99359a6b",
+        "locator": "//a:Route[g:identifier=\"80548a75-4d82-4a85-b779-40df99359a6b\"]/a:timeSlice/a:RouteTimeSlice/a:designatorPrefix",
+        "quote": null,
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Route name",
+      "value": null,
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:80548a75-4d82-4a85-b779-40df99359a6b",
+        "type": "Route"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {
+        "nil_reason": "inapplicable"
+      },
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "80548a75-4d82-4a85-b779-40df99359a6b",
+        "locator": "//a:Route[g:identifier=\"80548a75-4d82-4a85-b779-40df99359a6b\"]/a:timeSlice/a:RouteTimeSlice/a:name",
+        "quote": null,
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Route designatorSecondLetter",
+      "value": "A",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20",
+        "type": "Route"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "3b31528e-4c89-436f-85a5-dce41f298f20",
+        "locator": "//a:Route[g:identifier=\"3b31528e-4c89-436f-85a5-dce41f298f20\"]/a:timeSlice/a:RouteTimeSlice/a:designatorSecondLetter",
+        "quote": "A",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Route type",
+      "value": "ATS",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20",
+        "type": "Route"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "3b31528e-4c89-436f-85a5-dce41f298f20",
+        "locator": "//a:Route[g:identifier=\"3b31528e-4c89-436f-85a5-dce41f298f20\"]/a:timeSlice/a:RouteTimeSlice/a:type",
+        "quote": "ATS",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "RouteSegment.start.EnRouteSegmentPoint.pointChoice_fixDesignatedPoint",
+      "value": "urn:uuid:5b348bd1-5473-4329-877b-bc85b6e14b96",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:ebe00ddf-39fa-4c69-b3f0-5087edb96abc",
+        "type": "RouteSegment"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "ebe00ddf-39fa-4c69-b3f0-5087edb96abc",
+        "locator": "//a:RouteSegment[g:identifier=\"ebe00ddf-39fa-4c69-b3f0-5087edb96abc\"]/a:timeSlice/a:RouteSegmentTimeSlice/a:start/a:EnRouteSegmentPoint/a:pointChoice_fixDesignatedPoint",
+        "quote": "urn:uuid:5b348bd1-5473-4329-877b-bc85b6e14b96",
+        "source_version": "5.1.1",
+        "quote_attribute": "href"
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "RouteSegment length",
+      "value": "478",
+      "unit": "KM",
+      "object_hints": {
+        "reference_key": "urn:uuid:846caa7d-6af1-4c43-8e6b-0c7d01ba8515",
+        "type": "RouteSegment"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "846caa7d-6af1-4c43-8e6b-0c7d01ba8515",
+        "locator": "//a:RouteSegment[g:identifier=\"846caa7d-6af1-4c43-8e6b-0c7d01ba8515\"]/a:timeSlice/a:RouteSegmentTimeSlice/a:length",
+        "quote": "478",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "RouteSegment routeFormed",
+      "value": "urn:uuid:80548a75-4d82-4a85-b779-40df99359a6b",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:846caa7d-6af1-4c43-8e6b-0c7d01ba8515",
+        "type": "RouteSegment"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "846caa7d-6af1-4c43-8e6b-0c7d01ba8515",
+        "locator": "//a:RouteSegment[g:identifier=\"846caa7d-6af1-4c43-8e6b-0c7d01ba8515\"]/a:timeSlice/a:RouteSegmentTimeSlice/a:routeFormed",
+        "quote": "urn:uuid:80548a75-4d82-4a85-b779-40df99359a6b",
+        "source_version": "5.1.1",
+        "quote_attribute": "href"
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Taxiway width",
+      "value": "23",
+      "unit": "M",
+      "object_hints": {
+        "reference_key": "urn:uuid:25cdac1e-175a-42d8-b1b7-3aee50a86ab1",
+        "type": "Taxiway"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "25cdac1e-175a-42d8-b1b7-3aee50a86ab1",
+        "locator": "//a:Taxiway[g:identifier=\"25cdac1e-175a-42d8-b1b7-3aee50a86ab1\"]/a:timeSlice/a:TaxiwayTimeSlice/a:width",
+        "quote": "23",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Taxiway designator",
+      "value": "B",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:78396f68-9c03-438a-a6b4-331157b1a79c",
+        "type": "Taxiway"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "78396f68-9c03-438a-a6b4-331157b1a79c",
+        "locator": "//a:Taxiway[g:identifier=\"78396f68-9c03-438a-a6b4-331157b1a79c\"]/a:timeSlice/a:TaxiwayTimeSlice/a:designator",
+        "quote": "B",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Taxiway length",
+      "value": "174",
+      "unit": "M",
+      "object_hints": {
+        "reference_key": "urn:uuid:78396f68-9c03-438a-a6b4-331157b1a79c",
+        "type": "Taxiway"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "78396f68-9c03-438a-a6b4-331157b1a79c",
+        "locator": "//a:Taxiway[g:identifier=\"78396f68-9c03-438a-a6b4-331157b1a79c\"]/a:timeSlice/a:TaxiwayTimeSlice/a:length",
+        "quote": "174",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "Apron associatedAirportHeliport",
+      "value": "urn:uuid:1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:0dac7a5f-4cb6-41a2-b0eb-dac1c555351c",
+        "type": "Apron"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "0dac7a5f-4cb6-41a2-b0eb-dac1c555351c",
+        "locator": "//a:Apron[g:identifier=\"0dac7a5f-4cb6-41a2-b0eb-dac1c555351c\"]/a:timeSlice/a:ApronTimeSlice/a:associatedAirportHeliport",
+        "quote": "urn:uuid:1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+        "source_version": "5.1.1",
+        "quote_attribute": "href"
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "VerticalStructure name",
+      "value": "OBST-EA-0001",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:5f68d835-828c-4ccd-91b7-791058d9dd4d",
+        "type": "VerticalStructure"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "5f68d835-828c-4ccd-91b7-791058d9dd4d",
+        "locator": "//a:VerticalStructure[g:identifier=\"5f68d835-828c-4ccd-91b7-791058d9dd4d\"]/a:timeSlice/a:VerticalStructureTimeSlice/a:name",
+        "quote": "OBST-EA-0001",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "VerticalStructure.part.VerticalStructurePart.verticalExtent",
+      "value": "120",
+      "unit": "M",
+      "object_hints": {
+        "reference_key": "urn:uuid:5f68d835-828c-4ccd-91b7-791058d9dd4d",
+        "type": "VerticalStructure"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "5f68d835-828c-4ccd-91b7-791058d9dd4d",
+        "locator": "//a:VerticalStructure[g:identifier=\"5f68d835-828c-4ccd-91b7-791058d9dd4d\"]/a:timeSlice/a:VerticalStructureTimeSlice/a:part/a:VerticalStructurePart/a:verticalExtent",
+        "quote": "120",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "VerticalStructure name",
+      "value": "OBST-EA-0002",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:6c7fac45-c24f-4e36-b196-687458d99070",
+        "type": "VerticalStructure"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "6c7fac45-c24f-4e36-b196-687458d99070",
+        "locator": "//a:VerticalStructure[g:identifier=\"6c7fac45-c24f-4e36-b196-687458d99070\"]/a:timeSlice/a:VerticalStructureTimeSlice/a:name",
+        "quote": "OBST-EA-0002",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "DesignatedPoint designator",
+      "value": "OSLID",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:5b348bd1-5473-4329-877b-bc85b6e14b96",
+        "type": "DesignatedPoint"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "5b348bd1-5473-4329-877b-bc85b6e14b96",
+        "locator": "//a:DesignatedPoint[g:identifier=\"5b348bd1-5473-4329-877b-bc85b6e14b96\"]/a:timeSlice/a:DesignatedPointTimeSlice/a:designator",
+        "quote": "OSLID",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    },
+    {
+      "label": "DesignatedPoint designator",
+      "value": "ULENI",
+      "unit": null,
+      "object_hints": {
+        "reference_key": "urn:uuid:8011c02c-7136-4b3a-8bbf-919527deaa85",
+        "type": "DesignatedPoint"
+      },
+      "temporal": {
+        "kind": "baseline",
+        "start": "2025-11-01T00:00:00Z",
+        "end": null
+      },
+      "context": {},
+      "source": {
+        "path": "examples/public/donlon_subset_5_1_1.xml",
+        "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+        "kind": "official_fictitious_xml_projection",
+        "original_identifier": "8011c02c-7136-4b3a-8bbf-919527deaa85",
+        "locator": "//a:DesignatedPoint[g:identifier=\"8011c02c-7136-4b3a-8bbf-919527deaa85\"]/a:timeSlice/a:DesignatedPointTimeSlice/a:designator",
+        "quote": "ULENI",
+        "source_version": "5.1.1",
+        "quote_attribute": null
+      },
+      "method": "constructed_from_official_reference_not_product_extraction"
+    }
+  ]
+}

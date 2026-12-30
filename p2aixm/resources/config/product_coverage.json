@@ -1,0 +1,75 @@
+{
+  "assessment": "Structured intake is not full product support",
+  "products": [
+    {
+      "product": "AIP and amendments",
+      "inputs": "CSV/table rows; JSON attributes",
+      "required_context": "Edition, section, row/column, heading, units, applicability",
+      "target_objects": "Selected aerodrome, runway, navaid, route, airspace, surface and obstacle attributes",
+      "disposition": "Selected baseline fields encode; amendment comparison and permanent deltas unsupported"
+    },
+    {
+      "product": "Aeronautical and procedure charts",
+      "inputs": "Symbol/label JSON or database exports",
+      "required_context": "Chart edition, page, bounding box, identifier association, coordinate reference",
+      "target_objects": "Candidate identities for catalog types",
+      "disposition": "Evidence only unless confirmed attributes/references supplied; no pixel-to-coordinate or procedure-leg encoder"
+    },
+    {
+      "product": "Terrain and survey records",
+      "inputs": "CSV/JSON measurements",
+      "required_context": "Survey date, reference system, units, surface definition",
+      "target_objects": "Supporting spatial context",
+      "disposition": "Terrain surfaces remain evidence; no raster/point-cloud conversion"
+    },
+    {
+      "product": "Obstacle records",
+      "inputs": "Table/JSON object and part attributes",
+      "required_context": "Object/part identity, units, vertical reference and date",
+      "target_objects": "VerticalStructure selected single-part properties",
+      "disposition": "Selected name/type/vertical-extent fields; full part geometry and datum conversion unsupported"
+    },
+    {
+      "product": "Aerodrome mapping",
+      "inputs": "Geo-derived JSON/CSV attributes",
+      "required_context": "Airport identity, geometry source, class and date",
+      "target_objects": "Taxiway, Apron; selected runway fields",
+      "disposition": "Selected scalar fields and airport relations; masks/polygons remain evidence"
+    },
+    {
+      "product": "NOTAM",
+      "inputs": "Database exports or label/value records",
+      "required_context": "Notice ID, N/R/C links, object, B/C/D times, E text",
+      "target_objects": "RunwayDirection, VOR, DME, Airspace; legacy ILS",
+      "disposition": "Selected temporary changes and explicit lifecycle links; unresolved baseline remains pending"
+    },
+    {
+      "product": "SNOWTAM and runway conditions",
+      "inputs": "Report-field JSON/table records",
+      "required_context": "Aerodrome, runway/third, assessment time, units, reporting basis",
+      "target_objects": "Candidate runway associations",
+      "disposition": "Input retained; SFC.CON and runway-third coding not implemented"
+    },
+    {
+      "product": "ASHTAM and ash information",
+      "inputs": "Report fields or spatial analysis exports",
+      "required_context": "Message, volcanic activity, extent, time and reference",
+      "target_objects": "Potentially affected features as evidence",
+      "disposition": "Ash overlays are not ASHTAM extraction; no ASHTAM-specific encoder"
+    },
+    {
+      "product": "AIP SUP",
+      "inputs": "Structured text/table/chart fragments",
+      "required_context": "Supplement number, scope, dates, baseline references",
+      "target_objects": "Catalog types where confirmed",
+      "disposition": "Selected common facts may encode; supplement-wide interpretation not implemented"
+    },
+    {
+      "product": "AIC",
+      "inputs": "Structured text/table fragments",
+      "required_context": "Circular identity, context, applicability",
+      "target_objects": "Separately confirmed encodable facts",
+      "disposition": "Advisory text remains evidence; no document-to-feature-change conversion"
+    }
+  ]
+}

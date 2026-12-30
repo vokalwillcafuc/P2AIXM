@@ -1,0 +1,49 @@
+source_id,ref_key,Recognition and classification,Fields and structure,Features and relationships,Spatial and temporal state,Exchange and verification,Application and display,exchange_group
+S001,ref096,0,0,0,0,1,0,Checking or correction
+S002,ref019,0,0,0,0,1,0,Checking or correction
+S003,ref095,0,0,0,0,1,0,Checking or correction
+S004,ref082,0,1,0,0,0,0,
+S007,ref122,0,0,0,0,1,0,Checking or correction
+S008,ref086,1,0,0,0,0,0,
+S009,ref083,0,0,1,0,0,0,
+S010,ref084,0,1,0,0,0,0,
+S011,ref009,0,0,0,0,1,0,Airspace data entry and publication
+S015,ref010,0,0,0,0,1,0,Airspace data entry and publication
+S016,ref177,0,0,0,1,0,1,
+S022,ref018,0,0,1,0,0,0,
+S023,ref178,0,0,0,0,1,0,NOTAM to digital instance
+S026,ref111,0,1,0,0,0,0,
+S028,ref142,1,1,0,0,0,0,
+S029,ref128,1,0,0,0,0,0,
+S030,ref144,0,0,1,0,0,0,
+S031,ref131,0,0,0,0,1,0,Checking or correction
+S032,ref147,1,1,1,0,0,0,
+S034,ref135,1,1,1,0,0,0,
+S035,ref148,0,1,0,0,0,1,
+S036,ref149,0,0,0,1,0,0,
+S037,ref127,1,0,0,0,0,0,
+S038,ref141,0,1,0,0,0,0,
+S039,ref140,1,1,0,0,0,0,
+S040,ref129,1,0,0,0,0,0,
+S041,ref130,1,1,0,0,0,0,
+S042,ref143,0,0,0,1,0,0,
+S043,ref132,0,0,0,0,1,0,Checking or correction
+S044,ref133,0,1,0,0,0,0,
+S047,ref020,0,1,0,0,1,0,NOTAM to digital instance
+S050,ref134,0,1,0,0,0,0,
+S051,ref146,1,0,1,0,0,0,
+S052,ref151,0,0,0,0,1,0,NOTAM to digital instance
+S054,ref123,1,1,0,0,0,0,
+S055,ref124,0,1,0,0,0,0,
+S056,ref115,1,1,0,0,0,0,
+S057,ref162,1,0,0,1,0,0,
+S058,ref120,0,0,0,0,1,0,Survey verification and product generation
+S059,ref118,0,1,0,0,0,0,
+S060,ref163,1,0,0,0,0,0,
+S061,ref164,0,0,0,1,0,0,
+S064,ref117,1,0,0,0,0,0,
+S070,ref104,0,0,0,0,1,0,Checking or correction
+S071,ref106,0,0,0,0,0,1,
+S072,ref035,1,1,1,0,0,0,
+S073,ref105,0,0,1,0,0,0,
+S083,ref085,1,1,0,0,0,0,

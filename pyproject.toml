@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "p2aixm-research"
+version = "0.3.0"
+description = "Bounded research framework for evidence-linked aeronautical fragments and AIXM 5.2"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = ["lxml>=5.3,<7"]
+license = {text = "All rights reserved for original materials. See RIGHTS.md for scope and third-party terms."}
+
+[project.scripts]
+p2aixm = "p2aixm.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["p2aixm*"]
+
+[tool.setuptools.package-data]
+p2aixm = ["resources/**/*"]

@@ -1,0 +1,170 @@
+{
+  "sources": 170,
+  "records": 210,
+  "sources_by_role": {
+    "Direct aeronautical information studies": 48,
+    "Related operational studies": 29,
+    "Reviews and methodological studies": 16,
+    "Transferable technical studies": 67,
+    "Standards and industry materials": 10
+  },
+  "records_by_role": {
+    "Direct aeronautical information studies": 74,
+    "Related operational studies": 31,
+    "Reviews and methodological studies": 16,
+    "Transferable technical studies": 78,
+    "Standards and industry materials": 11
+  },
+  "direct_studies": 48,
+  "direct_tasks": 74,
+  "supporting_records": 136,
+  "figure_3_primary_focus": {
+    "NOTAMs and Digital NOTAMs": 20,
+    "AIP documents and data": 7,
+    "Cross-product studies": 6,
+    "Charts and flight procedures": 4,
+    "Aerodrome mapping and location data": 3,
+    "Terrain and obstacle data": 3,
+    "Runway surface conditions": 3,
+    "Airspace data encoding": 2
+  },
+  "figure_4_studies": [
+    {
+      "input": "AIP documents",
+      "distinct_studies": 10,
+      "Recognition and classification": 2,
+      "Fields and structure": 3,
+      "Features and relationships": 2,
+      "Spatial and temporal state": 0,
+      "Exchange and verification": 4,
+      "Application and display": 0
+    },
+    {
+      "input": "Aeronautical charts",
+      "distinct_studies": 5,
+      "Recognition and classification": 1,
+      "Fields and structure": 1,
+      "Features and relationships": 2,
+      "Spatial and temporal state": 0,
+      "Exchange and verification": 3,
+      "Application and display": 0
+    },
+    {
+      "input": "NOTAMs",
+      "distinct_studies": 22,
+      "Recognition and classification": 9,
+      "Fields and structure": 10,
+      "Features and relationships": 4,
+      "Spatial and temporal state": 3,
+      "Exchange and verification": 5,
+      "Application and display": 1
+    },
+    {
+      "input": "Survey and sensor observations",
+      "distinct_studies": 11,
+      "Recognition and classification": 5,
+      "Fields and structure": 5,
+      "Features and relationships": 0,
+      "Spatial and temporal state": 2,
+      "Exchange and verification": 2,
+      "Application and display": 0
+    },
+    {
+      "input": "Structured aeronautical data",
+      "distinct_studies": 4,
+      "Recognition and classification": 0,
+      "Fields and structure": 0,
+      "Features and relationships": 0,
+      "Spatial and temporal state": 1,
+      "Exchange and verification": 2,
+      "Application and display": 2
+    },
+    {
+      "input": "Other source documents",
+      "distinct_studies": 3,
+      "Recognition and classification": 0,
+      "Fields and structure": 1,
+      "Features and relationships": 0,
+      "Spatial and temporal state": 0,
+      "Exchange and verification": 2,
+      "Application and display": 0
+    }
+  ],
+  "figure_4_tasks": [
+    {
+      "output_family": "Recognition and classification",
+      "Quantitative evaluation": 17,
+      "Worked example": 1,
+      "tasks": 18
+    },
+    {
+      "output_family": "Fields and structure",
+      "Quantitative evaluation": 19,
+      "Worked example": 4,
+      "tasks": 23
+    },
+    {
+      "output_family": "Features and relationships",
+      "Quantitative evaluation": 6,
+      "Worked example": 3,
+      "tasks": 9
+    },
+    {
+      "output_family": "Spatial and temporal state",
+      "Quantitative evaluation": 5,
+      "Worked example": 2,
+      "tasks": 7
+    },
+    {
+      "output_family": "Exchange and verification",
+      "Quantitative evaluation": 6,
+      "Worked example": 8,
+      "tasks": 14
+    },
+    {
+      "output_family": "Application and display",
+      "Quantitative evaluation": 0,
+      "Worked example": 3,
+      "tasks": 3
+    }
+  ],
+  "input_memberships": 55,
+  "two_input_studies": 7,
+  "evaluation_totals": {
+    "Worked example": 21,
+    "Quantitative evaluation": 53
+  },
+  "single_family_studies": 34,
+  "multiple_family_studies": 14,
+  "exchange_studies": 13,
+  "exchange_groups": {
+    "Checking or correction": [
+      "S001",
+      "S002",
+      "S003",
+      "S007",
+      "S031",
+      "S043",
+      "S070"
+    ],
+    "Airspace data entry and publication": [
+      "S011",
+      "S015"
+    ],
+    "NOTAM to digital instance": [
+      "S023",
+      "S047",
+      "S052"
+    ],
+    "Survey verification and product generation": [
+      "S058"
+    ]
+  },
+  "exchange_and_fields_studies": [
+    "S047"
+  ],
+  "overlap_task_ids": [
+    "T045",
+    "T046"
+  ]
+}

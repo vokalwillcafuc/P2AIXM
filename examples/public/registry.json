@@ -1,0 +1,554 @@
+[
+  {
+    "key": "urn:uuid:1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+    "identifier": "1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+    "type": "AirportHeliport",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "EADD",
+      "DONLON/INTL.",
+      "EADD"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+      "locator": "//a:AirportHeliport[g:identifier=\"1b54b2d6-a5ff-4e57-94c2-f4047a381c64\"]/g:identifier",
+      "quote": "1b54b2d6-a5ff-4e57-94c2-f4047a381c64",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:dd062d88-3e64-4a5d-bebd-89476db9ebea",
+    "identifier": "dd062d88-3e64-4a5d-bebd-89476db9ebea",
+    "type": "AirportHeliport",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "EADH",
+      "DONLON/DOWNTOWN HELIPORT",
+      "EADH"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "dd062d88-3e64-4a5d-bebd-89476db9ebea",
+      "locator": "//a:AirportHeliport[g:identifier=\"dd062d88-3e64-4a5d-bebd-89476db9ebea\"]/g:identifier",
+      "quote": "dd062d88-3e64-4a5d-bebd-89476db9ebea",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:9e51668f-bf8a-4f5b-ba6e-27087972b9b8",
+    "identifier": "9e51668f-bf8a-4f5b-ba6e-27087972b9b8",
+    "type": "Runway",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "09L/27R"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "9e51668f-bf8a-4f5b-ba6e-27087972b9b8",
+      "locator": "//a:Runway[g:identifier=\"9e51668f-bf8a-4f5b-ba6e-27087972b9b8\"]/g:identifier",
+      "quote": "9e51668f-bf8a-4f5b-ba6e-27087972b9b8",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:4428d037-1cdf-433a-9bfa-d0857aaf448a",
+    "identifier": "4428d037-1cdf-433a-9bfa-d0857aaf448a",
+    "type": "Runway",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "09R/27L"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "4428d037-1cdf-433a-9bfa-d0857aaf448a",
+      "locator": "//a:Runway[g:identifier=\"4428d037-1cdf-433a-9bfa-d0857aaf448a\"]/g:identifier",
+      "quote": "4428d037-1cdf-433a-9bfa-d0857aaf448a",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:c8455a6b-9319-4bb7-b797-08e644342d64",
+    "identifier": "c8455a6b-9319-4bb7-b797-08e644342d64",
+    "type": "RunwayDirection",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "09L"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "c8455a6b-9319-4bb7-b797-08e644342d64",
+      "locator": "//a:RunwayDirection[g:identifier=\"c8455a6b-9319-4bb7-b797-08e644342d64\"]/g:identifier",
+      "quote": "c8455a6b-9319-4bb7-b797-08e644342d64",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:b802d439-e9f3-49f9-96e1-0153b837e113",
+    "identifier": "b802d439-e9f3-49f9-96e1-0153b837e113",
+    "type": "RunwayDirection",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "27R"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "b802d439-e9f3-49f9-96e1-0153b837e113",
+      "locator": "//a:RunwayDirection[g:identifier=\"b802d439-e9f3-49f9-96e1-0153b837e113\"]/g:identifier",
+      "quote": "b802d439-e9f3-49f9-96e1-0153b837e113",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:8b9fa444-7c3d-47ea-9abc-c29f457936a5",
+    "identifier": "8b9fa444-7c3d-47ea-9abc-c29f457936a5",
+    "type": "VOR",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "DNS",
+      "DONEST"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "8b9fa444-7c3d-47ea-9abc-c29f457936a5",
+      "locator": "//a:VOR[g:identifier=\"8b9fa444-7c3d-47ea-9abc-c29f457936a5\"]/g:identifier",
+      "quote": "8b9fa444-7c3d-47ea-9abc-c29f457936a5",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:0a45a38f-0f96-4ace-b09e-310ac0415693",
+    "identifier": "0a45a38f-0f96-4ace-b09e-310ac0415693",
+    "type": "VOR",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "BOR",
+      "BOORSPIJK"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "0a45a38f-0f96-4ace-b09e-310ac0415693",
+      "locator": "//a:VOR[g:identifier=\"0a45a38f-0f96-4ace-b09e-310ac0415693\"]/g:identifier",
+      "quote": "0a45a38f-0f96-4ace-b09e-310ac0415693",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:7692166e-60e6-467d-b5f0-c728aeae85d6",
+    "identifier": "7692166e-60e6-467d-b5f0-c728aeae85d6",
+    "type": "DME",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "BOR",
+      "BOORSPIJK"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "7692166e-60e6-467d-b5f0-c728aeae85d6",
+      "locator": "//a:DME[g:identifier=\"7692166e-60e6-467d-b5f0-c728aeae85d6\"]/g:identifier",
+      "quote": "7692166e-60e6-467d-b5f0-c728aeae85d6",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:8979e959-492b-4b30-83d2-060f362cf5c4",
+    "identifier": "8979e959-492b-4b30-83d2-060f362cf5c4",
+    "type": "DME",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "DON",
+      "DONLON"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "8979e959-492b-4b30-83d2-060f362cf5c4",
+      "locator": "//a:DME[g:identifier=\"8979e959-492b-4b30-83d2-060f362cf5c4\"]/g:identifier",
+      "quote": "8979e959-492b-4b30-83d2-060f362cf5c4",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:f4d5e4d4-d84a-481f-b9e3-b359e42c0dff",
+    "identifier": "f4d5e4d4-d84a-481f-b9e3-b359e42c0dff",
+    "type": "Airspace",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "EAAD",
+      "AMSWELL FIR"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "f4d5e4d4-d84a-481f-b9e3-b359e42c0dff",
+      "locator": "//a:Airspace[g:identifier=\"f4d5e4d4-d84a-481f-b9e3-b359e42c0dff\"]/g:identifier",
+      "quote": "f4d5e4d4-d84a-481f-b9e3-b359e42c0dff",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:b75a32cf-65da-4028-81f2-70ad30072736",
+    "identifier": "b75a32cf-65da-4028-81f2-70ad30072736",
+    "type": "Airspace",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "KAAD",
+      "YORK NEW FIR"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "b75a32cf-65da-4028-81f2-70ad30072736",
+      "locator": "//a:Airspace[g:identifier=\"b75a32cf-65da-4028-81f2-70ad30072736\"]/g:identifier",
+      "quote": "b75a32cf-65da-4028-81f2-70ad30072736",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:81e47548-9f00-4970-b641-8ff8f99098a5",
+    "identifier": "81e47548-9f00-4970-b641-8ff8f99098a5",
+    "type": "DesignatedPoint",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "TEMPO",
+      "TEMPO"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "81e47548-9f00-4970-b641-8ff8f99098a5",
+      "locator": "//a:DesignatedPoint[g:identifier=\"81e47548-9f00-4970-b641-8ff8f99098a5\"]/g:identifier",
+      "quote": "81e47548-9f00-4970-b641-8ff8f99098a5",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:9fcb360c-6933-46d6-9c85-a337202efe70",
+    "identifier": "9fcb360c-6933-46d6-9c85-a337202efe70",
+    "type": "DesignatedPoint",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "ABOLA",
+      "ABOLA"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "9fcb360c-6933-46d6-9c85-a337202efe70",
+      "locator": "//a:DesignatedPoint[g:identifier=\"9fcb360c-6933-46d6-9c85-a337202efe70\"]/g:identifier",
+      "quote": "9fcb360c-6933-46d6-9c85-a337202efe70",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:80548a75-4d82-4a85-b779-40df99359a6b",
+    "identifier": "80548a75-4d82-4a85-b779-40df99359a6b",
+    "type": "Route",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "80548a75-4d82-4a85-b779-40df99359a6b",
+      "locator": "//a:Route[g:identifier=\"80548a75-4d82-4a85-b779-40df99359a6b\"]/g:identifier",
+      "quote": "80548a75-4d82-4a85-b779-40df99359a6b",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:3b31528e-4c89-436f-85a5-dce41f298f20",
+    "identifier": "3b31528e-4c89-436f-85a5-dce41f298f20",
+    "type": "Route",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "3b31528e-4c89-436f-85a5-dce41f298f20",
+      "locator": "//a:Route[g:identifier=\"3b31528e-4c89-436f-85a5-dce41f298f20\"]/g:identifier",
+      "quote": "3b31528e-4c89-436f-85a5-dce41f298f20",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:ebe00ddf-39fa-4c69-b3f0-5087edb96abc",
+    "identifier": "ebe00ddf-39fa-4c69-b3f0-5087edb96abc",
+    "type": "RouteSegment",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "ebe00ddf-39fa-4c69-b3f0-5087edb96abc",
+      "locator": "//a:RouteSegment[g:identifier=\"ebe00ddf-39fa-4c69-b3f0-5087edb96abc\"]/g:identifier",
+      "quote": "ebe00ddf-39fa-4c69-b3f0-5087edb96abc",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:846caa7d-6af1-4c43-8e6b-0c7d01ba8515",
+    "identifier": "846caa7d-6af1-4c43-8e6b-0c7d01ba8515",
+    "type": "RouteSegment",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "846caa7d-6af1-4c43-8e6b-0c7d01ba8515",
+      "locator": "//a:RouteSegment[g:identifier=\"846caa7d-6af1-4c43-8e6b-0c7d01ba8515\"]/g:identifier",
+      "quote": "846caa7d-6af1-4c43-8e6b-0c7d01ba8515",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:25cdac1e-175a-42d8-b1b7-3aee50a86ab1",
+    "identifier": "25cdac1e-175a-42d8-b1b7-3aee50a86ab1",
+    "type": "Taxiway",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "A"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "25cdac1e-175a-42d8-b1b7-3aee50a86ab1",
+      "locator": "//a:Taxiway[g:identifier=\"25cdac1e-175a-42d8-b1b7-3aee50a86ab1\"]/g:identifier",
+      "quote": "25cdac1e-175a-42d8-b1b7-3aee50a86ab1",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:78396f68-9c03-438a-a6b4-331157b1a79c",
+    "identifier": "78396f68-9c03-438a-a6b4-331157b1a79c",
+    "type": "Taxiway",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "B"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "78396f68-9c03-438a-a6b4-331157b1a79c",
+      "locator": "//a:Taxiway[g:identifier=\"78396f68-9c03-438a-a6b4-331157b1a79c\"]/g:identifier",
+      "quote": "78396f68-9c03-438a-a6b4-331157b1a79c",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:0dac7a5f-4cb6-41a2-b0eb-dac1c555351c",
+    "identifier": "0dac7a5f-4cb6-41a2-b0eb-dac1c555351c",
+    "type": "Apron",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "APRON A"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "0dac7a5f-4cb6-41a2-b0eb-dac1c555351c",
+      "locator": "//a:Apron[g:identifier=\"0dac7a5f-4cb6-41a2-b0eb-dac1c555351c\"]/g:identifier",
+      "quote": "0dac7a5f-4cb6-41a2-b0eb-dac1c555351c",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:36a31e53-845c-4818-b278-b29367d85d13",
+    "identifier": "36a31e53-845c-4818-b278-b29367d85d13",
+    "type": "Apron",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "APRON B"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "36a31e53-845c-4818-b278-b29367d85d13",
+      "locator": "//a:Apron[g:identifier=\"36a31e53-845c-4818-b278-b29367d85d13\"]/g:identifier",
+      "quote": "36a31e53-845c-4818-b278-b29367d85d13",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:5f68d835-828c-4ccd-91b7-791058d9dd4d",
+    "identifier": "5f68d835-828c-4ccd-91b7-791058d9dd4d",
+    "type": "VerticalStructure",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "OBST-EA-0001"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "5f68d835-828c-4ccd-91b7-791058d9dd4d",
+      "locator": "//a:VerticalStructure[g:identifier=\"5f68d835-828c-4ccd-91b7-791058d9dd4d\"]/g:identifier",
+      "quote": "5f68d835-828c-4ccd-91b7-791058d9dd4d",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:6c7fac45-c24f-4e36-b196-687458d99070",
+    "identifier": "6c7fac45-c24f-4e36-b196-687458d99070",
+    "type": "VerticalStructure",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "OBST-EA-0002"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "6c7fac45-c24f-4e36-b196-687458d99070",
+      "locator": "//a:VerticalStructure[g:identifier=\"6c7fac45-c24f-4e36-b196-687458d99070\"]/g:identifier",
+      "quote": "6c7fac45-c24f-4e36-b196-687458d99070",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:5b348bd1-5473-4329-877b-bc85b6e14b96",
+    "identifier": "5b348bd1-5473-4329-877b-bc85b6e14b96",
+    "type": "DesignatedPoint",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "OSLID",
+      "OSLID"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "5b348bd1-5473-4329-877b-bc85b6e14b96",
+      "locator": "//a:DesignatedPoint[g:identifier=\"5b348bd1-5473-4329-877b-bc85b6e14b96\"]/g:identifier",
+      "quote": "5b348bd1-5473-4329-877b-bc85b6e14b96",
+      "source_version": "5.1.1"
+    }
+  },
+  {
+    "key": "urn:uuid:8011c02c-7136-4b3a-8bbf-919527deaa85",
+    "identifier": "8011c02c-7136-4b3a-8bbf-919527deaa85",
+    "type": "DesignatedPoint",
+    "confirmed": true,
+    "scope": "DONLON",
+    "aliases": [
+      "ULENI",
+      "ULENI"
+    ],
+    "valid_from": "2025-11-01T00:00:00Z",
+    "valid_to": null,
+    "source": {
+      "path": "examples/public/donlon_subset_5_1_1.xml",
+      "sha256": "7751da49415c85663baabc00884ea5e24069eae0a3da0ee43a8da2a12fc81981",
+      "kind": "official_fictitious_xml_projection",
+      "original_identifier": "8011c02c-7136-4b3a-8bbf-919527deaa85",
+      "locator": "//a:DesignatedPoint[g:identifier=\"8011c02c-7136-4b3a-8bbf-919527deaa85\"]/g:identifier",
+      "quote": "8011c02c-7136-4b3a-8bbf-919527deaa85",
+      "source_version": "5.1.1"
+    }
+  }
+]

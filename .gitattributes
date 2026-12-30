@@ -1,0 +1,6 @@
+# Preserve original fixture bytes and reference digests on all Git clients.
+* text=auto eol=lf
+/examples/** -text
+/p2aixm/resources/** -text
+**/reference_expected.json -text
+**/donlon_subset_5_1_1.xml -text

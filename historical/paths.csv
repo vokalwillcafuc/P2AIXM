@@ -1,0 +1,46 @@
+case_id,xml_path,plan_refs,archived_passed
+D1,/m:AIXMBasicMessage/m:hasMember[1]/a:AirportHeliport/a:timeSlice/a:AirportHeliportTimeSlice/a:designator,D1-P01,yes
+D1,/m:AIXMBasicMessage/m:hasMember[1]/a:AirportHeliport/a:timeSlice/a:AirportHeliportTimeSlice/a:locationIndicatorICAO,D1-P01,yes
+D1,/m:AIXMBasicMessage/m:hasMember[2]/a:Runway/a:timeSlice/a:RunwayTimeSlice/a:designator,D1-P01,yes
+D1,/m:AIXMBasicMessage/m:hasMember[2]/a:Runway/a:timeSlice/a:RunwayTimeSlice/a:type,D1-P01,yes
+D1,/m:AIXMBasicMessage/m:hasMember[2]/a:Runway/a:timeSlice/a:RunwayTimeSlice/a:nominalLength,D1-P02,yes
+D1,/m:AIXMBasicMessage/m:hasMember[2]/a:Runway/a:timeSlice/a:RunwayTimeSlice/a:nominalWidth,D1-P03,yes
+D1,/m:AIXMBasicMessage/m:hasMember[2]/a:Runway/a:timeSlice/a:RunwayTimeSlice/a:associatedAirportHeliport,D1-P01,yes
+D1,/m:AIXMBasicMessage/m:hasMember[3]/a:RunwayDirection/a:timeSlice[1]/a:RunwayDirectionTimeSlice/a:designator,D1-P01,yes
+D1,/m:AIXMBasicMessage/m:hasMember[3]/a:RunwayDirection/a:timeSlice[1]/a:RunwayDirectionTimeSlice/a:trueBearing,D1-P04,yes
+D1,/m:AIXMBasicMessage/m:hasMember[3]/a:RunwayDirection/a:timeSlice[1]/a:RunwayDirectionTimeSlice/a:usedRunway,D1-P01,yes
+D1,/m:AIXMBasicMessage/m:hasMember[4]/a:RunwayDirection/a:timeSlice[1]/a:RunwayDirectionTimeSlice/a:designator,D1-P01,yes
+D1,/m:AIXMBasicMessage/m:hasMember[4]/a:RunwayDirection/a:timeSlice[1]/a:RunwayDirectionTimeSlice/a:usedRunway,D1-P01,yes
+D1,/m:AIXMBasicMessage/m:hasMember[3]/a:RunwayDirection/a:timeSlice[2]/a:RunwayDirectionTimeSlice/a:availability/a:ManoeuvringAreaAvailability/a:operationalStatus,D1-P05 D1-P06,yes
+D1,/m:AIXMBasicMessage/m:hasMember[3]/a:RunwayDirection/a:timeSlice[2]/a:RunwayDirectionTimeSlice,D1-P05 D1-P06,yes
+D1,/m:AIXMBasicMessage/m:hasMember[4]/a:RunwayDirection/a:timeSlice[2]/a:RunwayDirectionTimeSlice/a:availability/a:ManoeuvringAreaAvailability/a:operationalStatus,D1-P05 D1-P06,yes
+D1,/m:AIXMBasicMessage/m:hasMember[4]/a:RunwayDirection/a:timeSlice[2]/a:RunwayDirectionTimeSlice,D1-P05 D1-P06,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[1]/a:AirspaceTimeSlice/a:designator,D2-P01,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[1]/a:AirspaceTimeSlice/a:geometryComponent/a:AirspaceGeometryComponent/a:theAirspaceVolume/a:AirspaceVolume/a:lowerLimit,D2-P02,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[1]/a:AirspaceTimeSlice/a:geometryComponent/a:AirspaceGeometryComponent/a:theAirspaceVolume/a:AirspaceVolume/a:upperLimit,D2-P03,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[1]/a:AirspaceTimeSlice/a:geometryComponent/a:AirspaceGeometryComponent/a:theAirspaceVolume/a:AirspaceVolume/a:upperLimitReference,D2-P04,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[1]/a:AirspaceTimeSlice/a:geometryComponent/a:AirspaceGeometryComponent/a:theAirspaceVolume/a:AirspaceVolume/a:horizontalProjection,D2-P05,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[1]/a:AirspaceTimeSlice/a:name,D2-P06,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[1]/a:AirspaceTimeSlice/a:type,D2-P07,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[2]/a:AirspaceTimeSlice/a:activation/a:AirspaceActivation/a:levels/a:AirspaceLayer,D2-P08,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[2]/a:AirspaceTimeSlice/a:activation/a:AirspaceActivation/a:status,D2-P08,yes
+D2,/m:AIXMBasicMessage/m:hasMember/a:Airspace/a:timeSlice[2]/a:AirspaceTimeSlice,D2-P08,yes
+D3,/m:AIXMBasicMessage/m:hasMember[1]/a:AirportHeliport/a:timeSlice/a:AirportHeliportTimeSlice/a:designator,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[1]/a:AirportHeliport/a:timeSlice/a:AirportHeliportTimeSlice/a:locationIndicatorICAO,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[2]/a:Runway/a:timeSlice/a:RunwayTimeSlice/a:designator,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[2]/a:Runway/a:timeSlice/a:RunwayTimeSlice/a:type,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[2]/a:Runway/a:timeSlice/a:RunwayTimeSlice/a:associatedAirportHeliport,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[3]/a:RunwayDirection/a:timeSlice/a:RunwayDirectionTimeSlice/a:designator,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[3]/a:RunwayDirection/a:timeSlice/a:RunwayDirectionTimeSlice/a:usedRunway,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[4]/a:RunwayDirection/a:timeSlice/a:RunwayDirectionTimeSlice/a:designator,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[4]/a:RunwayDirection/a:timeSlice/a:RunwayDirectionTimeSlice/a:usedRunway,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[1]/a:NavaidTimeSlice/a:type,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[1]/a:NavaidTimeSlice/a:designator,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[1]/a:NavaidTimeSlice/a:navaidEquipment[1]/a:NavaidComponent,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[1]/a:NavaidTimeSlice/a:navaidEquipment[2]/a:NavaidComponent,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[1]/a:NavaidTimeSlice/a:navaidEquipment[3]/a:NavaidComponent,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[1]/a:NavaidTimeSlice/a:navaidEquipment[4]/a:NavaidComponent,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[1]/a:NavaidTimeSlice/a:runwayDirection,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[1]/a:NavaidTimeSlice/a:servedAirport,D3-P01 D3-P02,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[2]/a:NavaidTimeSlice/a:availability/a:NavaidOperationalStatus/a:operationalStatus,D3-P03,yes
+D3,/m:AIXMBasicMessage/m:hasMember[9]/a:Navaid/a:timeSlice[2]/a:NavaidTimeSlice,D3-P03,yes

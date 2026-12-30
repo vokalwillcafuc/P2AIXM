@@ -1,0 +1,377 @@
+{
+  "version": "5.2",
+  "families": [
+    {
+      "family": "Aerodromes and runways",
+      "types": [
+        "AirportHeliport",
+        "Runway",
+        "RunwayDirection"
+      ],
+      "catalog_entries": 12,
+      "reference_encoded_facts": 59,
+      "reference_pending_facts": 0,
+      "scope": "Selected scalar properties and explicit relations; not full feature semantics",
+      "entries": [
+        {
+          "concept": "AirportHeliport.designator",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 5
+        },
+        {
+          "concept": "AirportHeliport.name",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 5
+        },
+        {
+          "concept": "AirportHeliport.locationIndicatorICAO",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 5
+        },
+        {
+          "concept": "Runway.designator",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 4
+        },
+        {
+          "concept": "Runway.type",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 4
+        },
+        {
+          "concept": "Runway.nominalLength",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 4
+        },
+        {
+          "concept": "Runway.nominalWidth",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 4
+        },
+        {
+          "concept": "Runway.associatedAirportHeliport",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 4
+        },
+        {
+          "concept": "RunwayDirection.designator",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 8
+        },
+        {
+          "concept": "RunwayDirection.trueBearing",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 8
+        },
+        {
+          "concept": "RunwayDirection.usedRunway",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 8
+        },
+        {
+          "concept": "RunwayDirection.temporary_status",
+          "test_status": "outside A2; see case or software checks",
+          "tested_reference_instances": 0
+        }
+      ]
+    },
+    {
+      "family": "Navigation equipment",
+      "types": [
+        "VOR",
+        "DME"
+      ],
+      "catalog_entries": 10,
+      "reference_encoded_facts": 72,
+      "reference_pending_facts": 0,
+      "scope": "Selected scalar properties and explicit relations; not full feature semantics",
+      "entries": [
+        {
+          "concept": "VOR.designator",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "VOR.name",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "VOR.type",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "VOR.frequency",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "DME.designator",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 6
+        },
+        {
+          "concept": "DME.name",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 6
+        },
+        {
+          "concept": "DME.type",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 6
+        },
+        {
+          "concept": "DME.channel",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 6
+        },
+        {
+          "concept": "VOR.temporary_status",
+          "test_status": "outside A2; see case or software checks",
+          "tested_reference_instances": 0
+        },
+        {
+          "concept": "DME.temporary_status",
+          "test_status": "outside A2; see case or software checks",
+          "tested_reference_instances": 0
+        }
+      ]
+    },
+    {
+      "family": "Airspace",
+      "types": [
+        "Airspace"
+      ],
+      "catalog_entries": 9,
+      "reference_encoded_facts": 483,
+      "reference_pending_facts": 0,
+      "scope": "Selected scalar properties and explicit relations; not full feature semantics",
+      "entries": [
+        {
+          "concept": "Airspace.type",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 61
+        },
+        {
+          "concept": "Airspace.designator",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 61
+        },
+        {
+          "concept": "Airspace.name",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 61
+        },
+        {
+          "concept": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.upperLimit",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 75
+        },
+        {
+          "concept": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.upperLimitReference",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 75
+        },
+        {
+          "concept": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.lowerLimit",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 75
+        },
+        {
+          "concept": "Airspace.geometryComponent.AirspaceGeometryComponent.theAirspaceVolume.AirspaceVolume.lowerLimitReference",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 75
+        },
+        {
+          "concept": "Airspace.temporary_status",
+          "test_status": "outside A2; see case or software checks",
+          "tested_reference_instances": 0
+        },
+        {
+          "concept": "Airspace.horizontal_projection",
+          "test_status": "outside A2; see case or software checks",
+          "tested_reference_instances": 0
+        }
+      ]
+    },
+    {
+      "family": "Routes and points",
+      "types": [
+        "Route",
+        "RouteSegment",
+        "DesignatedPoint"
+      ],
+      "catalog_entries": 13,
+      "reference_encoded_facts": 289,
+      "reference_pending_facts": 0,
+      "scope": "Selected scalar properties and explicit relations; not full feature semantics",
+      "entries": [
+        {
+          "concept": "DesignatedPoint.designator",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 22
+        },
+        {
+          "concept": "DesignatedPoint.type",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 22
+        },
+        {
+          "concept": "DesignatedPoint.name",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 22
+        },
+        {
+          "concept": "Route.designatorPrefix",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "Route.designatorSecondLetter",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "Route.designatorNumber",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "Route.name",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "Route.type",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "RouteSegment.length",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 41
+        },
+        {
+          "concept": "RouteSegment.trueTrack",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 41
+        },
+        {
+          "concept": "RouteSegment.start.EnRouteSegmentPoint.pointChoice_fixDesignatedPoint",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 21
+        },
+        {
+          "concept": "RouteSegment.routeFormed",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 41
+        },
+        {
+          "concept": "RouteSegment.end.EnRouteSegmentPoint.pointChoice_fixDesignatedPoint",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 19
+        }
+      ]
+    },
+    {
+      "family": "Taxiways and aprons",
+      "types": [
+        "Taxiway",
+        "Apron"
+      ],
+      "catalog_entries": 7,
+      "reference_encoded_facts": 68,
+      "reference_pending_facts": 0,
+      "scope": "Selected scalar properties and explicit relations; not full feature semantics",
+      "entries": [
+        {
+          "concept": "Taxiway.designator",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "Taxiway.type",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "Taxiway.width",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "Taxiway.length",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "Taxiway.associatedAirportHeliport",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 12
+        },
+        {
+          "concept": "Apron.name",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 4
+        },
+        {
+          "concept": "Apron.associatedAirportHeliport",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 4
+        }
+      ]
+    },
+    {
+      "family": "Obstacles",
+      "types": [
+        "VerticalStructure"
+      ],
+      "catalog_entries": 6,
+      "reference_encoded_facts": 318,
+      "reference_pending_facts": 0,
+      "scope": "Selected scalar properties and explicit relations; not full feature semantics",
+      "entries": [
+        {
+          "concept": "VerticalStructure.name",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 27
+        },
+        {
+          "concept": "VerticalStructure.type",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 27
+        },
+        {
+          "concept": "VerticalStructure.lighted",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 27
+        },
+        {
+          "concept": "VerticalStructure.part.VerticalStructurePart.verticalExtent",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 79
+        },
+        {
+          "concept": "VerticalStructure.part.VerticalStructurePart.type",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 79
+        },
+        {
+          "concept": "VerticalStructure.part.VerticalStructurePart.mobile",
+          "test_status": "A2 scoped",
+          "tested_reference_instances": 79
+        }
+      ]
+    }
+  ],
+  "legacy_extension": "KATL ILS Navaid with DME, Localizer, Glidepath and MarkerBeacon is a retained case-specific encoder, not generic catalog coverage.",
+  "excluded": [
+    "Full horizontal geometry",
+    "Repeated complex parts",
+    "Instrument-procedure legs",
+    "Full declared-distance model",
+    "PERMDELTA/corrections",
+    "Complete Digital NOTAM conformance"
+  ]
+}

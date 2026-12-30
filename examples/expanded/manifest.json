@@ -1,0 +1,29 @@
+{
+  "case": "DONLON_scoped_projection",
+  "target_version": "5.2",
+  "source_version": "5.1.1",
+  "registry": "registry.json",
+  "inputs": [
+    {
+      "path": "table.csv",
+      "profile": {
+        "label": "field",
+        "value": "reading",
+        "unit": "uom",
+        "object_hints": "owner"
+      }
+    },
+    {
+      "path": "labels.json",
+      "profile": {
+        "records_key": "observations"
+      }
+    },
+    {
+      "path": "database.jsonl",
+      "profile": {}
+    }
+  ],
+  "queries": [],
+  "scope": "Constructed fragments from official fictitious XML; no object disambiguation or extraction accuracy claim"
+}

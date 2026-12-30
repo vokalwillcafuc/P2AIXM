@@ -1,0 +1,6 @@
+source,target,handling,authority
+5.1.1 HTZ,5.2 FIZ + localType HTZ,explicit profile projection,AIXM-574
+5.1.1 OTHER:MOA,5.2 MOA,explicit profile projection,AIXM-574
+5.1.1 NATURAL_HIGHPOINT,5.2 TERRAIN_HIGHPOINT,object and part type,AIXM-577
+DONLON 5.1.1,5.2,"other selected paths only, read back each occurrence",scope in reference_expected.json
+Scenario guidance,5.2,"reviewed concepts, local status paths checked against schema, no Event extension","RWY.CLS, SAA.ACT, NAV.UNS"
